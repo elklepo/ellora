@@ -1,0 +1,6 @@
+(page_layout
+ (setup (textsize 1.2 1.2) (linewidth 0.15) (textlinewidth 0.15)
+  (left_margin 10) (right_margin 10) (top_margin 10) (bottom_margin 10))
+ (rect (name "Frame") (start 0 0 ltcorner) (end 0 0 rbcorner) (linewidth 0.15))
+ (tbtext "ELLORA | ${TITLE} | Rev ${REVISION} | ${ISSUE_DATE} | ${#}/${##}"
+  (name "Footer") (pos 2 3 lbcorner) (font (size 1.2 1.2)) (justify left bottom)))

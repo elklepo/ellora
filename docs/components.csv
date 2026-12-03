@@ -1,0 +1,111 @@
+Reference,Value,MPN,Footprint,DNP,Sheet,Section
+C5,10uF,GRM21BR61H106KE43L,my_footprints:C_0805_2012Metric,False,ellora,charger
+C7,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,charger
+C1,1uF,GRM188R71E105KA12D,my_footprints:C_0603_1608Metric,False,ellora,charger
+C24,10uF,GRM21BR61H106KE43L,my_footprints:C_0805_2012Metric,False,ellora,charger
+TH1,103AT-4-70374,103AT-4-70374,my_footprints:SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief,False,ellora,charger
+R7,5.23k,CRCW06035K23FKEA,my_footprints:R_0603_1608Metric,False,ellora,charger
+R8,30.1k,CRCW060330K1FKEA,my_footprints:R_0603_1608Metric,False,ellora,charger
+U3,BQ25628RYKR,BQ25628RYKR,my_footprints:RYK0018A-MFG,False,ellora,charger
+C6,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,charger
+C8,10uF,GRM21BR61H106KE43L,my_footprints:C_0805_2012Metric,False,ellora,charger
+C4,4.7uF,GRM188R61E475KE11D,my_footprints:C_0603_1608Metric,False,ellora,charger
+L1,1uH,DFE201612E-1R0M=P2,my_footprints:L_Murata_DFE201612E,False,ellora,charger
+BT1,18650 holder,Keystone 1042,my_footprints:BatteryHolder_Keystone_1042_1x18650,False,ellora,charger
+SW1,QON / POWER,EVP-6AWD40,my_footprints:EVP6AWD40,False,ellora,charger
+JP1,BATTERY / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,charger
+R5,25.5k,CRCW060325K5FKEA,my_footprints:R_0603_1608Metric,False,ellora,charger
+C3,47nF,GRM188R71E473KA01D,my_footprints:C_0603_1608Metric,False,ellora,charger
+J1,USB4110-GF-A,USB4110-GF-A,my_footprints:USB_C_Receptacle_GCT_USB4110,False,ellora,usb
+U1,TPD4E05U06DQAR,TPD4E05U06DQAR,my_footprints:USON-10_2.5x1.0mm_P0.5mm,False,ellora,usb
+J2,TC2030-NL,TC2030-IDC-NL footprint,my_footprints:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical,False,ellora,mcu
+C16,18pF,GRM1885C1H180JA01D,my_footprints:C_0603_1608Metric,False,ellora,mcu
+X1,32.768kHz,FC-135 32.7680KA-A5,my_footprints:XTAL_FC-135_EPS,False,ellora,mcu
+R40,10M,CRCW060310M0FKEA,my_footprints:R_0603_1608Metric,True,ellora,mcu
+C15,18pF,GRM1885C1H180JA01D,my_footprints:C_0603_1608Metric,False,ellora,mcu
+R35,1k,CRCW06031K00FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+D1,150066RV54050,150066RV54050,my_footprints:D_Wurth_WL-SBCD-0606,False,ellora,storage
+R34,1k,CRCW06031K00FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R6,1.2k,CRCW06031K20FKEA,my_footprints:R_0603_1608Metric,False,ellora,charger
+C9,330nF,GRM188R71E334KA01D,my_footprints:C_0603_1608Metric,False,ellora,charger
+TP1,BAT_CELL,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,power
+TP2,VBAT,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,power
+TP3,GND,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,power
+U2,TUSB320IRWBR,TUSB320IRWBR,my_footprints:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,False,ellora,usb
+R3,887k,CRCW0603887KFKEA,my_footprints:R_0603_1608Metric,False,ellora,usb
+R4,100k,CRCW0603100KFKEA,my_footprints:R_0603_1608Metric,False,ellora,usb
+C2,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,usb
+U4,TPS63802DLAR,TPS63802DLAR,my_footprints:TPS63802_DLA0010A,False,ellora,power
+L2,0.47uH,XFL4015-471MEC,my_footprints:Coilcraft_XFL4015,False,ellora,power
+C10,10uF,GRM21BR61H106KE43L,my_footprints:C_0805_2012Metric,False,ellora,power
+C11,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,power
+C12,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,power
+R9,511k,CRCW0603511KFKEA,my_footprints:R_0603_1608Metric,False,ellora,power
+R10,91k,CRCW060391K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,power
+JP2,3V3 / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,power
+R39,100k,CRCW0603100KFKEA,my_footprints:R_0603_1608Metric,False,ellora,power
+TP6,BB_PG,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,power
+U5,TPS2291L02BYCJR,TPS2291L02BYCJR,my_footprints:YCJ0004-C02,False,ellora,power
+JP3,RAK / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,power
+R11,100k,CRCW0603100KFKEA,my_footprints:R_0603_1608Metric,False,ellora,power
+U6,TPS2291L02BYCJR,TPS2291L02BYCJR,my_footprints:YCJ0004-C02,False,ellora,power
+JP4,SD / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,power
+R12,100k,CRCW0603100KFKEA,my_footprints:R_0603_1608Metric,False,ellora,power
+R13,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,mcu
+C17,1uF,GRM188R71E105KA12D,my_footprints:C_0603_1608Metric,False,ellora,mcu
+SW2,RESET / DNP,EVP-6AWD40,my_footprints:EVP6AWD40,True,ellora,mcu
+R14,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,mcu
+SW3,BOOT / DNP,EVP-6AWD40,my_footprints:EVP6AWD40,True,ellora,mcu
+U7,ESP32-S3-WROOM-1U-N16R8,ESP32-S3-WROOM-1U-N16R8,my_footprints:ESP32-S3-WROOM-1U,False,ellora,mcu
+JP5,ESP / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,mcu
+C13,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,mcu
+C14,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,mcu
+R1,22R,CRCW060322R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,usb
+R2,22R,CRCW060322R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,usb
+J3,RAK5146 SPI + GPS,MM60-52B1-E1-R650,my_footprints:JAE_MM60-52B1-E1,False,ellora,rak
+H1,MM60-EZH059-B5-R650,MM60-EZH059-B5-R650,my_footprints:JAE_MM60-EZH059-B5,False,ellora,rak
+TP5,RAK_GPIO8,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,rak
+C19,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,rak
+C20,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,rak
+R17,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R18,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R19,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R20,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+U8,TS5A23166DCUR,TS5A23166DCUR,my_footprints:VSSOP-8_2.3x2mm_P0.5mm,False,ellora,rak
+C21,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,rak
+R36,5.1k,CRCW06035K10FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R37,5.1k,CRCW06035K10FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R21,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R22,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+R23,100k,CRCW0603100KFKEA,my_footprints:R_0603_1608Metric,False,ellora,rak
+J4,DM3AT-SF-PEJM5,DM3AT-SF-PEJM5,my_footprints:microSD_HC_Hirose_DM3AT-SF-PEJM5,False,ellora,storage
+R24,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R25,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R26,33R,CRCW060333R0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R27,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R28,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R29,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R30,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+C22,22uF,GRM21BR61C226ME44L,my_footprints:C_0805_2012Metric,False,ellora,storage
+C23,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,storage
+R38,47k,CRCW060347K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+TP4,SD_DETECT,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,storage
+R31,5.1k,CRCW06035K10FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R32,5.1k,CRCW06035K10FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+R33,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,False,ellora,storage
+J5,JST-SH I2C,SM04B-SRSS-TB(LF)(SN),my_footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,False,ellora,storage
+C25,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,sensors
+U9,TMP117xxDRV,TMP117AIDRVR,my_footprints:TMP117_WSON-6-1EP_2x2mm_P0.65mm_EP_NoPaste,False,ellora,sensors
+JP6,TEMP / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,sensors
+C27,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,sensors
+U10,BMA400,BMA400,my_footprints:QFN_BMA400_BOS,False,ellora,sensors
+C26,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,sensors
+JP7,ACCEL / Otii,PCB solder bridge,my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,False,ellora,sensors
+R41,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,True,ellora,sensors
+TP7,ACCEL_INT,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,sensors
+R42,10k,CRCW060310K0FKEA,my_footprints:R_0603_1608Metric,True,ellora,sensors
+TP8,TEMP / PM_INT_N,PCB test pad,my_footprints:TestPoint_Pad_D1.5mm,False,ellora,sensors
+U11,TS5A23166DCUR,TS5A23166DCUR,my_footprints:VSSOP-8_2.3x2mm_P0.5mm,False,ellora,rak_isolation
+U12,TS5A23166DCUR,TS5A23166DCUR,my_footprints:VSSOP-8_2.3x2mm_P0.5mm,False,ellora,rak_isolation
+C28,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,rak_isolation
+C29,100nF,GRM188R71E104KA01D,my_footprints:C_0603_1608Metric,False,ellora,rak_isolation

@@ -1,0 +1,114 @@
+[
+  {
+    "section": "Battery charging and power path",
+    "source_bounds": [
+      13.97,
+      12.7,
+      106.68,
+      92.71
+    ],
+    "translation_mm": [
+      1.27,
+      22.86
+    ],
+    "physical_components": 17
+  },
+  {
+    "section": "USB-C connector",
+    "source_bounds": [
+      13.97,
+      143.51,
+      68.58,
+      200.66
+    ],
+    "translation_mm": [
+      104.14,
+      -107.95
+    ],
+    "physical_components": 1
+  },
+  {
+    "section": "USB ESD protection",
+    "source_bounds": [
+      69.85,
+      143.51,
+      116.84,
+      182.88
+    ],
+    "translation_mm": [
+      111.76,
+      -107.95
+    ],
+    "physical_components": 1
+  },
+  {
+    "section": "Programming header",
+    "source_bounds": [
+      118.11,
+      143.51,
+      158.75,
+      179.07
+    ],
+    "translation_mm": [
+      119.38,
+      -107.95
+    ],
+    "physical_components": 1
+  },
+  {
+    "section": "LF Crystal",
+    "source_bounds": [
+      107.95,
+      106.68,
+      149.86,
+      135.89
+    ],
+    "translation_mm": [
+      180.34,
+      -71.12
+    ],
+    "physical_components": 4
+  },
+  {
+    "section": "Status LEDs",
+    "source_bounds": [
+      151.13,
+      106.68,
+      189.23,
+      129.54
+    ],
+    "translation_mm": [
+      189.23,
+      -71.12
+    ],
+    "physical_components": 3
+  },
+  {
+    "section": "Temperature sensor",
+    "source_bounds": [
+      13.97,
+      201.93,
+      55.88,
+      250.19
+    ],
+    "translation_mm": [
+      1.27,
+      191.77
+    ],
+    "physical_components": 3
+  },
+  {
+    "section": "Accelerometer",
+    "source_bounds": [
+      57.15,
+      201.93,
+      139.7,
+      254
+    ],
+    "translation_mm": [
+      8.89,
+      191.77
+    ],
+    "physical_components": 4
+  }
+]

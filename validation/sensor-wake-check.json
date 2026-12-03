@@ -1,0 +1,31 @@
+{
+  "gpio1": {
+    "module_pin": 39,
+    "net": "ACCEL_INT",
+    "rtc_gpio": 1,
+    "source": "BMA400 INT1",
+    "mode": "active-low, latched, push-pull; R41 DNP"
+  },
+  "gpio2": {
+    "module_pin": 38,
+    "net": "PM_INT_N",
+    "rtc_gpio": 2,
+    "sources": [
+      "TMP117 ALERT",
+      "BQ25628 INT",
+      "TUSB320 INT_N"
+    ],
+    "mode": "open-drain wired-OR; R33 populated, R42 DNP"
+  },
+  "wake": "EXT1 ANY_LOW, RTC GPIO1 and GPIO2",
+  "removed_components": [
+    "C18",
+    "R15",
+    "R16"
+  ],
+  "vbus_detection": "BQ25628 REG0x1E VBUS_STAT and REG0x21 VBUS_FLAG; VBUS_MASK=0",
+  "new_ics": 0,
+  "strap_pins_used": [],
+  "pcb_unchanged": true,
+  "status": "file/connectivity validated; firmware and hardware wake tests still required"
+}

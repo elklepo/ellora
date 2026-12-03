@@ -1,0 +1,38 @@
+{
+  "socket_reference": "J3",
+  "latch_reference": "H1",
+  "socket_origin_mm": [
+    100.0,
+    120.0
+  ],
+  "latch_origin_mm": [
+    100.0,
+    67.4
+  ],
+  "relative_offset_mm": [
+    0,
+    -52.6
+  ],
+  "locating_hole_row_separation_mm": 50.3,
+  "socket_hole_pitch_mm": 25,
+  "latch_hole_pitch_mm": 24.2,
+  "socket_contact_row_separation_mm": 8.2,
+  "group": "RAK5146_SOCKET_AND_LATCH",
+  "group_locked": true,
+  "footprints_locked": true,
+  "footprints_on_board": [
+    "J3",
+    "H1"
+  ],
+  "tracks": 0,
+  "copper_layers": 4,
+  "models": "Project-local; socket/card and latch are simplified envelopes",
+  "source": "JAE MB-0147-5 p9, SJ105219/SJ105221",
+  "drc": {
+    "non_routing_findings": [
+      "invalid_outline"
+    ],
+    "unconnected_items": 25,
+    "note": "Only socket/latch placed; no host outline or routing yet."
+  }
+}

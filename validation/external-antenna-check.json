@@ -1,0 +1,19 @@
+{
+  "module": "ESP32-S3-WROOM-1U-N16R8",
+  "flash_MB": 16,
+  "PSRAM_MB": 8,
+  "antenna": "External 2.4GHz Wi-Fi/BLE antenna connector on module",
+  "all_exported_pin_nets_unchanged": true,
+  "gpio_assignment_unchanged": true,
+  "sensor_wake_assignment_unchanged": true,
+  "footprint": "my_footprints:ESP32-S3-WROOM-1U",
+  "model": "${KIPRJMOD}/my_3d_models/ESP32-S3-WROOM-1U.STEP",
+  "model_bytes": 8811105,
+  "model_offset_mm": [
+    -9,
+    -9.75,
+    0
+  ],
+  "pcb_unchanged": true,
+  "pcb_sha256": "33b49520086ab0fec847f90a580c9838eee08cced82083649c6aa985e5fbf45f"
+}

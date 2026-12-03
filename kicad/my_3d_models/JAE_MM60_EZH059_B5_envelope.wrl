@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# Simplified Ellora mechanical visualization; not manufacturer CAD.
+Transform { translation 0.0 -0.19685039370078738 0.4330708661417323 children [ Shape { appearance Appearance { material Material { diffuseColor 0.18 0.18 0.18 } } geometry Box { size 4.921259842519685 1.1811023622047243 0.8661417322834646 } } ] }
+Transform { translation -4.763779527559055 -0.905511811023622 0.7775590551181103 children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.7 0.7 } } geometry Box { size 0.8661417322834646 2.6771653543307083 1.5551181102362206 } } ] }
+Transform { translation 4.763779527559055 -0.905511811023622 0.7775590551181103 children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.7 0.7 } } geometry Box { size 0.8661417322834646 2.6771653543307083 1.5551181102362206 } } ] }

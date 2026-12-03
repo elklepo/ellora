@@ -1,0 +1,71 @@
+{
+  "components": [
+    "U8",
+    "U11",
+    "U12"
+  ],
+  "part": "TS5A23166DCUR",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf",
+  "symbol": "Local dual-SPST symbol with manufacturer DCU pin names and numbering",
+  "footprint_model": "Existing project-local VSSOP-8_2.3x2mm_P0.5mm footprint and matching generic package STEP reused",
+  "control": "RAK_EN, active high",
+  "isolated_signals": [
+    "GPS I2C SDA",
+    "GPS I2C SCL",
+    "RAK SPI SCK",
+    "RAK SPI MOSI",
+    "RAK SPI CS_N",
+    "RAK SPI MISO"
+  ],
+  "switch_count": 3,
+  "additional_gpio": 0,
+  "combined_max_supply_uA": 0.9,
+  "max_supply_temperature_C": [
+    -40,
+    85
+  ],
+  "supply_table_V": [
+    3.0,
+    3.6
+  ],
+  "leakage_additional": true,
+  "direct_remaining_signals": [
+    "GPS UART",
+    "GPS PPS",
+    "GPS reset/standby",
+    "RAK concentrator reset"
+  ],
+  "switches": {
+    "U8": {
+      "1": "I2C_SDA",
+      "2": "GPS_SDA",
+      "6": "GPS_SCL",
+      "5": "I2C_SCL",
+      "3": "RAK_EN",
+      "7": "RAK_EN",
+      "8": "+3V3",
+      "4": "GND"
+    },
+    "U11": {
+      "1": "RAK_SCK",
+      "2": "RAK_SCK_ISO",
+      "5": "RAK_MOSI",
+      "6": "RAK_MOSI_ISO",
+      "3": "RAK_EN",
+      "7": "RAK_EN",
+      "8": "+3V3",
+      "4": "GND"
+    },
+    "U12": {
+      "1": "RAK_CS_N",
+      "2": "RAK_CS_ISO",
+      "5": "RAK_MISO",
+      "6": "RAK_MISO_CARD",
+      "3": "RAK_EN",
+      "7": "RAK_EN",
+      "8": "+3V3",
+      "4": "GND"
+    }
+  },
+  "pcb_unchanged": true
+}

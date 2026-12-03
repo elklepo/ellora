@@ -1,0 +1,133 @@
+[
+  [
+    "R_0603_1608Metric",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod"
+  ],
+  [
+    "C_0603_1608Metric",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod"
+  ],
+  [
+    "C_0805_2012Metric",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod"
+  ],
+  [
+    "USB_C_Receptacle_GCT_USB4110",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "USON-10_2.5x1.0mm_P0.5mm",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Package_SON.pretty/USON-10_2.5x1.0mm_P0.5mm.kicad_mod"
+  ],
+  [
+    "RYK0018A-MFG",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "YCJ0004-C02",
+    "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/YCJ0004-C02.kicad_mod"
+  ],
+  [
+    "ESP32-S3-WROOM-1",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/RF_Module.pretty/ESP32-S3-WROOM-1.kicad_mod"
+  ],
+  [
+    "Texas_X2QFN-12_1.6x1.6mm_P0.4mm",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "microSD_HC_Hirose_DM3AT-SF-PEJM5",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_Card.pretty/microSD_HC_Hirose_DM3AT-SF-PEJM5.kicad_mod"
+  ],
+  [
+    "XTAL_FC-135_EPS",
+    "elbrewtor STEP"
+  ],
+  [
+    "BatteryHolder_Keystone_1042_1x18650",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Battery.pretty/BatteryHolder_Keystone_1042_1x18650.kicad_mod"
+  ],
+  [
+    "EVP6AWD40",
+    "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/EVP6AWD40.kicad_mod"
+  ],
+  [
+    "Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "D_Wurth_WL-SBCD-0606",
+    "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/D_Wurth_WL-SBCD-0606.kicad_mod"
+  ],
+  [
+    "L_Murata_DFE201612E",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "TestPoint_Pad_D1.5mm",
+    "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_JST.pretty/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.kicad_mod"
+  ],
+  [
+    "VSSOP-8_2.3x2mm_P0.5mm",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Package_SO.pretty/VSSOP-8_2.3x2mm_P0.5mm.kicad_mod"
+  ],
+  [
+    "JAE_MM60-EZH059-B5",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_PCBEdge.pretty/JAE_MM60-EZH059-Bx_BUS_PCI_Express_Holder.kicad_mod; local simplified latch-envelope VRML"
+  ],
+  {
+    "source": "Sibling elbrewtor KiCad schematic and custom footprint library",
+    "components": [
+      "U9 TMP117AIDRVR",
+      "U10 BMA400"
+    ],
+    "footprints": [
+      "TMP117_WSON-6-1EP_2x2mm_P0.65mm_EP_NoPaste",
+      "QFN_BMA400_BOS"
+    ],
+    "models": [
+      "Sensor__WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.step",
+      "QFN_BMA400_BOS.step"
+    ],
+    "pcb_modified": false
+  },
+  {
+    "component": "U7 ESP32-S3-WROOM-1U-N16R8",
+    "footprint_source": "https://github.com/espressif/kicad-libraries/blob/main/footprints/Espressif.pretty/ESP32-S3-WROOM-1U.kicad_mod",
+    "model_source": "https://github.com/espressif/kicad-libraries/blob/main/3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1U.STEP",
+    "model_transform": "Vendor offset (-9,-9.75,0 mm), unit scale, zero rotation; preserved",
+    "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+  },
+  {
+    "components": [
+      "U8",
+      "U11",
+      "U12"
+    ],
+    "part": "TS5A23166DCUR",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf",
+    "symbol": "Local dual-SPST symbol with manufacturer DCU pin names and numbering",
+    "footprint_model": "Existing project-local VSSOP-8_2.3x2mm_P0.5mm footprint and matching generic package STEP reused",
+    "control": "RAK_EN, active high",
+    "isolated_signals": [
+      "GPS I2C SDA",
+      "GPS I2C SCL",
+      "RAK SPI SCK",
+      "RAK SPI MOSI",
+      "RAK SPI CS_N",
+      "RAK SPI MISO"
+    ]
+  }
+]
