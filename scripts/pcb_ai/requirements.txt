@@ -1,0 +1,13 @@
+# Versions from elbrewtor's working Python 3.12 KRT environment (v0.24.3).
+absl-py==2.5.1
+immutabledict==4.3.1
+numpy==2.5.5
+ortools==9.15.6755
+pandas==3.1.2
+pillow==13.0.0
+protobuf==6.33.6
+python-dateutil==4.0.0
+scipy==1.18.1
+shapely==2.2.0
+typing_extensions==4.16.0
+tzdata==2026.6

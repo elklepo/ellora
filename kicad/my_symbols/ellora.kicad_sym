@@ -1,6 +1,165 @@
 (kicad_symbol_lib
   (version 20241209)
   (generator "kicad_symbol_editor")
+  (symbol "MountingHole"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "H"
+      (at 0 5.08 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MountingHole"
+      (at 0 3.175 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "my_footprints:MountingHole_3.2mm_M3"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Mounting Hole without connection"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "mounting hole"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "MountingHole*"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "MountingHole_0_1"
+      (circle
+        (center 0 0)
+        (radius 1.27)
+        (stroke
+          (width 1.27)
+          (type default))
+        (fill
+          (type none))))
+    (embedded_fonts no))
+  (symbol "MountingHole_Pad"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "H"
+      (at 0 6.35 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MountingHole_Pad"
+      (at 0 4.445 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "my_footprints:MountingHole_3.2mm_M3_Pad_Via"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Mounting Hole with connection"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "mounting hole"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "MountingHole*Pad*"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "MountingHole_Pad_0_1"
+      (circle
+        (center 0 1.27)
+        (radius 1.27)
+        (stroke
+          (width 1.27)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "MountingHole_Pad_1_1"
+      (pin input line
+        (at 0 -2.54 90)
+        (length 2.54)
+        (name "1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
   (symbol "R"
     (pin_numbers
       (hide yes))
@@ -11538,6 +11697,228 @@
             (font
               (size 1 1))))
         (number "8"
+          (effects
+            (font
+              (size 0.9 0.9))))))
+    (embedded_fonts no))
+  (symbol "TPS638221"
+    (pin_names
+      (offset 0.8))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "U"
+      (at 0 10.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TPS638221"
+      (at 0 8.62 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "my_footprints:TPS638221_YBG0015_C01"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps638221.pdf"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Description" ""
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "TPS638221_0_1"
+      (rectangle
+        (start -7.62 12.7)
+        (end 7.62 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS638221_1_1"
+      (pin input line
+        (at -12.7 2.54 0)
+        (length 5.08)
+        (name "EN"
+          (effects
+            (font
+              (size 1 1))))
+        (number "A1"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_in line
+        (at -12.7 7.62 0)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1 1))))
+        (number "A2"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_in line
+        (at -12.7 10.16 0)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1 1))))
+        (number "A3"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin input line
+        (at -12.7 -2.54 0)
+        (length 5.08)
+        (name "MODE"
+          (effects
+            (font
+              (size 1 1))))
+        (number "B1"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin passive line
+        (at -5.08 17.78 270)
+        (length 5.08)
+        (name "LX1"
+          (effects
+            (font
+              (size 1 1))))
+        (number "B2"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin passive line
+        (at -2.54 17.78 270)
+        (length 5.08)
+        (name "LX1"
+          (effects
+            (font
+              (size 1 1))))
+        (number "B3"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_in line
+        (at -5.08 -15.24 90)
+        (length 5.08)
+        (name "AGND"
+          (effects
+            (font
+              (size 1 1))))
+        (number "C1"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_in line
+        (at 0 -15.24 90)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1 1))))
+        (number "C2"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_in line
+        (at 2.54 -15.24 90)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1 1))))
+        (number "C3"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin input line
+        (at 5.08 -15.24 90)
+        (length 5.08)
+        (name "FB"
+          (effects
+            (font
+              (size 1 1))))
+        (number "D1"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin passive line
+        (at 2.54 17.78 270)
+        (length 5.08)
+        (name "LX2"
+          (effects
+            (font
+              (size 1 1))))
+        (number "D2"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin passive line
+        (at 5.08 17.78 270)
+        (length 5.08)
+        (name "LX2"
+          (effects
+            (font
+              (size 1 1))))
+        (number "D3"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin open_collector line
+        (at 12.7 -5.08 180)
+        (length 5.08)
+        (name "PG"
+          (effects
+            (font
+              (size 1 1))))
+        (number "E1"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin power_out line
+        (at 12.7 10.16 180)
+        (length 5.08)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1 1))))
+        (number "E2"
+          (effects
+            (font
+              (size 0.9 0.9)))))
+      (pin passive line
+        (at 12.7 7.62 180)
+        (length 5.08)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1 1))))
+        (number "E3"
           (effects
             (font
               (size 0.9 0.9))))))

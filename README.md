@@ -3,17 +3,25 @@
 KiCad 10 schematic for a battery / USB host carrier for **RAK5146 SPI + GPS**.
 
 Open **[kicad/ellora.kicad_pro](kicad/ellora.kicad_pro)**, then its schematic.
-All circuitry is on **one 680 x 470 mm sheet**, with separate functional sections
-for USB, charging, power conversion, ESP32, RAK and storage. Electrical
-connections use direct local wires and plain net labels, following elbrewtor’s style.
-The charger, USB-C, USB ESD, programming, LF crystal, LED, BMA400 and TMP117 sections preserve
-elbrewtor’s component placement and wire geometry, with the adaptations recorded
-in [hardware notes](docs/HARDWARE.md#schematic-section-reuse).
+OpenCode agents and PCB tooling: [setup guide](docs/PCB_AI_ROUTING_SETUP.md).
+All circuitry is on **one A2 landscape sheet (594 × 420 mm)**, organized into
+numbered power, controller, radio, storage and sensor sections. Compact local
+wiring and net labels keep related components together; programming, crystal
+and LED circuits sit beside the controller. Source-circuit adaptations are
+recorded in [hardware notes](docs/HARDWARE.md#schematic-section-reuse).
 
-The schematic is revision A0. The initial **[PCB](kicad/ellora.kicad_pcb)** now
-contains only socket J3 and matching quick-release latch H1, precisely placed,
-grouped and locked. It has no routing or host-board outline yet; other components
-have not been placed.
+The schematic is revision A0. The **[PCB](kicad/ellora.kicad_pcb)** contains
+114 footprints on a 70 x 100 mm rounded outline. Socket J3 and matching
+quick-release latch H1 are precisely placed, grouped and locked (RAK axis at
+x = 100); the battery holder BT1 and thermistor TH1 sit on the **front** in
+a second locked group at elbrewtor's exact relative position (flipped to the
+component side for single-side hand assembly); the ESP32 module
+sits above the RAK, the microSD socket sits under the RAK card, the USB-C
+receptacle is centered on the bottom edge, and four M3 mounting holes (H4
+grounded) sit in corners whose fillets are concentric with the holes. The
+back side is completely component-free. The
+remaining support components retain their staging positions east of the
+outline and there is no routing yet.
 
 ## Included hardware
 
@@ -21,7 +29,7 @@ have not been placed.
 - RAK5146-215 (EU868 SPI + GPS) in a JAE MM60-52B1-E1-R650 socket. The plug-in
   RAK module is a separate purchase, in addition to socket J3.
 - BQ25628 charger / power path, protected single-cell battery, 103AT thermistor.
-- TPS63802 3.3 V converter; separate TPS2291L02 switches for RAK and microSD.
+- TPS638221 3.3 V converter; separate TPS2291L02 switches for RAK and microSD.
 - TUSB320IRWBR sink controller, with CC pins connected directly. **No external
   CC ESD protection, CC protection footprints, or external CC pull-downs.**
 - Elbrewtor's TPD4E05U06DQAR for USB D+/D- protection.
@@ -79,9 +87,11 @@ origin offset is **(0, -52.60 mm)** because the latch's locating holes are at
 local Y = +2.30 mm. Group `RAK5146_SOCKET_AND_LATCH` and both footprints are
 locked. Unlock the group and its members before repositioning the assembly.
 The card outline and datum notes are on Dwgs.User and belong to the group.
-Placement checks pass and schematic ERC reports zero violations. The initial
-board's DRC report contains the expected missing-outline finding and 25 unrouted
-connections; it is not a fabrication-ready board.
+The latest [reference-placement check](validation/rak-reference-check.json)
+confirms that all other footprints are unchanged. Native DRC has 271 violations
+and 318 unrouted connections in this staged board, versus 273 and 318 before
+the pair was placed; individual comparison finds no new violations and two
+removed silkscreen overlaps. It is not a fabrication-ready board.
 
 Open `kicad/ellora.kicad_pro` in KiCad Project Manager and launch both editors
 from that project. **Tools → Update PCB from Schematic (F8)** opens the update

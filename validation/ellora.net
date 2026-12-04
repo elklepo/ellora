@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/jklepack/repos/ellora/kicad/ellora.kicad_sch")
-		(date "2026-11-30T20:56:55")
+		(date "2026-12-04T16:57:37")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -12,7 +12,7 @@
 				(title "Ellora - battery / USB RAK5146 carrier")
 				(company "Ellora")
 				(rev "A0")
-				(date "2026-11-25")
+				(date "2026-12-04")
 				(source "ellora.kicad_sch")
 				(comment
 					(number "1")
@@ -144,7 +144,7 @@
 			(ref "C1")
 			(value "1uF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C10. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
+			(description "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
 			(fields
 				(field
 					(name "Part Number") "GRM188R71E105KA12D")
@@ -158,7 +158,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C10. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
+					(name "Description") "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1977,6 +1977,66 @@
 			)
 		)
 		(comp
+			(ref "C30")
+			(value "100nF")
+			(footprint "my_footprints:C_0603_1608Metric")
+			(description "100 nF output bypass; place closest to U4 VOUT balls. TI TPS638221 section 8.2.1.2.2.")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "my_footprints:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF output bypass; place closest to U4 VOUT balls. TI TPS638221 section 8.2.1.2.2.")
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "C")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "69456156-280b-454e-a05f-853d70775f0d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "D1")
 			(value "150066RV54050")
 			(footprint "my_footprints:D_Wurth_WL-SBCD-0606")
@@ -2190,6 +2250,210 @@
 							(num "MP")
 						)
 					)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "MountingHole")
+			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "64d32a29-9dd5-4bdf-a381-74ec18b19d50")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "MountingHole")
+			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "39d01f21-8f35-40ab-a366-766093fd08a4")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "MountingHole_Pad")
+			(footprint "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+			(fields
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*Pad*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c686765-4f25-4d20-b6c9-8c9138c6ee1b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H5")
+			(value "MountingHole")
+			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5b38a2e2-8445-42e3-ab5d-a5a999bba92f")
+			(units
+				(unit
+					(name "A")
+					(pins)
 				)
 			)
 		)
@@ -3068,7 +3332,7 @@
 			(ref "JP6")
 			(value "TEMP / Otii")
 			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
-			(description "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U5 V+/C16).")
+			(description "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
 			(fields
 				(field
 					(name "MPN") "PCB solder bridge")
@@ -3080,7 +3344,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U5 V+/C16).")
+					(name "Description") "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3137,7 +3401,7 @@
 			(ref "JP7")
 			(value "ACCEL / Otii")
 			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
-			(description "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U6 VDD, VDDIO, CSB).")
+			(description "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
 			(fields
 				(field
 					(name "MPN") "PCB solder bridge")
@@ -3149,7 +3413,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U6 VDD, VDDIO, CSB).")
+					(name "Description") "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3336,19 +3600,19 @@
 		)
 		(comp
 			(ref "R1")
-			(value "22R")
+			(value "33R")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "33 ohm USB D+ series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060322R0FKEA")
+					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "33 ohm USB D+ series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3357,7 +3621,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060322R0FKEA")
+				(value "CRCW060333R0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -3396,19 +3660,19 @@
 		)
 		(comp
 			(ref "R2")
-			(value "22R")
+			(value "33R")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "33 ohm USB D- series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060322R0FKEA")
+					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "33 ohm USB D- series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3417,7 +3681,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060322R0FKEA")
+				(value "CRCW060333R0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -3836,126 +4100,6 @@
 				(tstamps "/")
 			)
 			(tstamps "2643d46c-dd62-5297-8e7a-2133e78782e1")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R9")
-			(value "511k")
-			(footprint "my_footprints:R_0603_1608Metric")
-			(fields
-				(field
-					(name "MPN") "CRCW0603511KFKEA")
-				(field
-					(name "Footprint") "my_footprints:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "R")
-				(description "Resistor, small symbol")
-			)
-			(property
-				(name "MPN")
-				(value "CRCW0603511KFKEA")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "c1086f85-7646-5610-8f8e-4e3bfcb9acfa")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R10")
-			(value "91k")
-			(footprint "my_footprints:R_0603_1608Metric")
-			(fields
-				(field
-					(name "MPN") "CRCW060391K0FKEA")
-				(field
-					(name "Footprint") "my_footprints:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "R")
-				(description "Resistor, small symbol")
-			)
-			(property
-				(name "MPN")
-				(value "CRCW060391K0FKEA")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "4d88546f-2d5a-5f2a-91d1-fc0a5b52c90d")
 			(units
 				(unit
 					(name "A")
@@ -4392,19 +4536,19 @@
 		)
 		(comp
 			(ref "R20")
-			(value "47k")
+			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k RAK CS pull-up to switched +3V3_RAK; CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "10k RAK CS pull-up to switched +3V3_RAK; CRCW060310K0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -4413,7 +4557,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW060310K0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -4812,19 +4956,19 @@
 		)
 		(comp
 			(ref "R27")
-			(value "47k")
+			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -4833,7 +4977,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW060310K0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -4872,19 +5016,19 @@
 		)
 		(comp
 			(ref "R28")
-			(value "47k")
+			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -4893,7 +5037,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW060310K0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -4932,19 +5076,19 @@
 		)
 		(comp
 			(ref "R29")
-			(value "47k")
+			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -4953,7 +5097,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW060310K0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -4992,19 +5136,19 @@
 		)
 		(comp
 			(ref "R30")
-			(value "47k")
+			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5013,7 +5157,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW060310K0FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5052,19 +5196,19 @@
 		)
 		(comp
 			(ref "R31")
-			(value "5.1k")
+			(value "5.23k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW06035K10FKEA")
+					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5073,7 +5217,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06035K10FKEA")
+				(value "CRCW06035K23FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5112,19 +5256,19 @@
 		)
 		(comp
 			(ref "R32")
-			(value "5.1k")
+			(value "5.23k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW06035K10FKEA")
+					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5133,7 +5277,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06035K10FKEA")
+				(value "CRCW06035K23FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5232,23 +5376,23 @@
 		)
 		(comp
 			(ref "R34")
-			(value "1k")
+			(value "1.2k")
 			(footprint "my_footprints:R_0603_1608Metric")
-			(description "1 kOhm, 0603, +/-1%, 0.1 W; green LED series resistor from +3.3 V, ~1.3 mA through the green die (VF 2.0 V typ; GPIO18 / G_LED_SINK). Same part as R20; balance red/green brightness with LEDC PWM. Vishay CRCW06031K00FKEA.")
+			(description "1.2 kOhm, 0603, +/-1%, 0.1 W; green LED series resistor from +3.3 V, ~1.1 mA through the green die (VF 2.0 V typ; GPIO48 / G_LED_SINK). Same part as R35. Vishay CRCW06031K20FKEA.")
 			(fields
 				(field
 					(name "Part Number") "CRCW06031K00FKEA")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
-					(name "MPN") "CRCW06031K00FKEA")
+					(name "MPN") "CRCW06031K20FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1 kOhm, 0603, +/-1%, 0.1 W; green LED series resistor from +3.3 V, ~1.3 mA through the green die (VF 2.0 V typ; GPIO18 / G_LED_SINK). Same part as R20; balance red/green brightness with LEDC PWM. Vishay CRCW06031K00FKEA.")
+					(name "Description") "1.2 kOhm, 0603, +/-1%, 0.1 W; green LED series resistor from +3.3 V, ~1.1 mA through the green die (VF 2.0 V typ; GPIO48 / G_LED_SINK). Same part as R35. Vishay CRCW06031K20FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5265,7 +5409,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06031K00FKEA")
+				(value "CRCW06031K20FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5304,23 +5448,23 @@
 		)
 		(comp
 			(ref "R35")
-			(value "1k")
+			(value "1.2k")
 			(footprint "my_footprints:R_0603_1608Metric")
-			(description "1 kOhm, 0603, +/-1%, 0.1 W; red LED series resistor from +3.3 V, ~1.3 mA through the red die (VF 2.0 V typ; GPIO19 / R_LED_SINK). Vishay CRCW06031K00FKEA.")
+			(description "1.2 kOhm, 0603, +/-1%, 0.1 W; red LED series resistor from +3.3 V, ~1.1 mA through the red die (VF 2.0 V typ; GPIO47 / R_LED_SINK). Same part as R34. Vishay CRCW06031K20FKEA.")
 			(fields
 				(field
 					(name "Part Number") "CRCW06031K00FKEA")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
-					(name "MPN") "CRCW06031K00FKEA")
+					(name "MPN") "CRCW06031K20FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1 kOhm, 0603, +/-1%, 0.1 W; red LED series resistor from +3.3 V, ~1.3 mA through the red die (VF 2.0 V typ; GPIO19 / R_LED_SINK). Vishay CRCW06031K00FKEA.")
+					(name "Description") "1.2 kOhm, 0603, +/-1%, 0.1 W; red LED series resistor from +3.3 V, ~1.1 mA through the red die (VF 2.0 V typ; GPIO47 / R_LED_SINK). Same part as R34. Vishay CRCW06031K20FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5337,7 +5481,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06031K00FKEA")
+				(value "CRCW06031K20FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5376,19 +5520,19 @@
 		)
 		(comp
 			(ref "R36")
-			(value "5.1k")
+			(value "5.23k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW06035K10FKEA")
+					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5397,7 +5541,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06035K10FKEA")
+				(value "CRCW06035K23FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5436,19 +5580,19 @@
 		)
 		(comp
 			(ref "R37")
-			(value "5.1k")
+			(value "5.23k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW06035K10FKEA")
+					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5457,7 +5601,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW06035K10FKEA")
+				(value "CRCW06035K23FKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5496,19 +5640,19 @@
 		)
 		(comp
 			(ref "R38")
-			(value "47k")
+			(value "100k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(description "100k card-detect pull-up to switched +3V3_SD; CRCW0603100KFKEA.")
 			(fields
 				(field
-					(name "MPN") "CRCW060347K0FKEA")
+					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "100k card-detect pull-up to switched +3V3_SD; CRCW0603100KFKEA.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5517,7 +5661,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060347K0FKEA")
+				(value "CRCW0603100KFKEA")
 			)
 			(property
 				(name "Sheetname")
@@ -5768,7 +5912,7 @@
 			(ref "R42")
 			(value "10k")
 			(footprint "my_footprints:R_0603_1608Metric")
-			(description "10 kOhm, 0603, +/-1%, 0.1 W, <=100 ppm/K; TEMP_INT pull-up to +3.3 V (TMP117 ALERT is open-drain). Populated; idle current is leakage only while ALERT is released. Vishay CRCW060310K0FKEA.")
+			(description "DNP. Optional extra PM_INT_N pull-up; R33 already pulls up shared TMP117/charger/CC interrupt. Not required for temperature wake.")
 			(fields
 				(field
 					(name "Part Number") "CRCW060310K0FKEA")
@@ -5782,7 +5926,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10 kOhm, 0603, +/-1%, 0.1 W, <=100 ppm/K; TEMP_INT pull-up to +3.3 V (TMP117 ALERT is open-drain). Populated; idle current is leakage only while ALERT is released. Vishay CRCW060310K0FKEA.")
+					(name "Description") "DNP. Optional extra PM_INT_N pull-up; R33 already pulls up shared TMP117/charger/CC interrupt. Not required for temperature wake.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -5825,6 +5969,66 @@
 				(tstamps "/")
 			)
 			(tstamps "9b73bd7b-3a99-52b2-8150-a557a74abc0d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R43")
+			(value "10k")
+			(footprint "my_footprints:R_0603_1608Metric")
+			(description "10k microSD CMD pull-up on card side of R25 to switched +3V3_SD; CRCW060310K0FKEA.")
+			(fields
+				(field
+					(name "MPN") "CRCW060310K0FKEA")
+				(field
+					(name "Footprint") "my_footprints:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10k microSD CMD pull-up on card side of R25 to switched +3V3_SD; CRCW060310K0FKEA.")
+			)
+			(libsource
+				(lib "my_symbols")
+				(part "R")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CRCW060310K0FKEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ellora.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "09c58121-6a3a-4f24-93e6-2aacf2256396")
 			(units
 				(unit
 					(name "A")
@@ -6028,9 +6232,9 @@
 		(comp
 			(ref "TH1")
 			(value "103AT-4-70374")
-			(footprint "my_footprints:SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief")
+			(footprint "my_footprints:R_0402_1005Metric_elBrewtor_Silk")
 			(datasheet "https://www.mouser.pl/en/ProductDetail/Semitec/103AT-4-70374?qs=wgO0AD0o1vuCg8Z%2FaBXryQ%3D%3D")
-			(description "Battery NTC, SEMITEC 103AT-4-70374 (103AT series, 10 kOhm at 25 C, B25/85 = 3435 K), leaded, wired to solder pads; bond to the cell body. R2/R3 match TI's 103AT divider.")
+			(description "Battery NTC, SEMITEC 103AT-4-70374 (103AT series, 10 kOhm at 25 C, B25/85 = 3435 K), leaded, wired to solder pads; bond to the cell body. R7/R8 match TI's 103AT divider.")
 			(fields
 				(field
 					(name "Manufacturer") "SEMITEC")
@@ -6039,11 +6243,11 @@
 				(field
 					(name "MPN") "103AT-4-70374")
 				(field
-					(name "Footprint") "my_footprints:SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief")
+					(name "Footprint") "my_footprints:R_0402_1005Metric_elBrewtor_Silk")
 				(field
 					(name "Datasheet") "https://www.mouser.pl/en/ProductDetail/Semitec/103AT-4-70374?qs=wgO0AD0o1vuCg8Z%2FaBXryQ%3D%3D")
 				(field
-					(name "Description") "Battery NTC, SEMITEC 103AT-4-70374 (103AT series, 10 kOhm at 25 C, B25/85 = 3435 K), leaded, wired to solder pads; bond to the cell body. R2/R3 match TI's 103AT divider.")
+					(name "Description") "Battery NTC, SEMITEC 103AT-4-70374 (103AT series, 10 kOhm at 25 C, B25/85 = 3435 K), leaded, wired to solder pads; bond to the cell body. R7/R8 match TI's 103AT divider.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -6861,28 +7065,28 @@
 		)
 		(comp
 			(ref "U4")
-			(value "TPS63802DLAR")
-			(footprint "my_footprints:TPS63802_DLA0010A")
-			(datasheet "https://www.ti.com/lit/ds/symlink/tps63802.pdf")
+			(value "TPS638221YBGR")
+			(footprint "my_footprints:TPS638221_YBG0015_C01")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps638221.pdf")
+			(description "TI TPS638221YBGR low-IQ buck-boost converter, fixed 3.3 V when FB is tied to AGND; YBG 15-ball DSBGA, 2.029 x 1.257 mm, 0.4 mm pitch.")
 			(fields
 				(field
-					(name "MPN") "TPS63802DLAR")
+					(name "MPN") "TPS638221YBGR")
 				(field
-					(name "Footprint") "my_footprints:TPS63802_DLA0010A")
+					(name "Footprint") "my_footprints:TPS638221_YBG0015_C01")
 				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps63802.pdf")
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps638221.pdf")
 				(field
-					(name "Description")
-				)
+					(name "Description") "TI TPS638221YBGR low-IQ buck-boost converter, fixed 3.3 V when FB is tied to AGND; YBG 15-ball DSBGA, 2.029 x 1.257 mm, 0.4 mm pitch.")
 			)
 			(libsource
 				(lib "my_symbols")
-				(part "TPS63802")
+				(part "TPS638221")
 				(description "")
 			)
 			(property
 				(name "MPN")
-				(value "TPS63802DLAR")
+				(value "TPS638221YBGR")
 			)
 			(property
 				(name "Sheetname")
@@ -6902,34 +7106,49 @@
 					(name "A")
 					(pins
 						(pin
-							(num "10")
+							(num "A3")
 						)
 						(pin
-							(num "1")
+							(num "A2")
 						)
 						(pin
-							(num "2")
+							(num "A1")
 						)
 						(pin
-							(num "9")
+							(num "B1")
 						)
 						(pin
-							(num "3")
+							(num "B2")
 						)
 						(pin
-							(num "8")
+							(num "C1")
 						)
 						(pin
-							(num "7")
+							(num "B3")
 						)
 						(pin
-							(num "6")
+							(num "C2")
 						)
 						(pin
-							(num "4")
+							(num "D2")
 						)
 						(pin
-							(num "5")
+							(num "C3")
+						)
+						(pin
+							(num "D3")
+						)
+						(pin
+							(num "D1")
+						)
+						(pin
+							(num "E2")
+						)
+						(pin
+							(num "E3")
+						)
+						(pin
+							(num "E1")
 						)
 					)
 				)
@@ -7312,7 +7531,7 @@
 		)
 		(comp
 			(ref "U9")
-			(value "TMP117xxDRV")
+			(value "TMP117AIDRVR")
 			(footprint "my_footprints:TMP117_WSON-6-1EP_2x2mm_P0.65mm_EP_NoPaste")
 			(datasheet "https://www.ti.com/lit/ds/symlink/tmp117.pdf")
 			(description "TMP117 digital temperature sensor, WSON-6 (DRV). Thermal pad is not connected to device GND: per TI layout note it is left unsoldered on a rigid PCB (footprint has EP copper, no paste, no net).")
@@ -8997,6 +9216,55 @@
 		)
 		(libpart
 			(lib "my_symbols")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
+			(lib "my_symbols")
+			(part "MountingHole_Pad")
+			(description "Mounting Hole with connection")
+			(footprints
+				(fp "MountingHole*Pad*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole_Pad")
+				(field
+					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole with connection")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "my_symbols")
 			(part "R")
 			(description "Resistor, small symbol")
 			(footprints
@@ -9390,71 +9658,96 @@
 		)
 		(libpart
 			(lib "my_symbols")
-			(part "TPS63802")
+			(part "TPS638221")
+			(docs "https://www.ti.com/lit/ds/symlink/tps638221.pdf")
 			(fields
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "TPS63802")
+					(name "Value") "TPS638221")
 				(field
-					(name "Footprint") "my_footprints:TPS63802_DLA0010A")
+					(name "Footprint") "my_footprints:TPS638221_YBG0015_C01")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps638221.pdf")
 				(field
 					(name "Description")
 				)
 			)
 			(pins
 				(pin
-					(num "1")
+					(num "A1")
 					(name "EN")
 					(type "input")
 				)
 				(pin
-					(num "2")
+					(num "A2")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "A3")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "B1")
 					(name "MODE")
 					(type "input")
 				)
 				(pin
-					(num "3")
+					(num "B2")
+					(name "LX1")
+					(type "passive")
+				)
+				(pin
+					(num "B3")
+					(name "LX1")
+					(type "passive")
+				)
+				(pin
+					(num "C1")
 					(name "AGND")
 					(type "power_in")
 				)
 				(pin
-					(num "4")
-					(name "FB")
-					(type "input")
-				)
-				(pin
-					(num "5")
-					(name "PG")
-					(type "open_collector")
-				)
-				(pin
-					(num "6")
-					(name "VOUT")
-					(type "power_out")
-				)
-				(pin
-					(num "7")
-					(name "L2")
-					(type "passive")
-				)
-				(pin
-					(num "8")
+					(num "C2")
 					(name "GND")
 					(type "power_in")
 				)
 				(pin
-					(num "9")
-					(name "L1")
+					(num "C3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "D1")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "D2")
+					(name "LX2")
 					(type "passive")
 				)
 				(pin
-					(num "10")
-					(name "VIN")
-					(type "power_in")
+					(num "D3")
+					(name "LX2")
+					(type "passive")
+				)
+				(pin
+					(num "E1")
+					(name "PG")
+					(type "open_collector")
+				)
+				(pin
+					(num "E2")
+					(name "VOUT")
+					(type "power_out")
+				)
+				(pin
+					(num "E3")
+					(name "VOUT")
+					(type "passive")
 				)
 			)
 		)
@@ -10021,6 +10314,11 @@
 				(pin "1")
 				(pintype "passive")
 			)
+			(node
+				(ref "R43")
+				(pin "1")
+				(pintype "passive")
+			)
 		)
 		(net
 			(code "5")
@@ -10093,21 +10391,27 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "JP2")
 				(pin "1")
 				(pinfunction "A_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R9")
-				(pin "1")
-				(pintype "passive")
+				(ref "U4")
+				(pin "E2")
+				(pinfunction "VOUT_E2")
+				(pintype "power_out")
 			)
 			(node
 				(ref "U4")
-				(pin "6")
-				(pinfunction "VOUT_6")
-				(pintype "power_out")
+				(pin "E3")
+				(pinfunction "VOUT_E3")
+				(pintype "passive")
 			)
 		)
 		(net
@@ -10205,27 +10509,6 @@
 		)
 		(net
 			(code "12")
-			(name "/BB_FB")
-			(class "Default")
-			(node
-				(ref "R10")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R9")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U4")
-				(pin "4")
-				(pinfunction "FB_4")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "13")
 			(name "/BB_L1")
 			(class "Default")
 			(node
@@ -10236,13 +10519,19 @@
 			)
 			(node
 				(ref "U4")
-				(pin "9")
-				(pinfunction "L1_9")
+				(pin "B2")
+				(pinfunction "LX1_B2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "B3")
+				(pinfunction "LX1_B3")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "14")
+			(code "13")
 			(name "/BB_L2")
 			(class "Default")
 			(node
@@ -10253,13 +10542,19 @@
 			)
 			(node
 				(ref "U4")
-				(pin "7")
-				(pinfunction "L2_7")
+				(pin "D2")
+				(pinfunction "LX2_D2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "D3")
+				(pinfunction "LX2_D3")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "15")
+			(code "14")
 			(name "/BB_PG")
 			(class "Default")
 			(node
@@ -10275,13 +10570,13 @@
 			)
 			(node
 				(ref "U4")
-				(pin "5")
-				(pinfunction "PG_5")
+				(pin "E1")
+				(pinfunction "PG_E1")
 				(pintype "open_collector")
 			)
 		)
 		(net
-			(code "16")
+			(code "15")
 			(name "/CC1")
 			(class "Default")
 			(node
@@ -10298,7 +10593,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "16")
 			(name "/CC2")
 			(class "Default")
 			(node
@@ -10315,7 +10610,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "17")
 			(name "/CC_EN_N")
 			(class "Default")
 			(node
@@ -10337,7 +10632,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "18")
 			(name "/CC_VBUS_DET")
 			(class "Default")
 			(node
@@ -10353,7 +10648,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "19")
 			(name "/CHG_BTST")
 			(class "Default")
 			(node
@@ -10369,7 +10664,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "20")
 			(name "/CHG_ILIM")
 			(class "Default")
 			(node
@@ -10390,7 +10685,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "21")
 			(name "/CHG_PMID")
 			(class "Default")
 			(node
@@ -10411,7 +10706,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "22")
 			(name "/CHG_REGN")
 			(class "Default")
 			(node
@@ -10427,7 +10722,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "23")
 			(name "/CHG_SW")
 			(class "Default")
 			(node
@@ -10449,7 +10744,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "24")
 			(name "/ESP_BOOT")
 			(class "Default")
 			(node
@@ -10476,7 +10771,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "25")
 			(name "/ESP_EN")
 			(class "Default")
 			(node
@@ -10508,7 +10803,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "26")
 			(name "/GPS_HOST_RX")
 			(class "Default")
 			(node
@@ -10525,7 +10820,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "27")
 			(name "/GPS_HOST_TX")
 			(class "Default")
 			(node
@@ -10542,7 +10837,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "28")
 			(name "/GPS_PPS")
 			(class "Default")
 			(node
@@ -10559,7 +10854,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "29")
 			(name "/GPS_RESET_N")
 			(class "Default")
 			(node
@@ -10581,7 +10876,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "30")
 			(name "/GPS_SCL")
 			(class "Default")
 			(node
@@ -10603,7 +10898,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "31")
 			(name "/GPS_SDA")
 			(class "Default")
 			(node
@@ -10625,7 +10920,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "32")
 			(name "/GPS_STANDBY_N")
 			(class "Default")
 			(node
@@ -10647,7 +10942,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "33")
 			(name "/I2C_SCL")
 			(class "Default")
 			(node
@@ -10699,7 +10994,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "34")
 			(name "/I2C_SDA")
 			(class "Default")
 			(node
@@ -10751,7 +11046,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "35")
 			(name "/ILIM_RC")
 			(class "Default")
 			(node
@@ -10766,7 +11061,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "36")
 			(name "/LED_GREEN")
 			(class "Default")
 			(node
@@ -10783,7 +11078,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "37")
 			(name "/LED_GREEN_A")
 			(class "Default")
 			(node
@@ -10799,7 +11094,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "38")
 			(name "/LED_RED")
 			(class "Default")
 			(node
@@ -10816,7 +11111,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "39")
 			(name "/LED_RED_A")
 			(class "Default")
 			(node
@@ -10832,7 +11127,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "40")
 			(name "/PM_INT_N")
 			(class "Default")
 			(node
@@ -10877,7 +11172,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "41")
 			(name "/QON_N")
 			(class "Default")
 			(node
@@ -10894,7 +11189,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "42")
 			(name "/RAK_CS_CARD")
 			(class "Default")
 			(node
@@ -10915,7 +11210,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "43")
 			(name "/RAK_CS_ISO")
 			(class "Default")
 			(node
@@ -10931,7 +11226,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "44")
 			(name "/RAK_CS_N")
 			(class "Default")
 			(node
@@ -10948,7 +11243,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "45")
 			(name "/RAK_EN")
 			(class "Default")
 			(node
@@ -11006,7 +11301,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "46")
 			(name "/RAK_GPIO8")
 			(class "Default")
 			(node
@@ -11023,7 +11318,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "47")
 			(name "/RAK_MISO")
 			(class "Default")
 			(node
@@ -11040,7 +11335,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "48")
 			(name "/RAK_MISO_CARD")
 			(class "Default")
 			(node
@@ -11057,7 +11352,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "49")
 			(name "/RAK_MOSI")
 			(class "Default")
 			(node
@@ -11074,7 +11369,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "50")
 			(name "/RAK_MOSI_CARD")
 			(class "Default")
 			(node
@@ -11090,7 +11385,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "51")
 			(name "/RAK_MOSI_ISO")
 			(class "Default")
 			(node
@@ -11106,7 +11401,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "52")
 			(name "/RAK_RESET")
 			(class "Default")
 			(node
@@ -11128,7 +11423,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "53")
 			(name "/RAK_SCK")
 			(class "Default")
 			(node
@@ -11145,7 +11440,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "54")
 			(name "/RAK_SCK_CARD")
 			(class "Default")
 			(node
@@ -11161,7 +11456,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "55")
 			(name "/RAK_SCK_ISO")
 			(class "Default")
 			(node
@@ -11177,7 +11472,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "56")
 			(name "/SD_CS_CARD")
 			(class "Default")
 			(node
@@ -11198,7 +11493,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "57")
 			(name "/SD_CS_N")
 			(class "Default")
 			(node
@@ -11214,7 +11509,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "58")
 			(name "/SD_DAT1")
 			(class "Default")
 			(node
@@ -11230,7 +11525,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "59")
 			(name "/SD_DAT2")
 			(class "Default")
 			(node
@@ -11246,7 +11541,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "60")
 			(name "/SD_DETECT")
 			(class "Default")
 			(node
@@ -11268,7 +11563,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "61")
 			(name "/SD_EN")
 			(class "Default")
 			(node
@@ -11290,7 +11585,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "62")
 			(name "/SD_MISO")
 			(class "Default")
 			(node
@@ -11312,7 +11607,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "63")
 			(name "/SD_MOSI")
 			(class "Default")
 			(node
@@ -11328,7 +11623,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "64")
 			(name "/SD_MOSI_CARD")
 			(class "Default")
 			(node
@@ -11342,9 +11637,14 @@
 				(pin "2")
 				(pintype "passive")
 			)
+			(node
+				(ref "R43")
+				(pin "2")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "66")
+			(code "65")
 			(name "/SD_SCK")
 			(class "Default")
 			(node
@@ -11360,7 +11660,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "66")
 			(name "/SD_SCK_CARD")
 			(class "Default")
 			(node
@@ -11376,7 +11676,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "67")
 			(name "/TS_BIAS")
 			(class "Default")
 			(node
@@ -11392,7 +11692,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "68")
 			(name "/UART_RX")
 			(class "Default")
 			(node
@@ -11408,7 +11708,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "69")
 			(name "/UART_TX")
 			(class "Default")
 			(node
@@ -11424,7 +11724,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "70")
 			(name "/USB_DM")
 			(class "Default")
 			(node
@@ -11440,7 +11740,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "71")
 			(name "/USB_DM_CONN")
 			(class "Default")
 			(node
@@ -11474,7 +11774,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "72")
 			(name "/USB_DP")
 			(class "Default")
 			(node
@@ -11490,7 +11790,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "73")
 			(name "/USB_DP_CONN")
 			(class "Default")
 			(node
@@ -11524,7 +11824,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "74")
 			(name "/XTAL32_N")
 			(class "Default")
 			(node
@@ -11551,7 +11851,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "75")
 			(name "/XTAL32_P")
 			(class "Default")
 			(node
@@ -11578,7 +11878,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "76")
 			(name "BAT_CELL")
 			(class "Default")
 			(node
@@ -11601,7 +11901,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "77")
 			(name "GND")
 			(class "Default")
 			(node
@@ -11716,6 +12016,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C4")
 				(pin "2")
 				(pintype "passive")
@@ -11750,6 +12055,12 @@
 				(pin "MP")
 				(pinfunction "SHIELD_MP")
 				(pintype "passive")
+			)
+			(node
+				(ref "H4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
 			)
 			(node
 				(ref "J1")
@@ -11913,11 +12224,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R10")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R11")
 				(pin "2")
 				(pintype "passive")
@@ -12045,21 +12351,33 @@
 			)
 			(node
 				(ref "U4")
-				(pin "2")
-				(pinfunction "MODE_2")
+				(pin "B1")
+				(pinfunction "MODE_B1")
 				(pintype "input")
 			)
 			(node
 				(ref "U4")
-				(pin "3")
-				(pinfunction "AGND_3")
+				(pin "C1")
+				(pinfunction "AGND_C1")
 				(pintype "power_in")
 			)
 			(node
 				(ref "U4")
-				(pin "8")
-				(pinfunction "GND_8")
+				(pin "C2")
+				(pinfunction "GND_C2")
 				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "C3")
+				(pinfunction "GND_C3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "D1")
+				(pinfunction "FB_D1")
+				(pintype "input")
 			)
 			(node
 				(ref "U5")
@@ -12111,7 +12429,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "78")
 			(name "SYS")
 			(class "Default")
 			(node
@@ -12143,19 +12461,25 @@
 			)
 			(node
 				(ref "U4")
-				(pin "1")
-				(pinfunction "EN_1")
+				(pin "A1")
+				(pinfunction "EN_A1")
 				(pintype "input")
 			)
 			(node
 				(ref "U4")
-				(pin "10")
-				(pinfunction "VIN_10")
+				(pin "A2")
+				(pinfunction "VIN_A2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "A3")
+				(pinfunction "VIN_A3")
 				(pintype "power_in")
 			)
 		)
 		(net
-			(code "80")
+			(code "79")
 			(name "VBAT")
 			(class "Default")
 			(node
@@ -12183,7 +12507,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "80")
 			(name "VBUS")
 			(class "Default")
 			(node
@@ -12240,7 +12564,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "81")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -12251,7 +12575,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "82")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -12262,7 +12586,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "83")
 			(name "unconnected-(J3-RESERVED_1-Pad1)")
 			(class "Default")
 			(node
@@ -12273,7 +12597,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "84")
 			(name "unconnected-(J3-RESERVED_3-Pad3)")
 			(class "Default")
 			(node
@@ -12284,7 +12608,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "85")
 			(name "unconnected-(J3-RESERVED_5-Pad5)")
 			(class "Default")
 			(node
@@ -12295,7 +12619,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "86")
 			(name "unconnected-(J3-RESERVED_6-Pad6)")
 			(class "Default")
 			(node
@@ -12306,7 +12630,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "87")
 			(name "unconnected-(J3-RESERVED_7-Pad7)")
 			(class "Default")
 			(node
@@ -12317,7 +12641,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "88")
 			(name "unconnected-(J3-RESERVED_8-Pad8)")
 			(class "Default")
 			(node
@@ -12328,7 +12652,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "89")
 			(name "unconnected-(J3-RESERVED_10-Pad10)")
 			(class "Default")
 			(node
@@ -12339,7 +12663,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "90")
 			(name "unconnected-(J3-RESERVED_11-Pad11)")
 			(class "Default")
 			(node
@@ -12350,7 +12674,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "91")
 			(name "unconnected-(J3-RESERVED_12-Pad12)")
 			(class "Default")
 			(node
@@ -12361,7 +12685,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "92")
 			(name "unconnected-(J3-RESERVED_13-Pad13)")
 			(class "Default")
 			(node
@@ -12372,7 +12696,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "93")
 			(name "unconnected-(J3-RESERVED_14-Pad14)")
 			(class "Default")
 			(node
@@ -12383,7 +12707,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "94")
 			(name "unconnected-(J3-RESERVED_16-Pad16)")
 			(class "Default")
 			(node
@@ -12394,7 +12718,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "95")
 			(name "unconnected-(J3-RESERVED_17-Pad17)")
 			(class "Default")
 			(node
@@ -12405,7 +12729,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "96")
 			(name "unconnected-(J3-RESERVED_20-Pad20)")
 			(class "Default")
 			(node
@@ -12416,7 +12740,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "97")
 			(name "unconnected-(J3-RESERVED_36-Pad36)")
 			(class "Default")
 			(node
@@ -12427,7 +12751,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "98")
 			(name "unconnected-(J3-RESERVED_38-Pad38)")
 			(class "Default")
 			(node
@@ -12438,7 +12762,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "99")
 			(name "unconnected-(J3-RESERVED_42-Pad42)")
 			(class "Default")
 			(node
@@ -12449,7 +12773,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "100")
 			(name "unconnected-(J3-RESERVED_44-Pad44)")
 			(class "Default")
 			(node
@@ -12460,7 +12784,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "101")
 			(name "unconnected-(J3-RESERVED_46-Pad46)")
 			(class "Default")
 			(node
@@ -12471,7 +12795,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "102")
 			(name "unconnected-(J3-RESERVED_48-Pad48)")
 			(class "Default")
 			(node
@@ -12482,7 +12806,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "103")
 			(name "unconnected-(U1-D1--Pad2)")
 			(class "Default")
 			(node
@@ -12493,7 +12817,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "104")
 			(name "unconnected-(U1-NC-Pad9)")
 			(class "Default")
 			(node
@@ -12504,7 +12828,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "105")
 			(name "unconnected-(U2-ID-Pad9)")
 			(class "Default")
 			(node
@@ -12515,7 +12839,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "106")
 			(name "unconnected-(U3-PMID_GD-Pad3)")
 			(class "Default")
 			(node
@@ -12526,7 +12850,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "107")
 			(name "unconnected-(U3-STAT-Pad10)")
 			(class "Default")
 			(node
@@ -12537,7 +12861,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "108")
 			(name "unconnected-(U7-IO3-Pad15)")
 			(class "Default")
 			(node
@@ -12548,7 +12872,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "109")
 			(name "unconnected-(U7-IO35-Pad28)")
 			(class "Default")
 			(node
@@ -12559,7 +12883,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "110")
 			(name "unconnected-(U7-IO36-Pad29)")
 			(class "Default")
 			(node
@@ -12570,7 +12894,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "111")
 			(name "unconnected-(U7-IO37-Pad30)")
 			(class "Default")
 			(node
@@ -12581,7 +12905,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "112")
 			(name "unconnected-(U7-IO45-Pad26)")
 			(class "Default")
 			(node
@@ -12592,7 +12916,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "113")
 			(name "unconnected-(U7-IO46-Pad16)")
 			(class "Default")
 			(node
@@ -12603,7 +12927,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "114")
 			(name "unconnected-(U9-NC-Pad7)")
 			(class "Default")
 			(node
@@ -12614,7 +12938,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "115")
 			(name "unconnected-(U10-INT2-Pad6)")
 			(class "Default")
 			(node
@@ -12625,7 +12949,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "116")
 			(name "unconnected-(U10-NC-Pad4)")
 			(class "Default")
 			(node
@@ -12636,7 +12960,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "117")
 			(name "unconnected-(U10-NC-Pad11)")
 			(class "Default")
 			(node

@@ -1,0 +1,87 @@
+{
+  "source_sha256": "adcbab0478cd490211d61e471dd910bb0bd1aa57832f60c4ce9d5b20eaf2825b",
+  "candidate_sha256": "6591d4d6b7d00895ef361f656ab954f271c10a438bd1e50842cecbc6cee3a946",
+  "placement": {
+    "J3": {
+      "origin_mm": [
+        100.0,
+        120.0
+      ],
+      "holes_mm": [
+        [
+          87.5,
+          120.0
+        ],
+        [
+          112.5,
+          120.0
+        ]
+      ],
+      "locked": true
+    },
+    "H1": {
+      "origin_mm": [
+        100.0,
+        67.4
+      ],
+      "holes_mm": [
+        [
+          87.9,
+          69.7
+        ],
+        [
+          112.1,
+          69.7
+        ]
+      ],
+      "locked": true
+    }
+  },
+  "group": "RAK5146_SOCKET_AND_LATCH",
+  "group_locked": true,
+  "locating_hole_row_spacing_mm": 50.3,
+  "footprint_origin_offset_mm": [
+    0,
+    -52.6
+  ],
+  "other_footprints_byte_identical": 108,
+  "other_board_objects_byte_identical": true,
+  "source": "JAE MB-0147-5 p9, SJ105219 / SJ105221; existing assembly guide",
+  "drc": {
+    "comparison": "Type, severity, description, item UUIDs; ephemeral PCB UUID normalized",
+    "added": [],
+    "removed": [
+      [
+        "silk_overlap",
+        "warning",
+        "Silkscreen clearance",
+        [
+          "63c9754d-9f84-40ec-9372-f17c4deb454e",
+          "7e9f2859-66a5-4c3f-899c-a6097bd3b311"
+        ]
+      ],
+      [
+        "silk_overlap",
+        "warning",
+        "Silkscreen clearance",
+        [
+          "63c9754d-9f84-40ec-9372-f17c4deb454e",
+          "71558056-81c8-4eee-b218-789265515b74"
+        ]
+      ]
+    ],
+    "baseline_violations": 273,
+    "candidate_violations": 271,
+    "baseline_unconnected": 318,
+    "candidate_unconnected": 318
+  },
+  "geometry_review": {
+    "pair_conflicts": [],
+    "existing_findings": [
+      "missing_outline",
+      "invalid_courtyard_fallback_bounds: U10"
+    ],
+    "opposite_face_hole_access": "No overlaps with other footprint courtyards"
+  },
+  "candidate_directory": "kicad/candidates/rak-holder-lock-20261204"
+}

@@ -1,0 +1,201 @@
+(footprint "TPS638221_YBG0015_C01"
+  (version 20241229)
+  (generator "ellora")
+  (layer "F.Cu")
+  (attr smd)
+  (descr "TI YBG0015-C01, TPS638221, 15-ball DSBGA; SLVSIO8 pp.28-30")
+  (fp_text reference "REF**"
+    (at 0 -1.65)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.6 0.6)
+        (thickness 0.1))))
+  (fp_text value "TPS638221_YBG0015_C01"
+    (at 0 1.65)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.6 0.6)
+        (thickness 0.1))))
+  (fp_rect
+    (start -0.6285 -1.0145)
+    (end 0.6285 1.0145)
+    (stroke
+      (width 0.1)
+      (type default))
+    (fill none)
+    (layer "F.Fab"))
+  (fp_rect
+    (start -0.88 -1.27)
+    (end 0.88 1.27)
+    (stroke
+      (width 0.05)
+      (type default))
+    (fill none)
+    (layer "F.CrtYd"))
+  (fp_circle
+    (center -0.8 -0.96)
+    (end -0.74 -0.96)
+    (stroke
+      (width 0.1)
+      (type default))
+    (fill none)
+    (layer "F.SilkS"))
+  (pad "A1" smd circle
+    (at -0.4 -0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at -0.4 -0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "A2" smd circle
+    (at 0.0 -0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.0 -0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "A3" smd circle
+    (at 0.4 -0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.4 -0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "B1" smd circle
+    (at -0.4 -0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at -0.4 -0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "B2" smd circle
+    (at 0.0 -0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.0 -0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "B3" smd circle
+    (at 0.4 -0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.4 -0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "C1" smd circle
+    (at -0.4 0.0)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at -0.4 0.0)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "C2" smd circle
+    (at 0.0 0.0)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.0 0.0)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "C3" smd circle
+    (at 0.4 0.0)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.4 0.0)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "D1" smd circle
+    (at -0.4 0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at -0.4 0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "D2" smd circle
+    (at 0.0 0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.0 0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "D3" smd circle
+    (at 0.4 0.4)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.4 0.4)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "E1" smd circle
+    (at -0.4 0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at -0.4 0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "E2" smd circle
+    (at 0.0 0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.0 0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (pad "E3" smd circle
+    (at 0.4 0.8)
+    (size 0.23 0.23)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.03))
+  (pad "" smd roundrect
+    (at 0.4 0.8)
+    (size 0.25 0.25)
+    (layers "F.Paste")
+    (roundrect_rratio 0.2))
+  (model "${KIPRJMOD}/my_3d_models/TPS638221_YBG0015_C01_envelope.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

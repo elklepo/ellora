@@ -60,6 +60,18 @@
     "Simplified VRML envelope; not manufacturer geometry"
   ],
   [
+    "R_0402_1005Metric_elBrewtor_Silk",
+    "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/R_0402_1005Metric_elBrewtor_Silk.kicad_mod (pads and graphics byte-identical); 3D model repointed to ${KIPRJMOD}/my_3d_models/Resistor_SMD__R_0402_1005Metric.step"
+  ],
+  [
+    "MountingHole_3.2mm_M3",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/MountingHole.pretty/MountingHole_3.2mm_M3.kicad_mod; model = local flat envelope VRML (bundled footprint ships without a model)"
+  ],
+  [
+    "MountingHole_3.2mm_M3_Pad_Via",
+    "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/MountingHole.pretty/MountingHole_3.2mm_M3_Pad_Via.kicad_mod; model = local flat envelope VRML (bundled footprint ships without a model)"
+  ],
+  [
     "D_Wurth_WL-SBCD-0606",
     "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/D_Wurth_WL-SBCD-0606.kicad_mod"
   ],
@@ -86,6 +98,10 @@
   [
     "JAE_MM60-EZH059-B5",
     "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_PCBEdge.pretty/JAE_MM60-EZH059-Bx_BUS_PCI_Express_Holder.kicad_mod; local simplified latch-envelope VRML"
+  ],
+  [
+    "TPS638221_YBG0015_C01",
+    "TI TPS638221 SLVSIO8 September 2026, table 5-1 and pp.28-30, https://www.ti.com/lit/ds/symlink/tps638221.pdf; original PDF land/stencil figures visually checked. 15 unique A1-E3 balls, 0.4mm pitch, 0.23mm copper, 0.03mm NSMD expansion, separate 0.25mm rounded-square paste R0.05. Local dimensioned VRML envelope in 2.54mm units, not manufacturer CAD."
   ],
   {
     "source": "Sibling elbrewtor KiCad schematic and custom footprint library",
@@ -129,5 +145,18 @@
       "RAK SPI CS_N",
       "RAK SPI MISO"
     ]
+  },
+  {
+    "source": "Sibling elbrewtor KiCad project, A0 layout pass 2026-12-04",
+    "components": [
+      "BT1 battery assembly with TH1 at the elbrewtor-relative position",
+      "H2-H5 M3 mounting holes (H4 grounded, elbrewtor style with M3 instead of M2)"
+    ],
+    "models": [
+      "1042P.stp (battery cell inside Keystone 1042 holder, copied from elbrewtor)",
+      "Resistor_SMD__R_0402_1005Metric.step (KiCad bundled STEP copied locally)",
+      "MountingHole__*_envelope.wrl (flat visual envelopes)"
+    ],
+    "board_geometry": "BT1/TH1 instances duplicated from elbrewtor's baked board state; world pad patterns verified identical"
   }
 ]

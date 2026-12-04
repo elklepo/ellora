@@ -1,0 +1,142 @@
+(footprint "R_0402_1005Metric_elBrewtor_Silk"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+	(tags "resistor")
+	(property "Reference" "TH1"
+		(at 0 -1.17 0)
+		(layer "F.SilkS")
+		(uuid "fbdedbd2-e11a-4d43-ad8f-a841ce19e4fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "10k"
+		(at 0 1.17 0)
+		(layer "F.Fab")
+		(uuid "6a0d354a-18b4-48de-864f-f5bf32302f58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://eu.mouser.com/en/ProductDetail/TDK/NTCG103JX103DTDS?qs=sGAEpiMZZMv1TUPJeFpwbh1ib2wZhDjXxo%252BnKo9uKy9e9hEi2fRdRg%3D%3D"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bd85952-9c2f-4c1d-8d2c-0119f55177a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Battery NTC, SEMITEC 103AT-4-70374 (103AT series, 10 kOhm at 25 C, B25/85 = 3435 K), leaded, wired to solder pads; bond to the cell body. R2/R3 match TI's 103AT divider."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "026e2e81-1e75-47c9-838d-b3a8be5b0cbd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "SEMITEC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fb97ed8-85b4-448b-b74a-ccb3bc419990")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Part Number" "103AT-4-70374"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70fd46e4-1af2-4559-8c6d-a1f724fd0136")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "R_* RV_*")
+	(sheetname "/")
+	(sheetfile "elBrewtor.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.93 -0.47)
+		(end 0.93 0.47)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ec0d96f2-1910-41e5-ba4a-e4b77e0a6c60")
+	)
+	(fp_rect
+		(start -0.525 -0.27)
+		(end 0.525 0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c9d3d22a-bcf7-48aa-9c13-63c5820ad175")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e1db1a28-895a-454e-8f2c-3fab7a29bb80")
+		(effects
+			(font
+				(size 0.26 0.26)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.51 0)
+		(size 0.54 0.64)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "523f4682-85b5-4787-ae03-5234d72fd721")
+	)
+	(pad "2" smd roundrect
+		(at 0.51 0)
+		(size 0.54 0.64)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "dcd81cca-98af-44e1-983f-e67b7474db3d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/my_3d_models/Resistor_SMD__R_0402_1005Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

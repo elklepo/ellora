@@ -1,0 +1,9 @@
+(version 1)
+
+# TH1 sits deliberately inside the battery holder opening, bonded to the cell
+# body (same relative position as elbrewtor, user-confirmed there 2026-12-03).
+# Suppress only this footprint pair's courtyard collision.
+(rule "TH1 intentionally inside BT1 holder opening"
+  (condition "(A.Reference == 'TH1' && B.Reference == 'BT1') || (A.Reference == 'BT1' && B.Reference == 'TH1')")
+  (severity ignore)
+  (constraint courtyard_clearance (min 0mm)))

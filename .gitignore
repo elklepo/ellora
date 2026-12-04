@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+/.venv/
+/.venv-krt/
+/.opencode/opencode.json
+/kicad/candidates/
+/kicad/*-backups/
+docs/datasheets/*.pdf

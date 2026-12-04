@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-04",
+  "sheet": {
+    "before_mm": [
+      680,
+      470
+    ],
+    "after_mm": [
+      594,
+      420
+    ],
+    "area_reduction_percent": 21.94
+  },
+  "retained_physical_component_uuids": 109,
+  "removed_components": [
+    "R9",
+    "R10"
+  ],
+  "added_components": [
+    "C30"
+  ],
+  "cmd_pullup": {
+    "reference": "R43",
+    "ohms": 10000,
+    "supply": "+3V3_SD",
+    "signal": "SD_MOSI_CARD"
+  },
+  "layout_only_unexpected_pin_changes": [],
+  "reviewed_electrical_changes": [
+    {
+      "reference": "C30",
+      "pin": "1",
+      "before": null,
+      "after": "+3V3_RAW"
+    },
+    {
+      "reference": "C30",
+      "pin": "2",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "R10",
+      "pin": "1",
+      "before": "BB_FB",
+      "after": null
+    },
+    {
+      "reference": "R10",
+      "pin": "2",
+      "before": "GND",
+      "after": null
+    },
+    {
+      "reference": "R9",
+      "pin": "1",
+      "before": "+3V3_RAW",
+      "after": null
+    },
+    {
+      "reference": "R9",
+      "pin": "2",
+      "before": "BB_FB",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "1",
+      "before": "SYS",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "10",
+      "before": "SYS",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "2",
+      "before": "GND",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "3",
+      "before": "GND",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "4",
+      "before": "BB_FB",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "5",
+      "before": "BB_PG",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "6",
+      "before": "+3V3_RAW",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "7",
+      "before": "BB_L2",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "8",
+      "before": "GND",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "9",
+      "before": "BB_L1",
+      "after": null
+    },
+    {
+      "reference": "U4",
+      "pin": "A1",
+      "before": null,
+      "after": "SYS"
+    },
+    {
+      "reference": "U4",
+      "pin": "A2",
+      "before": null,
+      "after": "SYS"
+    },
+    {
+      "reference": "U4",
+      "pin": "A3",
+      "before": null,
+      "after": "SYS"
+    },
+    {
+      "reference": "U4",
+      "pin": "B1",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "U4",
+      "pin": "B2",
+      "before": null,
+      "after": "BB_L1"
+    },
+    {
+      "reference": "U4",
+      "pin": "B3",
+      "before": null,
+      "after": "BB_L1"
+    },
+    {
+      "reference": "U4",
+      "pin": "C1",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "U4",
+      "pin": "C2",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "U4",
+      "pin": "C3",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "U4",
+      "pin": "D1",
+      "before": null,
+      "after": "GND"
+    },
+    {
+      "reference": "U4",
+      "pin": "D2",
+      "before": null,
+      "after": "BB_L2"
+    },
+    {
+      "reference": "U4",
+      "pin": "D3",
+      "before": null,
+      "after": "BB_L2"
+    },
+    {
+      "reference": "U4",
+      "pin": "E1",
+      "before": null,
+      "after": "BB_PG"
+    },
+    {
+      "reference": "U4",
+      "pin": "E2",
+      "before": null,
+      "after": "+3V3_RAW"
+    },
+    {
+      "reference": "U4",
+      "pin": "E3",
+      "before": null,
+      "after": "+3V3_RAW"
+    }
+  ],
+  "pcb_byte_identical_to_HEAD": true,
+  "pcb_sha256": "33b49520086ab0fec847f90a580c9838eee08cced82083649c6aa985e5fbf45f",
+  "native_erc": {
+    "before_findings": 0,
+    "after_errors": 0,
+    "after_warnings": 0
+  },
+  "regulator_land_pattern": "TI SLVSIO8 September 2026 table 5-1 and pp.28-30; original PDF land/stencil figures checked",
+  "remaining_hardware_review": [
+    "Load-switch inrush / rail droop",
+    "Output effective capacitance and peak-load transients",
+    "USB startup-current tolerance",
+    "Replace remaining approximate mechanical envelopes before mechanical signoff"
+  ]
+}

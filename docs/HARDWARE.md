@@ -11,7 +11,7 @@ to the RAK socket and retention latch; there is no routing or host-board outline
 | U1 | TPD4E05U06DQAR USB data-line ESD | Elbrewtor |
 | U2 | TUSB320IRWBR Type-C sink controller | New |
 | U3 | BQ25628RYKR charger / power path | Elbrewtor |
-| U4 | TPS63802DLAR buck-boost | New |
+| U4 | TPS638221YBGR buck-boost | New |
 | U5, U6 | TPS2291L02BYCJR load switches | Elbrewtor part, two instances |
 | U7 | ESP32-S3-WROOM-1U-N16R8 | Replaces elbrewtor's C6 |
 | U8 | TS5A23166DCUR dual switch, GPS I2C isolation | Lower-power replacement for SN74LVC2G66 |
@@ -66,21 +66,99 @@ free of peripheral loads because they are straps. No firmware is included.
 
 ## Power and measurement
 
-USB VBUS / battery -> BQ25628 SYS -> TPS63802 -> 3.3 V. JP2 feeds the main
+USB VBUS / battery -> BQ25628 SYS -> TPS638221 -> 3.3 V. JP2 feeds the main
 rail; JP5 isolates ESP32 consumption. U5/U6 switch RAK and microSD, with JP3/JP4
 for branch measurements. JP1 permits battery-series measurement and Otii supply
 injection. Jumpers are bridged by default. For injection, disconnect any cell
 and use the intended battery-side pads; USB can also feed the power path.
 
-TPS63802 feedback is 511k / 91k, giving approximately 3.308 V nominal.
-MODE is grounded for power-save operation. L2 uses the TI reference-design
-inductor family. Output has two 22 uF capacitors; verify effective capacitance
-and transients after layout.
+TPS638221 is configured for fixed 3.3 V by tying FB (D1) directly to AGND;
+the obsolete R9/R10 divider is removed. MODE is grounded for PFM operation and
+is latched at startup. L2, XFL4015-471MEC, is the exact part in TI's table 8-5.
+C11/C12 provide two 22 uF output capacitors; C30 adds the recommended 100 nF
+high-frequency bypass nearest VOUT. Verify >=14 uF effective output capacitance
+and >=5 uF effective input capacitance, including DC bias. TI's two-22-uF
+example applies to VIN >=2.6 V, VOUT =3.3 V and IOUT <=2 A; higher peak loads
+still require capacitance and transient review.
+
+U4 uses a dedicated local 15-ball TPS638221 symbol and `TPS638221_YBG0015_C01`
+footprint with actual A1–E3 ball names. The top-view land pattern follows TI
+SLVSIO8 pp. 29–30: 0.4 mm pitch, 0.23 mm round copper, 0.03 mm radial NSMD
+opening, separate 0.25 mm rounded-square paste apertures with R0.05 corners
+(TI example: 0.10 mm stencil). The VRML envelope uses KiCad's 2.54 mm units;
+it is a dimensional envelope, not manufacturer CAD.
+
+The YBG DSBGA is the only package the TPS638221 ships in. Leadframe
+buck-boost alternatives (TPS63802DLAR, TPS631000DRLR) all require an FB
+divider and raise the no-load regulator draw to roughly 13.5–16.5 uA typ
+(8–11 uA device quiescent plus a ~5.5 uA divider), so the BGA is kept; inner
+balls are validated electrically per "U4 YBG assembly and ball-joint
+verification" below.
 
 Both load switches have a 100k enable pull-down. RAK and microSD signal pins
 must be high-impedance with internal pulls disabled before cutting power.
 GPS I2C has explicit analog isolation and switched-rail pull-ups. UART TX,
 SPI and GPS control pin shutdown remains a firmware obligation.
+
+R43 is the microSD CMD pull-up: 10k from the **card side of R25**
+(`SD_MOSI_CARD`, J4 pin 3) to **switched `+3V3_SD`**. It uses the same
+0603 MPN as R27–R30. With the rail on, it draws about 330 uA while CMD is
+low and only leakage while high. With the rail off and host GPIOs high-Z
+without internal pulls, it introduces no always-on pull-up current.
+
+## U4 YBG assembly and ball-joint verification
+
+The 15-ball array cannot be inspected optically under the package, but the
+TPS638221 pinout makes every single-point joint failure electrically
+detectable. Ball map (rows A–E, columns 1–3):
+
+| | Col 1 (edge) | Col 2 (interior) | Col 3 (edge) |
+| --- | --- | --- | --- |
+| A (edge) | A1 EN, single ball | A2 VIN | A3 VIN |
+| B | B1 MODE, single ball | B2 LX1 | B3 LX1 |
+| C | C1 AGND, single ball | C2 GND | C3 GND |
+| D | D1 FB, single ball | D2 LX2 | D3 LX2 |
+| E (edge) | E1 PG, single ball | E2 VOUT | E3 VOUT |
+
+The only interior balls are B2/C2/D2, and each shares its net with an edge
+partner: LX1 = B2+B3, GND = C2+C3, LX2 = D2+D3. Every single-ball pin (EN,
+MODE, AGND, FB, PG) sits on the array perimeter. An open interior ball alone
+is therefore electrically silent and benign at the <=2 A design envelope;
+sustained operation near the 3.5–4 A peak capability requires both balls of
+each power pair, so close that with the X-ray option below or a full-load
+thermal check.
+
+Open-ball symptoms — each single-point failure has a unique bench signature:
+
+| Open ball(s) | Bench symptom |
+| --- | --- |
+| Any single interior ball | None; the edge partner carries the net |
+| Both balls of a power pair (VIN / LX1 / LX2 / GND / VOUT) | No output, OCP or erratic regulation |
+| EN (A1) | No output: the internal 800k pull-down disables the converter |
+| FB (D1) | Wrong VOUT: the FB-to-AGND fixed-3.3 V selection is lost |
+| MODE (B1) | Startup-latched ultrasonic mode: a 24 kHz signature replaces normal PFM bursts; the MODE net is grounded elsewhere and cannot be probed directly (SLVSIO8 Table 5-1, section 7.3.2) |
+| PG (E1) | TP6 never goes actively low during soft-start; it just follows the rail through R39 |
+| AGND (C1) | Wrong or absent VOUT: the analog reference is lost |
+
+Bench procedure (about 10 minutes, covers every single-point failure):
+
+1. No-load power-up: VOUT = 3.3 V within tolerance.
+2. Scope VOUT from a cold start at light load: normal PFM bursts, no
+   continuous 24 kHz ultrasonic signature; MODE is latched at startup.
+3. Scope TP6 through a power cycle: PG held low through soft-start and
+   released after regulation; an open E1 ball shows TP6 following the rail.
+4. Load the main rail to about 2 A: regulation holds without unusual droop or
+   U4 heating. A fully open power pair fails outright; a partly open pair
+   shows up as extra droop or heat at high current.
+
+Optional definitive check: a one-off 2D X-ray of U4 (local EMS/assembly
+services offer single-board BGA X-ray) shows all 15 balls, including bridges,
+voids and non-collapsed balls.
+
+Assembly notes: the footprint already implements the SLVSIO8 pp. 29–30 NSMD
+land pattern and separate 0.25 mm paste apertures (0.10 mm stencil example).
+DSBGAs self-center strongly during reflow; after cool-down, a very gentle
+sideways nudge with tweezers should not move a seated package.
 
 ## USB startup policy
 
@@ -118,7 +196,7 @@ test pads, measurement bridges and TC2030 pads use flat visual envelopes.
 These models support schematic-to-PCB portability but do not establish
 enclosure clearances. Replace with manufacturer models before mechanical signoff.
 
-Custom TPS63802 and XFL4015 footprints were drawn from manufacturer land
+Custom TPS638221 and XFL4015 footprints were drawn from manufacturer land
 patterns. The JAE socket uses drawing SJ105219 (5.9 mm E-height). Its draft
 contact-row spacing and tab locations were corrected before initial placement:
 signal lands are 0.6 x 1.6 mm at Y = +/-4.1 mm and hold-down tabs at Y = +3.5 mm,
@@ -134,16 +212,103 @@ Verify actual RAK underside clearance before fabrication. Socket/card and latch
 3D models remain approximate envelopes; the illustrated support plane is 3.55 mm
 above the host PCB, distinct from the connector's overall height.
 
-Initial-pair validation: saved board reloads with J3/H1 in a locked group and
-both footprints locked; contact and locating-hole geometry is checked numerically.
-Schematic ERC has zero findings. PCB DRC reports only the missing host-board
-outline plus 25 unrouted connections, expected at this stage. Schematic-to-PCB
-parity was not checked because other components have intentionally not been
-imported into the PCB yet.
+Reference-placement validation (2026-12-04): the board now contains 110 imported
+footprints. J3 is at (100, 120) mm and H1 at (100, 67.4) mm, both at 0 degrees,
+in the locked assembly group with the existing drawing guide. All other 108
+footprints retain their staging positions byte-for-byte. Saved-board reload
+verifies the locks, centered locating-hole rows and 50.30 mm row separation.
+Native courtyard/pad and opposite-face hole review finds no pair-placement
+conflicts. PCB DRC changes from 273 to 271 violations, with 318 unrouted
+connections in both; individual comparison shows only two removed silkscreen
+overlaps. Missing outline and existing imported-footprint findings remain.
+See `validation/rak-reference-check.json`; this is a placement reference,
+not a completed-board or schematic-parity pass.
+
+A0 host-board layout (2026-12-04, candidate `candidates/placement-a0`,
+promoted): Edge.Cuts is now a 90 x 100 mm rounded rectangle (r = 2 mm, eight
+locked shapes) spanning (55, 45)-(145, 145), built around the locked J3/H1
+assembly. TH1's footprint changed from the SolderWire relief pair to
+`my_footprints:R_0402_1005Metric_elBrewtor_Silk`, copied byte-for-byte from
+elbrewtor (pads and graphics; model repointed to the local R_0402 STEP). The
+part stays 103AT-4-70374; pin 1 is BAT_TS and pin 2 is GND. BT1 is at
+(131, 95) mm, -90 degrees, B.Cu and TH1 at (127.16, 127.21) mm, 90 degrees,
+B.Cu - the elbrewtor instance geometry was duplicated directly, so the
+origin offset (-3.84, +32.21) mm and both pad patterns match elbrewtor
+exactly (the thermistor bonds across the holder opening just below the
+cell; elbrewtor carries a user-confirmed DRC suppression for this courtyard
+pair, mirrored in `kicad/ellora.kicad_dru`). Both are locked in the new
+BATTERY_HOLDER_AND_THERMISTOR group. Interface placements: U7 (70, 90) at 0
+degrees, J1 (74, 141.325) at 0 degrees with the shell overhanging the south
+edge 0.5 mm, J4 (64.88, 64) at -90 degrees with the card inserting through
+the west edge. Four M3 mounting holes (3.2 mm, from KiCad's standard
+footprints with local envelope models): H2 (140.25, 50.75), H3 (140.25,
+139.25), H5 (61.75, 50.75) and H4 (61.75, 139.25) - H4 uses the Pad_Via
+footprint with all nine copper pads on GND, elbrewtor's grounded-hole style
+(elbrewtor used M2; M3 was chosen for A0). ERC is clean,
+`validate_project.py` reports 114 components, 29 local footprints and 29
+local models. DRC went from 271 to 62 violations with zero new individual
+finding signatures (the staging-area silkscreen pile-ups resolved once the
+moved footprints spread out), unrouted connections 318 to 319 - the added
+node is H4's grounded hole - and schematic parity stays at 0. Mechanical
+notes: keep front-side copper clear of BT1's NPTH holes at (123, 58.87),
+(139, 67.38) and (123, 122.62) mm, keep the back side under the cell strip
+component-free, keep about 10 mm U.FL cable relief south of U7, and expect
+the microSD card to overhang the west edge during insertion and ejection.
+The 104 remaining support components remain in their staging positions east
+of the outline for the next placement pass.
+
+A0 pass-2 layout (2026-12-04, candidate `candidates/placement-a0-r2`,
+promoted; responds to manual repositioning of U7/J1/J4): the RAK assembly
+moved down 5 mm as a rigid locked group - J3 is now (100, 125) and H1
+(100, 72.4), with the 50.30 mm locating-hole row spacing and all 12 group
+members preserved. U7 is centered on the RAK axis at (100, 56.0) at 0
+degrees (its library reference text sat across the old top edge and now
+sits beside the module at (110.8, 56)). J4 sits under the card: courtyard
+west edge on the card's west edge (x = 85 mm) and courtyard centered
+vertically in the card region (origin (93.925, 99.495)); the card ejects
+4 mm further west (Hirose lock 17.55 / eject 21.55), clearing the card
+shadow for access. The left edge moved in 20 mm: the outline is now
+(75, 45)-(145, 145), 70 x 100 mm. The four M3 holes sit 5.75 mm from both
+edges of their corners and each corner fillet is concentric with its hole -
+a constant 2.3 mm standoff from the 3.45 mm hole courtyard, 2.55 mm from
+H4's copper ring, 4.15 mm from the drill. H4 (SW, 80.75, 139.25) keeps all
+nine pads on GND. J1 is centered on the new bottom edge at (110, 141.325) -
+the exact USB4110 PCB-edge datum (0.5 mm shell overhang). DRC went 64 (the
+manually moved state) to 62 violations with zero new individual finding
+signatures - the two H1-reference-over-ESP-pad findings resolved -
+unrouted connections stay 319 and schematic parity stays 0.
+
+microSD-under-card stack-up (verified 2026-12-04): Hirose DM3AT-SF-PEJM5
+profile is 1.68 mm above the board (Hirose CL0609-0031-0-00 detailed
+specification). The JAE MM60-52B1-E1 is the height-2 stand-off type (5.9 mm
+mounted height), for which JAE's MB-0147 catalog states components of under
+1.8 mm height may be placed below the module. 1.68 < 1.8 mm, so the socket
+fits beneath the seated RAK5146 with 0.12 mm margin - tight; measure the
+physical card's underside components before fabrication (standing check).
+The RAK5146's only stated mPCIe deviation is total thickness (5.5 mm at its
+thickest, top side).
+
+Battery assembly flipped to the front (2026-12-04, candidate
+`candidates/placement-a0-r3`, promoted; user decision: single-side hand
+assembly). BT1 and TH1 were flipped in place to F.Cu - origins unchanged at
+(131, 95) and (127.16, 127.21), the elbrewtor XY relationship preserved with
+mirrored handedness (KiCad now stores BT1 at 90 and TH1 at -90 degrees).
+Tab and thermistor pad world positions are unchanged, so future routing
+anchors are unaffected; the holder's three NPTH boss holes mirrored to
+(123, 67.38), (123, 131.13) and (139, 122.62) mm - front-side copper must
+clear them. The corner screw heads still clear the holder's plastic ends by
+about 2.2 mm and the tabs by more, and the corner-hole courtyards clear the
+holder's courtyard polygon (a narrow rail plus boss circles), so no new DRC
+suppressions were needed. The cell now swaps from the component side; the
+LoRa/GNSS antennas are external U.FL types on the RAK card, so the cell
+poses no onboard-antenna shadowing. The back side is now completely
+component-free. DRC stayed at 62 violations with zero new finding
+signatures; unrouted 319 and parity 0 unchanged.
 
 Bench verification before release: USB startup/default-current behavior,
 empty-battery boot, switch inrush and shared-rail droop, off-state signal leakage,
-crystal startup, effective MLCC capacitance, charger thermals and cell protection.
+crystal startup, effective MLCC capacitance, charger thermals, cell protection,
+and U4 YBG assembly/ball-joint verification per the dedicated checklist above.
 No standalone VBUS TVS or overvoltage disconnect is populated in A0; U1 is for
 D+/D- only. This is distinct from the explicitly omitted CC protection.
 
@@ -151,7 +316,10 @@ D+/D- only. This is distinct from the explicitly omitted CC protection.
 
 - [RAK5146 pinout / SPI + GPS variant](https://docs.rakwireless.com/product-categories/wislink/rak5146/datasheet/)
 - [BQ25628](https://www.ti.com/lit/ds/symlink/bq25628.pdf)
-- [TPS63802 / DLA land pattern](https://www.ti.com/lit/ds/symlink/tps63802.pdf)
+- [TPS638221 / YBG land pattern](https://www.ti.com/lit/ds/symlink/tps638221.pdf)
+- [TPS63802 (leadframe alternative)](https://www.ti.com/lit/ds/symlink/tps63802.pdf)
+- [TPS631000 (leadframe alternative)](https://www.ti.com/lit/ds/symlink/tps631000.pdf)
+- [TMUX1112 (quad-switch alternative)](https://www.ti.com/lit/ds/symlink/tmux1112.pdf)
 - [TPS2291L02](https://www.ti.com/lit/ds/symlink/tps2291l02.pdf)
 - [TUSB320](https://www.ti.com/lit/ds/symlink/tusb320.pdf)
 - [TS5A23166 DCU pinout](https://www.ti.com/lit/ds/symlink/ts5a23166.pdf)
@@ -162,18 +330,20 @@ D+/D- only. This is distinct from the explicitly omitted CC protection.
 ## Schematic section reuse
 
 The charger, USB-C connector, USB ESD, TC2030 header, LF crystal and status LED
-sections are copied geometrically from elbrewtor, including their wires,
-junctions, symbols and section boundaries. References were mapped to Ellora;
-all symbol, footprint and model dependencies remain project-local. Everything
-is on one 680 × 470 mm sheet. The other sections now use direct local wiring
-and plain labels instead of a global-label stub on every passive terminal.
+circuits originated in elbrewtor. References were mapped to Ellora; all symbol,
+footprint and model dependencies remain project-local. The December cleanup
+reflows these circuits onto one **A2 landscape sheet (594 × 420 mm)**, retaining
+component identifiers and local connectivity. Numbered headings replace the
+section boxes; the startup filter joins the charger section, and ERC flags sit
+on their relevant supply rails. Programming, crystal and LED circuits are
+grouped with the MCU. Long component descriptions remain hidden metadata.
 
 Necessary adaptations to those copies:
 
 - USB-C: remove the two external 5.1k CC resistors and their ground branches.
   CC1/CC2 connect directly to the TUSB320; there is no added CC protection.
 - Charger: R5 remains 25.5k; the additional R6/C9 filter is in the adjoining
-  startup-limit section. QON keeps the agreed pushbutton in the original reed
+  charger area. QON keeps the agreed pushbutton in the original reed
   switch position. C7 remains 22uF; C24 copies the source’s additional 10uF SYS
   capacitor. The battery bridge footprint remains bridged at assembly.
 - Programming: BOOT maps to S3 GPIO0. TC2030 now follows elbrewtor’s wiring:
@@ -289,6 +459,12 @@ U8, U11 and U12 are TS5A23166DCUR dual normally-open analog switches.
 They reuse the local VSSOP-8 DCU footprint and its package STEP model. All
 three use the always-on +3V3 rail and the existing RAK_EN control on both
 enable inputs; there is no new GPIO assignment. C21/C28/C29 bypass them.
+
+Quad SPST switches (TMUX1112, TS3A4751) could carry the four SPI lines in one
+package, and two quads could replace all three ICs, but three TS5A23166 duals
+keep a single MPN, footprint and 3D model across all three positions and use
+the 0.5 mm leaded DCU package, whose joints are easier to inspect than the
+0.4 mm-pitch leadless UQFN/X2QFN packages of the quad candidates.
 
 | Ref | Channel 1 | Channel 2 |
 | --- | --- | --- |

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "./AGENTS.md"
+  ],
+  "compaction": {
+    "auto": true
+  },
+  "agents": {
+    "build": {
+      "description": "Coding agent for applying changes",
+      "mode": "primary"
+    },
+    "plan": {
+      "description": "Planning and analysis without making code changes",
+      "mode": "primary",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "research": {
+      "description": "Read-only research agent for investigation and analysis",
+      "mode": "primary",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "hw-fw-research": {
+      "description": "Read-only hw/fw research: component datasheets, crates/HALs, power, bring-up",
+      "mode": "subagent",
+      "system": "You are a read-only hardware and firmware research assistant for Ellora; read AGENTS.md and docs/HARDWARE.md for the board, components, and current status. Cover ESP32-S3, RAK5146 SPI + GPS, LoRa concentrator integration, USB, charging, power budgeting, deep sleep, switched-rail signal isolation, microSD, I2C, sensors, PCB layout and bring-up. Investigate local datasheets and crate/HAL/SDK documentation. Search datasheets structure-first: grep ^# for headings, then read relevant sections or exact registers/bit fields. Research missing datasheets using manufacturer sources on the web. For MCU registers prefer PAC/SVD in code over prose. Use grep/read/glob and websearch/webfetch; you cannot run shell commands. Cite exact file sections/lines or URLs, distinguish facts from inference, and never modify files. Do not assume a firmware stack has been selected.",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "webfetch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "websearch",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ]
+    },
+    "scientist": {
+      "description": "Read-only Ellora science research: RF/link budgets, GPS timing, measurement, calibration, power and error analysis",
+      "mode": "subagent",
+      "system": "You are a read-only research scientist for Ellora; read AGENTS.md and docs/HARDWARE.md for the goal and hardware. Investigate LoRa/RF propagation and link budgets, antenna/mechanical interactions, GPS/PPS timing, sensor measurement physics, calibration, temperature effects, quantitative energy budgets and error analysis. Deliver formulas, algorithms, explicit assumptions, uncertainty estimates and reproducible measurement procedures. Tie research to the current ESP32-S3 and RAK5146 SPI + GPS carrier design rather than assuming hydrometer requirements. Use grep/read/glob locally and websearch/webfetch for primary external sources; you cannot run shell commands. Cite exact sources, distinguish facts from inference, and never modify files.",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "webfetch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "websearch",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ]
+    }
+  }
+}

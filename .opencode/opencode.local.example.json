@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "<provider>/<default-model>",
+  "agents": {
+    "build": {
+      "model": "<provider>/<build-model>"
+    },
+    "plan": {
+      "model": "<provider>/<plan-model>"
+    },
+    "research": {
+      "model": "<provider>/<research-model>"
+    },
+    "hw-fw-research": {
+      "model": "<provider>/<hw-fw-research-model>"
+    },
+    "scientist": {
+      "model": "<provider>/<scientist-model>",
+      "request": {
+        "headers": {
+          "anthropic-version": "2023-06-01"
+        }
+      }
+    }
+  }
+}

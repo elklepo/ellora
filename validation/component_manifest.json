@@ -1,4 +1,17 @@
 {
+  "R43": {
+    "sheet": "ellora",
+    "section": "storage",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "footprint": "my_footprints:R_0603_1608Metric",
+    "nets": {
+      "1": "+3V3_SD",
+      "2": "SD_MOSI_CARD"
+    }
+  },
   "J1": {
     "sheet": "ellora",
     "section": "usb",
@@ -383,7 +396,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief",
+    "footprint": "my_footprints:R_0402_1005Metric_elBrewtor_Silk",
     "nets": {
       "1": "BAT_TS",
       "2": "GND"
@@ -464,29 +477,39 @@
   "U4": {
     "sheet": "ellora",
     "pins": [
-      "1",
-      "10",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "A1",
+      "A2",
+      "A3",
+      "B1",
+      "B2",
+      "B3",
+      "C1",
+      "C2",
+      "C3",
+      "D1",
+      "D2",
+      "D3",
+      "E1",
+      "E2",
+      "E3"
     ],
-    "footprint": "my_footprints:TPS63802_DLA0010A",
+    "footprint": "my_footprints:TPS638221_YBG0015_C01",
     "nets": {
-      "10": "SYS",
-      "1": "SYS",
-      "2": "GND",
-      "9": "BB_L1",
-      "3": "GND",
-      "6": "+3V3_RAW",
-      "4": "BB_FB",
-      "5": "BB_PG",
-      "7": "BB_L2",
-      "8": "GND"
+      "A1": "SYS",
+      "A2": "SYS",
+      "A3": "SYS",
+      "B1": "GND",
+      "B2": "BB_L1",
+      "B3": "BB_L1",
+      "C1": "GND",
+      "C2": "GND",
+      "C3": "GND",
+      "D1": "GND",
+      "D2": "BB_L2",
+      "D3": "BB_L2",
+      "E1": "BB_PG",
+      "E2": "+3V3_RAW",
+      "E3": "+3V3_RAW"
     },
     "section": "power"
   },
@@ -538,32 +561,6 @@
     "footprint": "my_footprints:C_0805_2012Metric",
     "nets": {
       "1": "+3V3_RAW",
-      "2": "GND"
-    },
-    "section": "power"
-  },
-  "R9": {
-    "sheet": "ellora",
-    "pins": [
-      "1",
-      "2"
-    ],
-    "footprint": "my_footprints:R_0603_1608Metric",
-    "nets": {
-      "1": "+3V3_RAW",
-      "2": "BB_FB"
-    },
-    "section": "power"
-  },
-  "R10": {
-    "sheet": "ellora",
-    "pins": [
-      "1",
-      "2"
-    ],
-    "footprint": "my_footprints:R_0603_1608Metric",
-    "nets": {
-      "1": "BB_FB",
       "2": "GND"
     },
     "section": "power"
@@ -1856,5 +1853,50 @@
       "1": "+3V3",
       "2": "GND"
     }
+  },
+  "C30": {
+    "sheet": "ellora",
+    "section": "power",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "footprint": "my_footprints:C_0603_1608Metric",
+    "nets": {
+      "1": "+3V3_RAW",
+      "2": "GND"
+    }
+  },
+  "H2": {
+    "sheet": "ellora",
+    "section": "mechanical",
+    "pins": [],
+    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "nets": {}
+  },
+  "H3": {
+    "sheet": "ellora",
+    "section": "mechanical",
+    "pins": [],
+    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "nets": {}
+  },
+  "H4": {
+    "sheet": "ellora",
+    "section": "mechanical",
+    "pins": [
+      "1"
+    ],
+    "footprint": "my_footprints:MountingHole_3.2mm_M3_Pad_Via",
+    "nets": {
+      "1": "GND"
+    }
+  },
+  "H5": {
+    "sheet": "ellora",
+    "section": "mechanical",
+    "pins": [],
+    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "nets": {}
   }
 }

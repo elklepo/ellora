@@ -61,15 +61,21 @@ critical={
     ('U8','1'):'I2C_SDA',('U8','2'):'GPS_SDA',('U8','3'):'RAK_EN',
     ('U8','4'):'GND',('U8','5'):'I2C_SCL',('U8','6'):'GPS_SCL',
     ('U8','7'):'RAK_EN',('U8','8'):'+3V3',
-    ('U4','1'):'SYS',('U4','2'):'GND',('U4','3'):'GND',
-    ('U4','4'):'BB_FB',('U4','6'):'+3V3_RAW',('U4','7'):'BB_L2',
-    ('U4','8'):'GND',('U4','9'):'BB_L1',('U4','10'):'SYS',
+    # TPS638221 SLVSIO8 table 5-1; use actual package balls, not TPS63802 pins.
+    ('U4','A1'):'SYS',('U4','A2'):'SYS',('U4','A3'):'SYS',
+    ('U4','B1'):'GND',('U4','B2'):'BB_L1',('U4','B3'):'BB_L1',
+    ('U4','C1'):'GND',('U4','C2'):'GND',('U4','C3'):'GND',
+    ('U4','D1'):'GND',('U4','D2'):'BB_L2',('U4','D3'):'BB_L2',
+    ('U4','E1'):'BB_PG',('U4','E2'):'+3V3_RAW',('U4','E3'):'+3V3_RAW',
+    ('C30','1'):'+3V3_RAW',('C30','2'):'GND',
     ('U3','1'):'CHG_BTST',('U3','2'):'CHG_REGN',('U3','8'):'VBAT',
     ('U3','9'):'SYS',('U3','15'):'GND',('U3','16'):'CHG_SW',
     ('U3','17'):'CHG_PMID',('U3','18'):'VBUS',
     ('U5','A2'):'+3V3',('U5','A1'):'+3V3_RAK_SW',
     ('U6','A2'):'+3V3',('U6','A1'):'+3V3_SD_SW',
     ('J4','4'):'+3V3_SD',('J4','6'):'GND',('J4','SH'):'GND',
+    ('J4','3'):'SD_MOSI_CARD',('R25','2'):'SD_MOSI_CARD',
+    ('R43','1'):'+3V3_SD',('R43','2'):'SD_MOSI_CARD',
 }
 for key,net in critical.items():
     if actual.get(key)!=net:errors.append(f'Critical pin {key} must be {net}')
@@ -87,6 +93,8 @@ for pin in ['15','26','16']:
 
 symbol_lib=parse((PROJECT/'my_symbols/ellora.kicad_sym').read_text())
 defs={str(s[1]):s for s in children(symbol_lib,'symbol')}
+exported_components={str(child(c,'ref')[1]):c for c in children(child(netlist,'components'),'comp')}
+schematic_refs=set()
 model_paths=set()
 footprints=set()
 for sh in PROJECT.glob('*.kicad_sch'):
@@ -98,6 +106,24 @@ for sh in PROJECT.glob('*.kicad_sch'):
             errors.append(f'{ref}: symbol is not local')
         fp=str(prop(comp,'Footprint'))
         if ref.startswith('#'):continue
+        schematic_refs.add(ref)
+        if ref not in manifest:
+            errors.append(f'{ref}: missing reviewed component manifest');continue
+        exported=exported_components.get(ref)
+        if exported is None:
+            errors.append(f'{ref}: missing from exported netlist; export a fresh netlist')
+        else:
+            for key in ['value','footprint']:
+                entry=child(exported,key)
+                if entry is None or str(entry[1])!=str(prop(comp,key.capitalize())):
+                    errors.append(f'{ref}: stale exported {key}')
+        definition=defs.get(sym.split(':',1)[-1])
+        if definition is not None:
+            symbol_pins={str(child(p,'number')[1]) for unit in children(definition,'symbol') for p in children(unit,'pin')}
+            if symbol_pins!=set(manifest[ref]['pins']):
+                errors.append(f'{ref}: library pins differ from reviewed manifest')
+        if fp!=manifest[ref]['footprint']:
+            errors.append(f'{ref}: assigned footprint differs from reviewed manifest')
         if not fp.startswith('my_footprints:'):
             errors.append(f'{ref}: footprint is not local');continue
         path=PROJECT/'my_footprints.pretty'/(fp.split(':',1)[1]+'.kicad_mod')
@@ -118,6 +144,26 @@ for sh in PROJECT.glob('*.kicad_sch'):
             p=PROJECT/name.split('${KIPRJMOD}/',1)[1]
             if not p.is_file() or not p.stat().st_size:errors.append(f'{ref}: missing model file {p}')
             model_paths.add(p)
+
+expected_refs={r for r in manifest if not r.startswith('#')}
+if schematic_refs!=expected_refs:
+    errors.append(f'Schematic/manifest reference mismatch: {schematic_refs ^ expected_refs}')
+if schematic_refs!=set(exported_components):
+    errors.append(f'Schematic/exported reference mismatch: {schematic_refs ^ set(exported_components)}')
+
+# The DSBGA power balls must be independently routable, each with its real name.
+# The separate unnumbered paste apertures implement TI's rounded-square stencil.
+f=parse((PROJECT/'my_footprints.pretty/TPS638221_YBG0015_C01.kicad_mod').read_text())
+ballpads=[p for p in children(f,'pad') if p[1]]
+expected_balls={f'{row}{col+1}':(round((col-1)*.4,2),round((i-2)*.4,2))
+                for i,row in enumerate('ABCDE') for col in range(3)}
+if len(ballpads)!=15 or {str(p[1]) for p in ballpads}!=set(expected_balls):
+    errors.append('U4: expected 15 unique package ball pads')
+for pad in ballpads:
+    if tuple(map(float,child(pad,'at')[1:3]))!=expected_balls.get(str(pad[1])):
+        errors.append(f'U4 pad {pad[1]}: incorrect top-view ball coordinate')
+    if tuple(map(float,child(pad,'size')[1:]))!=(.23,.23):
+        errors.append(f'U4 pad {pad[1]}: incorrect copper diameter')
 
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
