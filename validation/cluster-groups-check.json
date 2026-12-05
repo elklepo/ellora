@@ -1,0 +1,35 @@
+{
+  "decision": "Unlocked functional groups for every cluster; user-approved 2026-12-05",
+  "groups": {
+    "SD_CARD": {
+      "members": 15,
+      "locked": false
+    },
+    "MANAGEMENT_I2C": {
+      "members": 5,
+      "locked": false
+    },
+    "SENSORS": {
+      "members": 10,
+      "locked": false
+    },
+    "RAK_INTERFACE": {
+      "members": 19,
+      "locked": false
+    },
+    "ESP32_SUPPORT": {
+      "members": 14,
+      "locked": false
+    },
+    "POWER_SUPPLY": {
+      "members": 34,
+      "locked": false
+    },
+    "LED_INDICATOR": {
+      "members": 5,
+      "locked": false
+    }
+  },
+  "source_sha256": "f93d15c2e40a9d58be0a605068469b2b603ac3a28c5751b522b458da6e6a1b5b",
+  "candidate_sha256": "ddb515affc44c13e22605a5fa4333f53d017f5f02cea830fc4b6cb3beef9cae2"
+}

@@ -1,0 +1,21 @@
+{
+  "decision": "BMA400 grouped separately from the TMP117; U10 locked at the exact board middle (110, 95); user-approved 2026-12-05",
+  "U10": {
+    "position_mm": [
+      110.0,
+      95.0
+    ],
+    "locked": true
+  },
+  "groups": {
+    "BMA400": {
+      "members": 6,
+      "locked": false
+    },
+    "TEMP_SENSOR": {
+      "members": 4,
+      "locked": false
+    }
+  },
+  "candidate_sha256": "38a3aa69ee770934823c29f0a8d0f38d7aac78a567597b93b201c217cf976148"
+}

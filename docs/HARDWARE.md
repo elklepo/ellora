@@ -301,9 +301,58 @@ about 2.2 mm and the tabs by more, and the corner-hole courtyards clear the
 holder's courtyard polygon (a narrow rail plus boss circles), so no new DRC
 suppressions were needed. The cell now swaps from the component side; the
 LoRa/GNSS antennas are external U.FL types on the RAK card, so the cell
-poses no onboard-antenna shadowing. The back side is now completely
-component-free. DRC stayed at 62 violations with zero new finding
-signatures; unrouted 319 and parity 0 unchanged.
+poses no onboard-antenna shadowing. DRC stayed at 62 violations with zero new
+finding signatures; unrouted 319 and parity 0 unchanged.
+
+A0 full placement (2026-12-05, candidate `candidates/placement-a0-r4`,
+promoted): all 114 footprints placed. User architecture decision: the top
+side carries only the large parts - J3/H1, BT1/TH1, U7, J1, J4 and the
+mounting holes; every other component lives on B.Cu (supersedes the
+single-side assembly decision of the battery flip). microSD seating: the
+DM3AT is push-push (TI/Hirose: ejects the card 4.0 mm for removal), so the
+footprint fab outline is the 4.0 mm eject position; the pushed-in card edge
+sits at x = 76.0, 1 mm inboard of the west edge for larger cards, and the
+west edge gained a finger cutout x 75.0-76.9, y 87.995-101.095 (card plus
+1 mm per side, 1 mm lead-in fillets at the mouth, 0.5 mm fillets inside,
+east end 0.55 mm clear of the socket's front latch pads at 77.45 under the
+0.5 mm copper-edge rule). Power section per TI layout sections (BQ25628
+11.1, TPS638221 8.4.1): U3 at (108.5, 130.0) rot 180 (VBUS/PMID/SW south
+toward J1, SYS/VBAT north, I2C west of the SW node), L1 west of U3, PMID
+chain C6 (100 nF) then C5 (10 uF), C1 (1 uF) at VBUS, C7 (22 uF) then C24
+(10 uF) at SYS, C8 (10 uF) at VBAT, ILIM network R5 + R6/C9 east, TS divider
+R7/R8 east toward TH1, C4 at REGN, C3 (BTST) same-side - documented deviation
+from TI's opposite-side bootstrap rule, tighter loop given the free bottom.
+U4 at (107.8, 119.8) rot 180 with L2 west at the LX balls, C30 (100 nF)
+closest to VOUT then C11/C12 (2x22 uF), C10 (10 uF) closest to VIN, JP2 as
+the 3V3 exit. USB front end under J1: U1 ESD and U2 (TUSB320) with R3/R4/C2
+on 1-3 mm via drops. Battery path: JP1 + TP2 re-anchored to the BAT_CELL tab
+at (131, 55.3) with TP1; the BT1 GND tab is at (131, 134.7). Sensors: U10
+(BMA400) at (111, 96) near board center; U9 (TMP117) at (79.8, 56) north-west,
+away from charger/buck-boost heat. U7 support: X1 + C15/C16 + R40 under the
+XTAL32 pads (8/9, west column), R1/R2 at the USB pads (13/14), C17 at EN,
+C13/C14/C19/C20 on +3V3_ESP, J2 (TC2030) east of the module for bottom probe
+access, SW2/SW3 (DNP) bottom-facing - pending user decision if any actuated
+part moves top. J5 (management I2C) at the west edge (78.5, 116) rot 90.
+Unlocked functional groups: USB_MANAGEMENT (5), CHARGER (20), BUCK_BOOST (9),
+RAK_INTERFACE (19), SD_CARD (15), ESP32_SUPPORT (16), LED_INDICATOR (3),
+BMA400 (6), TEMP_SENSOR (4), MANAGEMENT_I2C (5); the two locked assembly
+groups unchanged. POWER_SUPPLY was split into the three power groups
+(2026-12-05); the SENSORS group was split into BMA400 (U10, C26/C27, R41,
+JP7, TP7) and TEMP_SENSOR (U9, C25, R42, JP6); R13/R14 are the EN/BOOT
+pull-ups and sit in ESP32_SUPPORT, with R34/R35 as the LED resistors in
+LED_INDICATOR. U10 (BMA400) is locked alone at the exact board middle
+(110, 95) per user decision 2026-12-05; its group stays unlocked.U10's courtyard was rebuilt in `my_footprints:QFN_BMA400_BOS` and the board
+instance (was 20 degenerate segments; eliminated all 18 baseline
+malformed_courtyard findings); the flip leaves one lib_footprint_mismatch
+parity artifact on U10 expected to clear at the next GUI round-trip.
+Placement DRC: 62 baseline -> 45 violations (39 clearance + 4 hole_clearance
++ 1 text_height baseline-known, plus the U10 parity artifact), unrouted 319
+unchanged, zero new copper signatures; same-face courtyard overlaps zero
+except the user-confirmed TH1/BT1 pair; bottom pads verified clear of all
+NPTH features (J3 locating pins at (87.5, 125)/(112.5, 125), J1 shell posts,
+BT1 bosses). Validation records: `validation/sd-edge-cutout-check.json`,
+`validation/flip-to-bottom-check.json`, `validation/cluster-groups-check.json`.
+No routing exists yet; unrouted 319 is the routing pass's input.
 
 Bench verification before release: USB startup/default-current behavior,
 empty-battery boot, switch inrush and shared-rail droop, off-state signal leakage,

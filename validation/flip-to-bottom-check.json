@@ -1,0 +1,61 @@
+{
+  "decision": "All small components moved to B.Cu; top side keeps only the large placed parts; user-approved 2026-12-04",
+  "flipped_count": 0,
+  "repositioned": {
+    "C3": [
+      96.0,
+      127.6
+    ],
+    "C1": [
+      96.0,
+      130.7
+    ],
+    "C4": [
+      96.0,
+      133.9
+    ],
+    "R5": [
+      96.0,
+      137.0
+    ],
+    "R6": [
+      96.0,
+      140.1
+    ],
+    "C9": [
+      96.0,
+      143.2
+    ],
+    "C7": [
+      103.1,
+      127.6
+    ],
+    "C5": [
+      105.9,
+      129.4
+    ],
+    "C24": [
+      108.7,
+      127.6
+    ],
+    "C10": [
+      108.7,
+      130.0
+    ]
+  },
+  "top_side_keep": [
+    "BT1",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "J1",
+    "J3",
+    "J4",
+    "TH1",
+    "U7"
+  ],
+  "source_sha256": "6b897f973fc4d069149479d53c1b39c5e6b685f23477895aad9d4d670c622416",
+  "candidate_sha256": "4c87d3355536db964c92be3c5f226dad20000fa98a20ef5202f26206e6ffe6fe"
+}
