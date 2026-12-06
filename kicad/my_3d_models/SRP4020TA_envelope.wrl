@@ -1,0 +1,11 @@
+#VRML V2.0 utf8
+# Bourns body, 4.45 x 4.06 mm nominal and 2.2 mm maximum height. Unit: 2.54 mm.
+Transform {
+  translation 0 0 0.433071
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.25 0.25 0.25 } }
+      geometry Box { size 1.751969 1.598425 0.866142 }
+    }
+  ]
+}

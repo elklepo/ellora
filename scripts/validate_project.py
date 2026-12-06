@@ -32,20 +32,33 @@ for ref,data in manifest.items():
 # These independent assertions encode manufacturer / module requirements rather
 # than merely trusting the schematic-generation manifest.
 critical={
-    ('U11','1'):'RAK_SCK',('U11','2'):'RAK_SCK_ISO',
-    ('U11','5'):'RAK_MOSI',('U11','6'):'RAK_MOSI_ISO',
-    ('U12','1'):'RAK_CS_N',('U12','2'):'RAK_CS_ISO',
-    ('U12','5'):'RAK_MISO',('U12','6'):'RAK_MISO_CARD',
-    ('R17','1'):'RAK_SCK_ISO',('R18','1'):'RAK_MOSI_ISO',('R19','1'):'RAK_CS_ISO',
-    **{(r,p):n for r in ['U11','U12'] for p,n in [('3','RAK_EN'),('7','RAK_EN'),('4','GND'),('8','+3V3')]},
+    ('U7','4'):'I2C_SDA',('U7','5'):'I2C_SCL',
+    ('R31','1'):'+3V3',('R31','2'):'I2C_SDA',
+    ('R32','1'):'+3V3',('R32','2'):'I2C_SCL',
+    ('U7','12'):'GPS_SDA',('U7','17'):'GPS_SCL',
+    ('R36','1'):'+3V3_RAK',('R36','2'):'GPS_SDA',
+    ('R37','1'):'+3V3_RAK',('R37','2'):'GPS_SCL',
+    ('U7','26'):'RAK_EN',('U7','16'):'SD_EN',
+    ('U5','B2'):'RAK_EN',('U6','B2'):'SD_EN',
+    ('R11','1'):'RAK_EN',('R11','2'):'GND',
+    ('R12','1'):'SD_EN',('R12','2'):'GND',
+    ('U7','20'):'RAK_SCK',('U7','19'):'RAK_MOSI',
+    ('U7','18'):'RAK_CS_N',('U7','21'):'RAK_MISO',
+    ('R17','1'):'RAK_SCK',('R17','2'):'RAK_SCK_CARD',
+    ('R18','1'):'RAK_MOSI',('R18','2'):'RAK_MOSI_CARD',
+    ('R19','1'):'RAK_CS_N',('R19','2'):'RAK_CS_CARD',
+    ('R20','1'):'+3V3_RAK',('R20','2'):'RAK_CS_CARD',
     ('U7','39'):'ACCEL_INT',('U7','38'):'PM_INT_N',
     ('R33','2'):'PM_INT_N',('U3','11'):'PM_INT_N',('U2','6'):'PM_INT_N',
     ('U9','1'):'I2C_SCL',('U9','6'):'I2C_SDA',('U9','5'):'+3V3_TEMP',
-    ('U9','4'):'GND',('U9','3'):'PM_INT_N',('TP8','1'):'PM_INT_N',
+    ('U9','4'):'GND',('U9','3'):'PM_INT_N',('TP3','1'):'GND',
     ('U10','12'):'I2C_SCL',('U10','2'):'I2C_SDA',('U10','1'):'GND',
     ('U10','3'):'+3V3_ACCEL',('U10','7'):'+3V3_ACCEL',
-    ('U10','10'):'+3V3_ACCEL',('U10','5'):'ACCEL_INT',('TP7','1'):'ACCEL_INT',
-    ('U1','1'):'VBUS',('U1','4'):'USB_D-',('U1','5'):'USB_D+',
+    ('U10','10'):'+3V3_ACCEL',('U10','5'):'ACCEL_INT',
+    ('U1','1'):'USB_D-',('U1','10'):'USB_D-',
+    ('U1','2'):'USB_D+',('U1','9'):'USB_D+',
+    ('U1','5'):'VBUS',('U1','6'):'VBUS',
+    ('U1','3'):'GND',('U1','8'):'GND',
     ('J2','2'):'UART_TX',('J2','4'):'UART_RX',
     ('X1','1'):'XTAL32_N',('X1','2'):'XTAL32_P',
     ('R40','1'):'XTAL32_N',('R40','2'):'XTAL32_P',
@@ -54,13 +67,10 @@ critical={
     ('J3','19'):'GPS_PPS',('J3','22'):'RAK_RESET',('J3','23'):'GPS_RESET_N',
     ('J3','25'):'GPS_STANDBY_N',('J3','30'):'GPS_SCL',('J3','32'):'GPS_SDA',
     ('J3','31'):'GPS_HOST_TX',('J3','33'):'GPS_HOST_RX',
-    ('J3','45'):'RAK_SCK_CARD',('J3','47'):'RAK_MISO_CARD',
+    ('J3','45'):'RAK_SCK_CARD',('J3','47'):'RAK_MISO',
     ('J3','49'):'RAK_MOSI_CARD',('J3','51'):'RAK_CS_CARD',
     ('U2','1'):'CC1',('U2','2'):'CC2',('U2','3'):'GND',
     ('U2','5'):'GND',('U2','12'):'+3V3',
-    ('U8','1'):'I2C_SDA',('U8','2'):'GPS_SDA',('U8','3'):'RAK_EN',
-    ('U8','4'):'GND',('U8','5'):'I2C_SCL',('U8','6'):'GPS_SCL',
-    ('U8','7'):'RAK_EN',('U8','8'):'+3V3',
     # TPS638221 SLVSIO8 table 5-1; use actual package balls, not TPS63802 pins.
     ('U4','A1'):'SYS',('U4','A2'):'SYS',('U4','A3'):'SYS',
     ('U4','B1'):'GND',('U4','B2'):'BB_L1',('U4','B3'):'BB_L1',
@@ -86,10 +96,9 @@ for pin in ['28','29','30']:
 # Both sensor wake inputs must be RTC capable and avoid all strapping pins.
 assert manifest['U7']['nets']['39']=='ACCEL_INT'  # module pin 39 = RTC GPIO1
 assert manifest['U7']['nets']['38']=='PM_INT_N'   # module pin 38 = RTC GPIO2
-for pin in ['15','26','16']:
-    # Strapping GPIO3/45/46 stay NC; GPIO0 keeps its original boot function.
-    if not actual.get(('U7',pin),'unconnected-').startswith('unconnected-'):
-        errors.append('A strapping pin was assigned to a peripheral')
+# GPIO3 stays NC. GPIO45/46 drive the pulled-down enables checked above.
+if not actual.get(('U7','15'),'unconnected-').startswith('unconnected-'):
+    errors.append('Strapping pin GPIO3 must stay unconnected')
 
 symbol_lib=parse((PROJECT/'my_symbols/ellora.kicad_sym').read_text())
 defs={str(s[1]):s for s in children(symbol_lib,'symbol')}

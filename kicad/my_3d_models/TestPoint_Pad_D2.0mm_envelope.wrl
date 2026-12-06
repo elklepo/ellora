@@ -1,0 +1,10 @@
+#VRML V2.0 utf8
+# Ellora 2 mm circular pad envelope, in KiCad's 2.54 mm units.
+Transform {
+  translation 0 0 0.007874016
+  rotation 1 0 0 1.570796327
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.8 0.65 0.1 } }
+    geometry Cylinder { radius 0.393700787 height 0.015748031 }
+  } ]
+}

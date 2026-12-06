@@ -28,6 +28,10 @@
     "/Users/jklepack/repos/elbrewtor/kicad/my_footprints/YCJ0004-C02.kicad_mod"
   ],
   [
+    "TPS22916_YFP0004",
+    "TI YFP0004 drawing 4223507/A land pattern and stencil, https://www.ti.com/lit/ml/mxbg055r/mxbg055r.pdf; local VRML dimensional envelope"
+  ],
+  [
     "ESP32-S3-WROOM-1",
     "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/RF_Module.pretty/ESP32-S3-WROOM-1.kicad_mod"
   ],
@@ -80,12 +84,24 @@
     "Simplified VRML envelope; not manufacturer geometry"
   ],
   [
+    "L_Bourns_SRP4020TA",
+    "Bourns SRP4020TA datasheet recommended PCB land pattern, https://www.bourns.com/docs/product-datasheets/srp4020ta.pdf; local VRML dimensional envelope"
+  ],
+  [
     "SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
     "Simplified VRML envelope; not manufacturer geometry"
   ],
   [
+    "SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+    "KiCad 10 bundled Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm; local VRML pad envelope"
+  ],
+  [
     "TestPoint_Pad_D1.5mm",
     "Simplified VRML envelope; not manufacturer geometry"
+  ],
+  [
+    "TestPoint_Pad_D2.0mm",
+    "KiCad 10 bundled TestPoint:TestPoint_Pad_D2.0mm; local VRML pad envelope"
   ],
   [
     "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
@@ -133,6 +149,7 @@
       "U12"
     ],
     "part": "TS5A23166DCUR",
+    "status": "Historical: switches removed when GPS moved to a dedicated I2C bus",
     "datasheet": "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf",
     "symbol": "Local dual-SPST symbol with manufacturer DCU pin names and numbering",
     "footprint_model": "Existing project-local VSSOP-8_2.3x2mm_P0.5mm footprint and matching generic package STEP reused",

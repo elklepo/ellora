@@ -339,7 +339,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2505,7 +2505,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7992,7 +7992,7 @@
 					)
 				)
 			)
-			(property "Value" "SolderJumper_2_Bridged"
+			(property "Value" "SolderJumper_2_Open"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8002,7 +8002,7 @@
 					)
 				)
 			)
-			(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+			(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8024,7 +8024,7 @@
 					)
 				)
 			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8046,7 +8046,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
+			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8058,17 +8058,6 @@
 				)
 			)
 			(symbol "Measure_Link_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(polyline
 					(pts
 						(xy -0.254 1.016) (xy -0.254 -1.016)
@@ -11078,7 +11067,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "my_symbols:TPS2291L02"
+		(symbol "my_symbols:TPS22916"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -11094,7 +11083,7 @@
 					)
 				)
 			)
-			(property "Value" "TPS2291L02BYCJR"
+			(property "Value" "TPS22916CYFPT"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11104,7 +11093,7 @@
 					)
 				)
 			)
-			(property "Footprint" "my_footprints:YCJ0004-C02"
+			(property "Footprint" "my_footprints:TPS22916_YFP0004"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11115,7 +11104,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2291l02.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11126,7 +11115,7 @@
 					)
 				)
 			)
-			(property "Description" "2 A active-high load switch, DSBGA-4 (YCJ)"
+			(property "Description" "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11137,7 +11126,7 @@
 					)
 				)
 			)
-			(symbol "TPS2291L02_0_1"
+			(symbol "TPS22916_0_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 7.62 -7.62)
@@ -11150,7 +11139,7 @@
 					)
 				)
 			)
-			(symbol "TPS2291L02_1_1"
+			(symbol "TPS22916_1_1"
 				(pin power_out line
 					(at 12.7 5.08 180)
 					(length 5.08)
@@ -11208,7 +11197,7 @@
 				(pin input line
 					(at -12.7 -5.08 0)
 					(length 5.08)
-					(name "EN"
+					(name "ON"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -12145,7 +12134,7 @@
 					)
 				)
 			)
-			(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
+			(property "Footprint" "my_footprints:TestPoint_Pad_D2.0mm"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12745,7 +12734,7 @@
 		)
 		(uuid "4b515e1c-3fdf-487f-823a-e1676c2f599f")
 	)
-	(text "GPIO35-37: PSRAM. GPIO3/45/46: reserved straps.\nExternal Wi-Fi / BLE antenna on module."
+	(text "GPIO35-37: PSRAM. GPIO3: unused strap.\nGPIO45/46: power enables held low at reset."
 		(exclude_from_sim no)
 		(at 15.24 288.29 0)
 		(effects
@@ -12778,7 +12767,7 @@
 		)
 		(uuid "615c294f-f3e6-4de0-824a-617aff017f40")
 	)
-	(text "Profile: open the relevant solder bridge and insert the ammeter in series.\nBridge JP1-JP7 at assembly. Keep IO high-Z before RAK / SD shutdown."
+	(text "JP1-JP7 are normally open. Hand-solder closed for normal operation.\nProfile across an open jumper. Keep IO high-Z before RAK / SD shutdown."
 		(exclude_from_sim no)
 		(at 228.6 142 0)
 		(effects
@@ -12921,18 +12910,7 @@
 		)
 		(uuid "e0e24250-6988-431c-94da-774e0fe95b34")
 	)
-	(text "U11 / U12 follow RAK_EN; powered from always-on +3V3.\nKeep SPI IO high-Z during power transitions."
-		(exclude_from_sim no)
-		(at 251.46 397.51 0)
-		(effects
-			(font
-				(size 1.05 1.05)
-			)
-			(justify left)
-		)
-		(uuid "ec000582-2cd2-4d61-b165-403a4fd8184d")
-	)
-	(text "Antennas on card. H1 is the matching retention latch.\nGPS UART / control pins require safe rail-off GPIO states."
+	(text "Antennas on card. H1 is the matching retention latch.\nGPS I2C uses GPIO8/9 and pull-ups to +3V3_RAK.\nRelease RAK GPIOs and disable pulls before power-off."
 		(exclude_from_sim no)
 		(at 165.1 332.74 0)
 		(effects
@@ -12954,28 +12932,11 @@
 		)
 		(uuid "f606c199-b6c6-4fcb-a2ef-af624098f2c8")
 	)
-	(text "09  RAK SPI isolation"
-		(exclude_from_sim no)
-		(at 251.46 353.06 0)
-		(effects
-			(font
-				(size 1.65 1.65)
-			)
-			(justify left)
-		)
-		(uuid "fe113adc-ea0c-4341-8aa8-bda2d54b04b3")
-	)
 	(junction
 		(at 499.11 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0175bbea-5084-4ad8-954d-b14fa7bb3d06")
-	)
-	(junction
-		(at 367.03 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "028b37b5-55eb-5aec-b7d0-21c1004ac01f")
 	)
 	(junction
 		(at 43.18 316.23)
@@ -13244,10 +13205,6 @@
 		(uuid "3e805b22-018f-5256-a2db-e23e4a333c6b")
 	)
 	(no_connect
-		(at 68.58 226.06)
-		(uuid "459c0d54-de66-56c8-8895-7ea81d7572aa")
-	)
-	(no_connect
 		(at 186.69 255.27)
 		(uuid "47d7ffbd-20f4-50ae-9cec-9c2838fc3932")
 	)
@@ -13348,10 +13305,6 @@
 		(uuid "d5f090cd-31a5-5167-b389-f53e6715253a")
 	)
 	(no_connect
-		(at 68.58 228.6)
-		(uuid "de5d32aa-4ab7-543b-a365-020e4aecf193")
-	)
-	(no_connect
 		(at 186.69 275.59)
 		(uuid "e773a587-b952-5190-b546-1d026cd27a29")
 	)
@@ -13361,13 +13314,23 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 123.19) (xy 68.58 128.27)
+			(xy 68.58 226.06) (xy 72.39 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00112efa-ead8-5b1c-b206-1176a03e6327")
+		(uuid "adb04780-c39c-52d9-beab-dd9b32817bc0")
+	)
+	(wire
+		(pts
+			(xy 68.58 228.6) (xy 72.39 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b6a2e65-149d-5293-b948-b0ed7994d330")
 	)
 	(wire
 		(pts
@@ -13388,16 +13351,6 @@
 			(type default)
 		)
 		(uuid "010960f6-296f-5a50-8529-9d596c01e86c")
-	)
-	(wire
-		(pts
-			(xy 422.91 254) (xy 422.91 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01aac2a3-9e6e-55cc-80de-ea42b1a35cde")
 	)
 	(wire
 		(pts
@@ -13508,16 +13461,6 @@
 			(type default)
 		)
 		(uuid "0699d354-b80f-407c-b2f4-025231054bf9")
-	)
-	(wire
-		(pts
-			(xy 299.72 276.86) (xy 303.53 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06f129bc-853e-5b0d-a90e-419a3faf23ba")
 	)
 	(wire
 		(pts
@@ -13741,26 +13684,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 279.4) (xy 303.53 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11624bbf-7b3d-5569-b575-20da92b62733")
-	)
-	(wire
-		(pts
-			(xy 318.77 372.11) (xy 321.31 372.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "119c427e-89fb-520d-b43b-5092538759ec")
-	)
-	(wire
-		(pts
 			(xy 341.63 308.61) (xy 341.63 312.42)
 		)
 		(stroke
@@ -13819,16 +13742,6 @@
 		)
 		(uuid "12aecbce-43ac-4a8b-a68b-84a2a44c7f06")
 	)
-	(wire
-		(pts
-			(xy 262.89 312.42) (xy 262.89 316.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "130ffa91-b125-5607-911b-66956d0a9a92")
-	)
 	(polyline
 		(pts
 			(xy 114.3 309.88) (xy 154.94 309.88)
@@ -13838,16 +13751,6 @@
 			(type default)
 		)
 		(uuid "137acd71-e03f-42f5-96ed-6060f6d14cd1")
-	)
-	(wire
-		(pts
-			(xy 283.21 372.11) (xy 279.4 372.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14d5f9ab-28c2-51cb-a06d-a9c53cbee624")
 	)
 	(wire
 		(pts
@@ -13931,26 +13834,6 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 369.57) (xy 381 369.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "189971ef-0ee5-5d60-a2f2-77b8f163214a")
-	)
-	(wire
-		(pts
-			(xy 299.72 274.32) (xy 303.53 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "196372ed-2a52-5efb-8f7e-d1f7f04564ff")
-	)
-	(wire
-		(pts
 			(xy 48.26 382.27) (xy 58.42 382.27)
 		)
 		(stroke
@@ -14008,16 +13891,6 @@
 			(type default)
 		)
 		(uuid "1b0fab97-52a5-561d-85be-07a282b5114e")
-	)
-	(wire
-		(pts
-			(xy 443.23 374.65) (xy 443.23 375.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c2a5200-7498-560e-be84-7f31bd6444fd")
 	)
 	(wire
 		(pts
@@ -14231,16 +14104,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 123.19) (xy 86.36 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c0879db-5b5a-5d6d-8bb3-1e4ae1d5cb57")
-	)
-	(wire
-		(pts
 			(xy 73.66 64.77) (xy 76.2 64.77)
 		)
 		(stroke
@@ -14348,16 +14211,6 @@
 			(type default)
 		)
 		(uuid "358e3447-47be-5bca-9c09-346e533609bc")
-	)
-	(wire
-		(pts
-			(xy 356.87 267.97) (xy 356.87 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3747f24f-be84-52db-a7df-865ef404df99")
 	)
 	(wire
 		(pts
@@ -14541,16 +14394,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 100.33) (xy 367.03 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "455a818d-521d-506a-8f7c-7e036daf3e2f")
-	)
-	(wire
-		(pts
 			(xy 508 48.26) (xy 508 54.61)
 		)
 		(stroke
@@ -14641,16 +14484,6 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 374.65) (xy 381 374.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e348ff6-4c85-584e-8406-0f87b56d0106")
-	)
-	(wire
-		(pts
 			(xy 76.2 384.81) (xy 76.2 382.27)
 		)
 		(stroke
@@ -14678,16 +14511,6 @@
 			(type default)
 		)
 		(uuid "4ea39384-bb46-5c63-8bec-f377cf2ab713")
-	)
-	(wire
-		(pts
-			(xy 420.37 372.11) (xy 422.91 372.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f0a6a1d-f31d-55c4-baa4-f74fb8367564")
 	)
 	(wire
 		(pts
@@ -14961,16 +14784,6 @@
 	)
 	(wire
 		(pts
-			(xy 406.4 256.54) (xy 422.91 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f820e07-c449-5e82-9dd5-b49b89204db7")
-	)
-	(wire
-		(pts
 			(xy 367.03 87.63) (xy 367.03 100.33)
 		)
 		(stroke
@@ -15061,16 +14874,6 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 374.65) (xy 341.63 375.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66af3d9e-e44f-5ec8-bea4-fd5b4b58088a")
-	)
-	(wire
-		(pts
 			(xy 252.73 180.34) (xy 252.73 184.15)
 		)
 		(stroke
@@ -15131,26 +14934,6 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 377.19) (xy 381 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68744064-a7b7-5b67-b645-2bff556fd352")
-	)
-	(wire
-		(pts
-			(xy 420.37 377.19) (xy 422.91 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6aa70503-2bf4-5926-8562-0c8acce28271")
-	)
-	(wire
-		(pts
 			(xy 34.29 231.14) (xy 38.1 231.14)
 		)
 		(stroke
@@ -15158,16 +14941,6 @@
 			(type default)
 		)
 		(uuid "6afb467a-16b0-58f9-a608-d72acb3f674d")
-	)
-	(wire
-		(pts
-			(xy 299.72 281.94) (xy 303.53 281.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bf4d064-e623-5b35-8126-c9bedd85990b")
 	)
 	(wire
 		(pts
@@ -15198,16 +14971,6 @@
 			(type default)
 		)
 		(uuid "6d8aa79e-6a12-4077-92e8-a48ecdfa2522")
-	)
-	(wire
-		(pts
-			(xy 420.37 374.65) (xy 443.23 374.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d95b7d6-9221-52d8-8025-b960f88efa45")
 	)
 	(polyline
 		(pts
@@ -15258,16 +15021,6 @@
 			(type default)
 		)
 		(uuid "72acde45-ce90-5e00-9ba5-93f5f02592b2")
-	)
-	(wire
-		(pts
-			(xy 356.87 278.13) (xy 356.87 281.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7321579e-ce34-5d57-95b2-0c6d733c5057")
 	)
 	(wire
 		(pts
@@ -15541,16 +15294,6 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 369.57) (xy 422.91 369.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86d48616-3ceb-5878-8883-f743a979cff1")
-	)
-	(wire
-		(pts
 			(xy 275.59 40.64) (xy 275.59 43.18)
 		)
 		(stroke
@@ -15621,16 +15364,6 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 369.57) (xy 321.31 369.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8be002d3-3d13-59a9-8ac9-4a16445c1668")
-	)
-	(wire
-		(pts
 			(xy 187.96 106.68) (xy 187.96 111.76)
 		)
 		(stroke
@@ -15668,16 +15401,6 @@
 			(type default)
 		)
 		(uuid "8db46176-3a38-58fa-947e-f2ca5484180f")
-	)
-	(polyline
-		(pts
-			(xy 251.46 355.6) (xy 469.9 355.6)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "8ed9c1e9-f1d0-44c9-8645-e757503d5ef4")
 	)
 	(wire
 		(pts
@@ -15758,16 +15481,6 @@
 			(type default)
 		)
 		(uuid "936086f1-d15c-5448-9a40-826e1e1543bc")
-	)
-	(wire
-		(pts
-			(xy 384.81 372.11) (xy 381 372.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95f88003-4994-5e6c-98fb-f625f166307a")
 	)
 	(wire
 		(pts
@@ -16071,16 +15784,6 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 374.65) (xy 341.63 374.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab7eddb3-a6c0-5d58-8275-d0d90dae7fad")
-	)
-	(wire
-		(pts
 			(xy 73.66 54.61) (xy 74.93 54.61)
 		)
 		(stroke
@@ -16171,7 +15874,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 389.89) (xy 201.93 389.89)
+			(xy 173.99 389.89) (xy 187.96 389.89)
 		)
 		(stroke
 			(width 0)
@@ -16281,16 +15984,6 @@
 	)
 	(wire
 		(pts
-			(xy 443.23 381) (xy 443.23 386.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba9deb37-4e29-5998-b571-95d98202a3d2")
-	)
-	(wire
-		(pts
 			(xy 205.74 106.68) (xy 205.74 111.76)
 		)
 		(stroke
@@ -16368,16 +16061,6 @@
 			(type default)
 		)
 		(uuid "c132fc32-bd09-52c0-b9bf-4472db8599b3")
-	)
-	(wire
-		(pts
-			(xy 339.09 276.86) (xy 342.9 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c16f15ae-a3d8-577f-b7f4-ee517fdccd17")
 	)
 	(wire
 		(pts
@@ -16641,16 +16324,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 281.94) (xy 342.9 281.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfd755de-6bf3-5a91-82d4-2fa8f7abd412")
-	)
-	(wire
-		(pts
 			(xy 30.48 39.37) (xy 30.48 40.64)
 		)
 		(stroke
@@ -16831,16 +16504,6 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 381) (xy 341.63 386.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddc984cd-b6fd-5c35-8ce0-ca5cf7702652")
-	)
-	(wire
-		(pts
 			(xy 508 54.61) (xy 508 57.15)
 		)
 		(stroke
@@ -16868,16 +16531,6 @@
 			(type default)
 		)
 		(uuid "df4d3f04-93e2-5f00-9fe9-2918b4d98a03")
-	)
-	(wire
-		(pts
-			(xy 339.09 279.4) (xy 342.9 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e05cacd0-a1f5-5dfa-a8c7-145592fd97c8")
 	)
 	(wire
 		(pts
@@ -16978,16 +16631,6 @@
 			(type default)
 		)
 		(uuid "e7b366a7-b9a5-559c-9ba3-2a48416ae537")
-	)
-	(wire
-		(pts
-			(xy 283.21 369.57) (xy 279.4 369.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e80a548f-7439-5fa0-98a3-5c5cff483498")
 	)
 	(polyline
 		(pts
@@ -17091,16 +16734,6 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 377.19) (xy 321.31 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f27b8f51-bfe8-5d80-817b-59210d2246d1")
-	)
-	(wire
-		(pts
 			(xy 504.19 316.23) (xy 508 316.23)
 		)
 		(stroke
@@ -17109,15 +16742,9 @@
 		)
 		(uuid "f29d3696-fb79-5993-9bd8-d06fab12a2d4")
 	)
-	(wire
-		(pts
-			(xy 232.41 194.31) (xy 236.22 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3433967-447f-5ecd-aaa4-df77e6d3bdd4")
+	(no_connect
+		(at 232.41 194.31)
+		(uuid "b418e034-c824-414e-b60d-a465f4efc18d")
 	)
 	(wire
 		(pts
@@ -17138,16 +16765,6 @@
 			(type default)
 		)
 		(uuid "f40a49c6-cde3-505d-a357-ed100daf71a6")
-	)
-	(wire
-		(pts
-			(xy 283.21 377.19) (xy 279.4 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48e5f40-ec70-531c-98e7-2034374b577d")
 	)
 	(wire
 		(pts
@@ -17231,16 +16848,6 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 374.65) (xy 279.4 374.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f85aab48-5bd4-5ea1-a359-e5e537369658")
-	)
-	(wire
-		(pts
 			(xy 43.18 326.39) (xy 57.15 326.39)
 		)
 		(stroke
@@ -17248,16 +16855,6 @@
 			(type default)
 		)
 		(uuid "f8c0f328-6e32-5172-9cee-09ea48205b09")
-	)
-	(wire
-		(pts
-			(xy 339.09 274.32) (xy 342.9 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8ecc1f3-9fcd-5067-a897-b3f44393f66c")
 	)
 	(wire
 		(pts
@@ -17281,7 +16878,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 370.84) (xy 201.93 370.84)
+			(xy 173.99 370.84) (xy 187.96 370.84)
 		)
 		(stroke
 			(width 0)
@@ -17419,6 +17016,26 @@
 		)
 		(uuid "ffa9ff29-db93-5f1e-a01a-34daf2bb427d")
 	)
+	(label "RAK_EN"
+		(at 72.39 226.06 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd8e3fa8-75a0-5f83-95c5-0e687f38c29b")
+	)
+	(label "SD_EN"
+		(at 72.39 228.6 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "f128cc19-08a0-55c0-b866-4db2b2b446fc")
+	)
 	(label "PM_INT_N"
 		(at 187.96 389.89 0)
 		(effects
@@ -17438,16 +17055,6 @@
 			(justify left bottom)
 		)
 		(uuid "0186fb85-c1ae-59eb-9261-df77f274d837")
-	)
-	(label "GND"
-		(at 342.9 281.94 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "01f0d2cf-0805-55df-a919-c5f4cc3103b3")
 	)
 	(label "RAK_MOSI_CARD"
 		(at 232.41 212.09 0)
@@ -17498,16 +17105,6 @@
 			(justify right bottom)
 		)
 		(uuid "0bca50ae-3a4d-5b45-ac26-c7a2c0d63849")
-	)
-	(label "GPS_SCL"
-		(at 342.9 276.86 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "0be14639-89ca-58f2-83fb-8611907efdb1")
 	)
 	(label "+3V3_RAK"
 		(at 182.88 234.95 180)
@@ -17639,7 +17236,7 @@
 		)
 		(uuid "1aa5ae99-7375-5101-83bb-9e3be71d58c4")
 	)
-	(label "RAK_EN"
+	(label "GPS_SDA"
 		(at 34.29 213.36 180)
 		(effects
 			(font
@@ -17689,7 +17286,7 @@
 		)
 		(uuid "21085c73-1fa9-5878-a1c6-81f499430fd8")
 	)
-	(label "RAK_CS_ISO"
+	(label "RAK_CS_N"
 		(at 274.32 214.63 0)
 		(effects
 			(font
@@ -17759,16 +17356,6 @@
 		)
 		(uuid "2f8157f2-9979-50e4-b1cf-4609800f2553")
 	)
-	(label "+3V3"
-		(at 342.9 279.4 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "2fe3ad07-a341-568c-bf34-aee7b4ae89b1")
-	)
 	(label "LED_RED"
 		(at 72.39 231.14 0)
 		(effects
@@ -17778,26 +17365,6 @@
 			(justify left bottom)
 		)
 		(uuid "3005f8ca-3ddd-5f85-b68d-545f39640d0c")
-	)
-	(label "GND"
-		(at 443.23 386.08 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "306b9cd4-ae3e-5837-b403-64632b12dd6c")
-	)
-	(label "I2C_SCL"
-		(at 299.72 276.86 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "345d1717-22db-505e-b61a-9285431697f7")
 	)
 	(label "RAK_CS_N"
 		(at 34.29 218.44 180)
@@ -17949,16 +17516,6 @@
 		)
 		(uuid "4e6a979e-38c1-53fa-9cdb-4db99124a1a9")
 	)
-	(label "RAK_EN"
-		(at 279.4 377.19 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "4f4ad312-9a43-5498-b902-9e0b66b08a52")
-	)
 	(label "USB_D_MCU+"
 		(at 72.39 200.66 0)
 		(effects
@@ -17968,16 +17525,6 @@
 			(justify left bottom)
 		)
 		(uuid "4f84f4cb-c849-5c1e-9fae-574f039303ff")
-	)
-	(label "RAK_MOSI_ISO"
-		(at 321.31 372.11 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "50757de1-cec8-5a88-87b5-40daae35ee85")
 	)
 	(label "+3V3_RAK"
 		(at 182.88 280.67 180)
@@ -18019,7 +17566,7 @@
 		)
 		(uuid "55171e41-3972-57ce-b6d7-9f82ed778f38")
 	)
-	(label "RAK_SCK_ISO"
+	(label "RAK_SCK"
 		(at 274.32 207.01 0)
 		(effects
 			(font
@@ -18058,26 +17605,6 @@
 			(justify left bottom)
 		)
 		(uuid "5959fc6f-1bfe-592a-be70-acb62539943e")
-	)
-	(label "RAK_SCK_ISO"
-		(at 321.31 369.57 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a65ca1c-7f35-59d2-9991-52b2287639be")
-	)
-	(label "RAK_SCK"
-		(at 279.4 369.57 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "5ab3b8af-3656-502f-8f44-77be16c13427")
 	)
 	(label "CHG_PMID"
 		(at 24.13 57.15 0)
@@ -18199,26 +17726,6 @@
 		)
 		(uuid "6c196e7c-abc4-5f84-9abe-cf6278f618de")
 	)
-	(label "+3V3"
-		(at 443.23 374.65 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "6cb2cc0d-ce80-57f5-b7e4-d9ec2ab2ca91")
-	)
-	(label "RAK_EN"
-		(at 381 377.19 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "711af638-c1a3-53ac-afa3-0e8d721d03d3")
-	)
 	(label "GND"
 		(at 182.88 240.03 180)
 		(effects
@@ -18289,16 +17796,6 @@
 		)
 		(uuid "78151745-d0c5-5e46-b750-3b4b0db482ef")
 	)
-	(label "GND"
-		(at 422.91 377.19 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "78adf386-403a-5b08-b4bd-2beab81d47fe")
-	)
 	(label "GPS_HOST_RX"
 		(at 72.39 195.58 0)
 		(effects
@@ -18339,26 +17836,6 @@
 		)
 		(uuid "81f02f55-af9d-53b0-a6f8-64114767a183")
 	)
-	(label "RAK_GPIO8"
-		(at 236.22 194.31 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "8645e094-03ba-51a6-a117-f31de674de13")
-	)
-	(label "RAK_MISO"
-		(at 381 372.11 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "8b36c702-621b-5998-a15f-01bc1d9ab97f")
-	)
 	(label "GPS_HOST_TX"
 		(at 72.39 193.04 0)
 		(effects
@@ -18368,16 +17845,6 @@
 			(justify left bottom)
 		)
 		(uuid "8bda500c-a2f2-5746-bb2e-3e9aa035b127")
-	)
-	(label "RAK_CS_ISO"
-		(at 422.91 369.57 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ca86b01-3337-5d75-a1db-4a3bc6d8c5ef")
 	)
 	(label "USB_D_MCU-"
 		(at 123.19 271.78 0)
@@ -18418,16 +17885,6 @@
 			(justify left bottom)
 		)
 		(uuid "93ff606d-9e9c-5490-b8d2-c324a780a76a")
-	)
-	(label "I2C_SDA"
-		(at 299.72 274.32 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "9582b3f2-3fb4-5cc2-a529-c35b507d4fc7")
 	)
 	(label "ESP_BOOT"
 		(at 546.1 48.26 0)
@@ -18488,16 +17945,6 @@
 			(justify right bottom)
 		)
 		(uuid "a1d56436-189c-5814-9615-0f070686a3eb")
-	)
-	(label "RAK_CS_N"
-		(at 381 369.57 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "a1e77db9-7751-530a-bb0b-1957e5545c4e")
 	)
 	(label "CC2"
 		(at 171.45 135.89 0)
@@ -18589,16 +18036,6 @@
 		)
 		(uuid "aeb344d7-0e05-5528-bac8-c8392c7df48e")
 	)
-	(label "+3V3"
-		(at 341.63 374.65 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "af279014-359b-5a6e-853e-e7cec23f2857")
-	)
 	(label "XTAL32_N"
 		(at 34.29 233.68 180)
 		(effects
@@ -18639,27 +18076,7 @@
 		)
 		(uuid "b0750871-8520-50be-959b-fded904dacca")
 	)
-	(label "RAK_EN"
-		(at 299.72 281.94 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "b4a11b45-ba21-5510-a784-bd0bf2aeaa96")
-	)
-	(label "RAK_MOSI"
-		(at 279.4 372.11 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "b4e7cfb3-2ce0-5b0b-b842-f65b9a23a5f1")
-	)
-	(label "SD_EN"
+	(label "GPS_SCL"
 		(at 34.29 215.9 180)
 		(effects
 			(font
@@ -18708,26 +18125,6 @@
 			(justify right bottom)
 		)
 		(uuid "c2b35ace-0bcb-515a-b463-390b29f7ce00")
-	)
-	(label "RAK_EN"
-		(at 299.72 279.4 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "c416b314-52cf-58cd-98b9-f46ee3915286")
-	)
-	(label "RAK_EN"
-		(at 279.4 374.65 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "c46fdc98-d2b7-58fb-aac5-7c0b1de3b8ad")
 	)
 	(label "GPS_SDA"
 		(at 295.91 257.81 0)
@@ -18849,16 +18246,6 @@
 		)
 		(uuid "d2308dbe-e537-5b25-8c3b-226e71114b25")
 	)
-	(label "GPS_SDA"
-		(at 342.9 274.32 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4c2b4f4-3eec-5716-8dbb-acb21586e0c7")
-	)
 	(label "QON_N"
 		(at 73.66 95.25 0)
 		(effects
@@ -18889,16 +18276,6 @@
 		)
 		(uuid "d8dd374c-2738-5c09-be5e-88ac7a9fccbf")
 	)
-	(label "RAK_MISO_CARD"
-		(at 422.91 372.11 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "d90179ae-b3d3-55b2-b2cc-5a9ede9973b8")
-	)
 	(label "CHG_SW"
 		(at 73.66 44.45 0)
 		(effects
@@ -18908,16 +18285,6 @@
 			(justify left bottom)
 		)
 		(uuid "da242eb7-a4fc-5a83-98d1-0d9885da86fc")
-	)
-	(label "GND"
-		(at 321.31 377.19 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "db0805bf-6ded-5d27-896a-c124ca222661")
 	)
 	(label "XTAL32_P"
 		(at 57.15 316.23 180)
@@ -19009,7 +18376,7 @@
 		)
 		(uuid "e097283d-9e9f-5487-ac8f-3ff7d5168cd9")
 	)
-	(label "RAK_MISO_CARD"
+	(label "RAK_MISO"
 		(at 236.22 209.55 0)
 		(effects
 			(font
@@ -19049,7 +18416,7 @@
 		)
 		(uuid "e25df134-fb5c-5471-9015-02f98c7ed42a")
 	)
-	(label "RAK_MOSI_ISO"
+	(label "RAK_MOSI"
 		(at 274.32 212.09 0)
 		(effects
 			(font
@@ -19068,16 +18435,6 @@
 			(justify left bottom)
 		)
 		(uuid "e45c98ea-f3b3-5b71-a051-c3e2eb78d099")
-	)
-	(label "RAK_GPIO8"
-		(at 262.89 316.23 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "e4c6ad28-44ce-5f32-9a92-7138f1b299e2")
 	)
 	(label "USB_D+"
 		(at 102.87 261.62 0)
@@ -19249,26 +18606,6 @@
 		)
 		(uuid "fbcfca05-8845-5c9e-966e-2c51ee3ef664")
 	)
-	(label "GND"
-		(at 341.63 386.08 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "fd52fb50-366a-578a-8aa1-1d792bd15864")
-	)
-	(label "RAK_EN"
-		(at 381 374.65 180)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify right bottom)
-		)
-		(uuid "fd607e5a-9d4d-5e4f-9ed5-efca45306ce9")
-	)
 	(symbol
 		(lib_id "my_symbols:R")
 		(at 113.03 271.78 90)
@@ -19323,6 +18660,17 @@
 			)
 		)
 		(property "Description" "33 ohm USB D- series resistor, 0603, 1%; Vishay CRCW060333R0FKEA."
+			(at 113.03 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
 			(at 113.03 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -19503,6 +18851,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
+			(at 267.97 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060333R0FKEA"
 			(at 267.97 212.09 0)
 			(hide yes)
@@ -19562,7 +18921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "my_footprints:TestPoint_Pad_D2.0mm"
 			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19649,7 +19008,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 449.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -19682,7 +19041,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 449.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -19774,7 +19133,7 @@
 				)
 			)
 		)
-		(property "Part Number" "Keystone 1042"
+		(property "Part Number" "https://lv.mouser.com/en/ProductDetail/Keystone-Electronics/1042?qs=%2F7TOpeL5Mz4qPdWi9tuLKw%3D%3D"
 			(at 95.25 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -19936,95 +19295,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:PWR_GND")
-		(at 356.87 281.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0825ce19-144f-5fcc-991b-25a574ee1256")
-		(property "Reference" "#PWR1070"
-			(at 356.87 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 356.87 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 356.87 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 356.87 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 356.87 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32beb1d1-58f4-46ca-b165-873743fd0726")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "#PWR1070")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:PWR__3V3_RAK")
 		(at 346.71 242.57 0)
 		(unit 1)
@@ -20107,98 +19377,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "#PWR1072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:C")
-		(at 341.63 378.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "08ee56fe-6c3c-5e3e-a523-cadb19183f92")
-		(property "Reference" "C28"
-			(at 344.93 377.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 344.93 378.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:C_0603_1608Metric"
-			(at 341.63 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 341.63 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 341.63 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R71E104KA01D"
-			(at 341.63 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "df8c6316-282c-5da8-84ba-653b1629ade1")
-		)
-		(pin "2"
-			(uuid "6ddad7b6-e26e-5a79-8321-db3d10a59515")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -20428,6 +19606,17 @@
 			)
 		)
 		(property "Description" "10k microSD CMD pull-up on card side of R25 to switched +3V3_SD; CRCW060310K0FKEA."
+			(at 499.11 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
 			(at 499.11 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -20764,7 +19953,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://eu.mouser.com/en/ProductDetail/Epson-Timing/FC-135-327680KA-A5?qs=f9yNj16SXrJ7J65t%252BHv0JQ%3D%3D&utm_id=24220444732&utm_source=google&utm_medium=cpc&utm_marketing_tactic=emeacorp&gad_source=1&gad_campaignid=24220444732&gbraid=0AAAAADn_wf2sItBDJUiKAyGM70U8ytmv6&gclid=CjwKCAjwuobXBhBXEiwAYUaIleizmoQbbAHy2aEIBNqzrjl2KbB5bWXrIeKuNVtjh-FGcakO3NVjLBoCHl0QAvD_BwE"
+		(property "Datasheet" "https://download.epsondevice.com/td/pdf/app/FC-135R_en.pdf"
 			(at 38.1 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -20776,7 +19965,7 @@
 				)
 			)
 		)
-		(property "Description" "Epson FC-135 32.768 kHz tuning-fork crystal, 3.2 x 1.5 mm, CL = 12.5 pF, +/-20 ppm, ESR <= 70 kOhm (Espressif limit 70 kOhm). Order code must be the 12.5 pF / 20 ppm variant (FC-135R with ESR <= 50 kOhm is a drop-in with more margin)."
+		(property "Description" "Epson FC-135R 32.768 kHz crystal, 3.2 x 1.5 mm, 12.5 pF load, +/-20 ppm initial tolerance and 50 kOhm maximum ESR."
 			(at 38.1 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -20798,7 +19987,7 @@
 				)
 			)
 		)
-		(property "Part Number" "FC-135 32.7680KA-A5"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Epson-Timing/FC-135R-32.7680KA-A0?qs=f9yNj16SXrJRNSRyvSQAPQ%3D%3D"
 			(at 38.1 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -20809,7 +19998,7 @@
 				)
 			)
 		)
-		(property "MPN" "FC-135 32.7680KA-A5"
+		(property "MPN" "FC-135R 32.7680KA-A0"
 			(at -90.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -20902,7 +20091,7 @@
 				)
 			)
 		)
-		(property "Part Number" "BMA400"
+		(property "Part Number" "https://eu.mouser.com/ProductDetail/Bosch-Sensortec/BMA400?qs=f9yNj16SXrKBoguHUc32eQ%3D%3D"
 			(at 87.63 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -21069,95 +20258,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 367.03 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e5bec08-5e1e-5365-ae2b-ac7ecee47d64")
-		(property "Reference" "TP6"
-			(at 369.57 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BB_PG"
-			(at 369.57 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 367.03 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 367.03 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 367.03 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 367.03 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "957443c2-a034-58b4-b396-51400a08c0f7")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:PWR__3V3")
 		(at 466.09 303.53 0)
 		(unit 1)
@@ -21240,98 +20340,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "#PWR1086")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:C")
-		(at 356.87 275.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "116d8137-3deb-52ce-95ba-53c05d6455d4")
-		(property "Reference" "C21"
-			(at 360.17 274.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 360.17 276.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:C_0603_1608Metric"
-			(at 356.87 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 356.87 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R71E104KA01D"
-			(at 356.87 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e378b48-f962-5ca6-ae23-43a476e4cbfe")
-		)
-		(pin "2"
-			(uuid "f58cc94e-e558-5db3-a9d8-1dde60f343cc")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -21625,7 +20633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:Coilcraft_XFL4015"
+		(property "Footprint" "my_footprints:L_Bourns_SRP4020TA"
 			(at 280.67 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21636,7 +20644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/srp4020ta.pdf"
 			(at 280.67 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21647,7 +20655,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bourns SRP4020TA shielded 0.47 uH +/-20%, 14 mOhm max DCR, 8 A thermal current, 12 A saturation at 20% inductance drop (typical ratings)."
 			(at 280.67 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21658,7 +20666,29 @@
 				)
 			)
 		)
-		(property "MPN" "XFL4015-471MEC"
+		(property "Part Number" "https://www.mouser.co.uk/en/ProductDetail/Bourns/SRP4020TA-R47M?qs=Ph8%2FHnX6CQyRItGNsosHaw%3D%3D"
+			(at 280.67 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 280.67 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRP4020TA-R47M"
 			(at 280.67 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -22017,7 +21047,7 @@
 				)
 			)
 		)
-		(property "Part Number" "103AT-4-70374"
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Semitec/103AT-4-70374?qs=wgO0AD0o1vuCg8Z%2FaBXryQ%3D%3D"
 			(at 88.9 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -22109,7 +21139,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. Murata GRM188R61E475KE11D."
+		(property "Description" "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. TDK C1608X5R1E475K080AC."
 			(at 87.63 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -22120,7 +21150,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R61E475KE11D"
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/TDK/C1608X5R1E475K080AC?qs=dfay7wIA1uHUGZGvnFtOyQ%3D%3D"
 			(at 77.47 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -22131,7 +21161,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 77.47 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -22142,7 +21172,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61E475KE11D"
+		(property "MPN" "C1608X5R1E475K080AC"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -22292,7 +21322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0730K1L"
 			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -22314,7 +21344,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW060330K1FKEA"
+		(property "Part Number" "https://www.mouser.de/de/ProductDetail/YAGEO/RC0603FR-0730K1L?qs=diQw95jMAeNqRPOmLH1lOA%3D%3D"
 			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -22325,7 +21355,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" "Yageo"
 			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -22336,7 +21366,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW060330K1FKEA"
+		(property "MPN" "RC0603FR-0730K1L"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -22357,95 +21387,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 422.91 254 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26a02861-aa92-58ab-82ab-c66ae811b07f")
-		(property "Reference" "TP4"
-			(at 425.45 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SD_DETECT"
-			(at 425.45 255.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 422.91 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 422.91 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 422.91 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 422.91 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16b5ffe2-5df4-5c61-986a-1d8c3eccf06b")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -22597,7 +21538,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "Manufacturer" "Murata"
+			(at 275.59 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
+			(at 275.59 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 275.59 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22679,6 +21642,17 @@
 			)
 		)
 		(property "Description" "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA."
+			(at 346.71 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D"
 			(at 346.71 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -22949,6 +21923,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 546.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
 			(at 546.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23722,6 +22707,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://lv.mouser.com/en/ProductDetail/Vishay/CRCW0603887KFKEA?qs=sGAEpiMZZMtlubZbdhIBII46FsjIsKWKXaCENJEFh%2FA%3D"
+			(at 187.96 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW0603887KFKEA"
 			(at 187.96 114.3 0)
 			(hide yes)
@@ -24150,6 +23146,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 473.71 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 473.71 187.96 0)
 			(hide yes)
@@ -24207,7 +23214,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 38.1 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -24229,7 +23236,7 @@
 				)
 			)
 		)
-		(property "Description" "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25)."
+		(property "Description" "Otii profiling jumper, TMP117 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25)."
 			(at 33.02 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -24240,7 +23247,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 3.81 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -24251,7 +23258,7 @@
 				)
 			)
 		)
-		(property "Part Number" "PCB solder bridge"
+		(property "Part Number" "PCB solder jumper"
 			(at 3.81 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -24331,6 +23338,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D"
 			(at 38.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -24421,6 +23439,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 434.34 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
 			(at 434.34 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -24704,7 +23733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TPS2291L02")
+		(lib_id "my_symbols:TPS22916")
 		(at 416.56 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -24724,7 +23753,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2291L02BYCJR"
+		(property "Value" "TPS22916CYFPT"
 			(at 416.56 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24734,7 +23763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:YCJ0004-C02"
+		(property "Footprint" "my_footprints:TPS22916_YFP0004"
 			(at 416.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24745,7 +23774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
 			(at 416.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24756,7 +23785,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)"
 			(at 416.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24767,7 +23796,18 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2291L02BYCJR"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D"
+			(at 416.56 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS22916CYFPT"
 			(at 416.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24865,7 +23905,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TMP117AIDRVR"
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TMP117AIDRVR?qs=sGAEpiMZZMusbZ2pNxAMx5DVQMcE%2FhcbdQ1elq9NvNrGcoZjjdwN5A%3D%3D"
 			(at 38.1 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -25012,95 +24052,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "#PWR1058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 86.36 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4a206334-b174-5fed-aa1d-f652310305dc")
-		(property "Reference" "TP2"
-			(at 88.9 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VBAT"
-			(at 88.9 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 86.36 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 86.36 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 86.36 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "690e74a1-0bd5-505d-83a5-c60de833cc7b")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -25339,7 +24290,7 @@
 				)
 			)
 		)
-		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L."
+		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; additional SYS decoupling in parallel with C7/C10. Place alongside C10 at U4 VIN when using both for effective input capacitance. Keep C7 near U3. Shared MPN with C5/C8/C10."
 			(at 95.25 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -25350,7 +24301,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM21BR61H106KE43L"
+		(property "Part Number" "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D"
 			(at 95.25 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -25721,6 +24672,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 288.29 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 288.29 306.07 0)
 			(hide yes)
@@ -25791,7 +24753,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 252.73 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -25813,7 +24775,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
+			(at 252.73 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 252.73 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 252.73 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -25984,6 +24968,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 466.09 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
 			(at 466.09 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -26172,6 +25167,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TUSB320IRWBR?qs=cGEy3R83DS%252By9vD50OJsMg%3D%3D"
+			(at 152.4 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "TUSB320IRWBR"
 			(at 152.4 135.89 0)
 			(hide yes)
@@ -26294,6 +25300,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 288.29 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 288.29 236.22 0)
 			(hide yes)
@@ -26374,6 +25391,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 434.34 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
 			(at 434.34 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -26476,6 +25504,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D"
+			(at 568.96 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "EVP-6AWD40"
 			(at 568.96 54.61 0)
 			(hide yes)
@@ -26557,7 +25596,7 @@
 				)
 			)
 		)
-		(property "Description" "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GRM188R71E473KA01D."
+		(property "Description" "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GCM188R71E473KA37D."
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -26568,7 +25607,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E473KA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E473KA37D?qs=QWYorlrD8IWsNp5Ip963JA%3D%3D"
 			(at 76.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -26590,7 +25629,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E473KA01D"
+		(property "MPN" "GCM188R71E473KA37D"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -26670,6 +25709,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 209.55 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/JAE-Electronics/MM60-52B1-E1-R650?qs=ql1K%252BkDau3r92%252B6uml49TA%3D%3D"
 			(at 209.55 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -27276,94 +26326,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:PWR_BAT_CELL")
-		(at 68.58 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5ea89cf0-d78e-5946-97ee-416508e7d1c4")
-		(property "Reference" "#PWR1029"
-			(at 68.58 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAT_CELL"
-			(at 68.58 126.746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 68.58 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 68.58 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44fe0ab8-daa1-416e-9585-130e23c0c6e5")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "#PWR1029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:Measure_Link")
 		(at 449.58 81.28 0)
 		(unit 1)
@@ -27394,7 +26356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 449.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -27427,7 +26389,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 449.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -27599,6 +26561,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
+			(at 401.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW0603100KFKEA"
 			(at 401.32 105.41 0)
 			(hide yes)
@@ -27740,7 +26713,7 @@
 				(justify left)
 			)
 		)
-		(property "Part Number" "150066RV54050"
+		(property "Part Number" "https://www.mouser.dk/en/ProductDetail/Wurth-Elektronik/150066RV54050?qs=GedFDFLaBXEQynLohq7uEw%3D%3D"
 			(at 139.7 331.47 0)
 			(hide yes)
 			(show_name no)
@@ -27994,6 +26967,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 313.69 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 313.69 306.07 0)
 			(hide yes)
@@ -28095,7 +27079,7 @@
 				)
 			)
 		)
-		(property "Part Number" "DFE201612E-1R0M=P2"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/DFE201612E-1R0M%3DP2?qs=AQlKX63v8Rt8E%2F11eJ9IIg%3D%3D"
 			(at 87.63 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -28186,6 +27170,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 123.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
 			(at 123.19 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -28358,6 +27353,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
+			(at 267.97 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060333R0FKEA"
 			(at 267.97 214.63 0)
 			(hide yes)
@@ -28450,7 +27456,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "Manufacturer" "Murata"
+			(at 77.47 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
+			(at 77.47 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 77.47 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -28471,98 +27499,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:C")
-		(at 443.23 378.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "68b2d9da-c44e-50a5-aea0-5bec973f37f6")
-		(property "Reference" "C29"
-			(at 446.53 377.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 446.53 378.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:C_0603_1608Metric"
-			(at 443.23 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 443.23 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 443.23 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R71E104KA01D"
-			(at 443.23 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "092a67b1-88bb-5903-b2c7-eeb19bc9bba6")
-		)
-		(pin "2"
-			(uuid "46becbb1-b1c4-5939-a478-b4ddab88055f")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -28634,7 +27570,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW06035K23FKEA"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D"
 			(at 77.47 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -28748,7 +27684,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "Manufacturer" "Murata"
+			(at 311.15 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
+			(at 311.15 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 311.15 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -29262,6 +28220,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS638221YBGR?qs=qVxIICNKHAFGuNuY6S%2F00w%3D%3D"
+			(at 280.67 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "TPS638221YBGR"
 			(at 280.67 66.04 0)
 			(hide yes)
@@ -29487,136 +28456,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TS5A23166")
-		(at 321.31 278.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7156aeeb-3cec-59cc-8155-7bbd986ad1ea")
-		(property "Reference" "U8"
-			(at 321.31 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "TS5A23166DCUR"
-			(at 321.056 270.764 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "my_footprints:VSSOP-8_2.3x2mm_P0.5mm"
-			(at 321.31 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf"
-			(at 321.31 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 321.31 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS5A23166DCUR"
-			(at 321.31 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Part Number" "TS5A23166DCUR"
-			(at -46.99 -43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at -46.99 -43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5b03d53-936e-5079-8b68-72e9bdbc9efb")
-		)
-		(pin "5"
-			(uuid "acb8fe7a-4aa6-5beb-9ebf-454e6dbd31e2")
-		)
-		(pin "7"
-			(uuid "c20ef75d-c87a-5006-9695-372f6c798c1a")
-		)
-		(pin "3"
-			(uuid "fdca2607-4fc6-5c67-bdd8-015ade04a570")
-		)
-		(pin "2"
-			(uuid "60af93e5-078c-58cc-ba91-fbe7f413abb6")
-		)
-		(pin "6"
-			(uuid "35b48e00-7cf8-5ab7-a778-658d6a84b553")
-		)
-		(pin "8"
-			(uuid "dff4e4f3-fc8e-5f03-9c87-fa6fb9f0cae0")
-		)
-		(pin "4"
-			(uuid "76295840-ed59-5070-a15c-0c0069e87604")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:PWR_GND")
 		(at 267.97 73.66 0)
 		(unit 1)
@@ -29784,7 +28623,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPD4E05U06DQAR"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPD4E05U06DQAR?qs=%2FCrDlo5IrVPi4woOvWz0qA%3D%3D"
 			(at 189.23 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -29979,6 +28818,17 @@
 			)
 		)
 		(property "Description" "100k card-detect pull-up to switched +3V3_SD; CRCW0603100KFKEA."
+			(at 406.4 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
 			(at 406.4 254 0)
 			(hide yes)
 			(show_name no)
@@ -30416,7 +29266,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E104KA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
 			(at 30.48 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -30438,7 +29288,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -30519,7 +29369,7 @@
 				)
 			)
 		)
-		(property "Description" "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D."
+		(property "Description" "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D."
 			(at 35.56 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -30530,7 +29380,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM1885C1H180JA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D"
 			(at 25.4 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -30644,7 +29494,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW06031K00FKEA"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D"
 			(at 127 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -30782,95 +29632,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 262.89 312.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84238059-783b-55e0-9ee9-9380e875e484")
-		(property "Reference" "TP5"
-			(at 265.43 311.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RAK_GPIO8"
-			(at 265.43 313.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 262.89 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 262.89 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70d91fd5-bb15-52e8-83d1-d3314a38feef")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:Measure_Link")
 		(at 38.1 259.08 0)
 		(unit 1)
@@ -30901,7 +29662,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 38.1 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30934,7 +29695,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 38.1 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -31103,6 +29864,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 525.78 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/Hirose-Connector/DM3AT-SF-PEJM5?qs=LZSZKJVF%252B2WTDKp%252BR7IYAQ%3D%3D"
 			(at 525.78 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -31379,7 +30151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 331.47 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -31401,7 +30173,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
+			(at 331.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 331.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 331.47 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -31493,7 +30287,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW06031K00FKEA"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D"
 			(at 127 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -31674,7 +30468,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 344.17 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -31696,7 +30490,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
+			(at 344.17 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 344.17 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 344.17 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -31777,7 +30593,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "330 nF, 0603, X7R, 16 V, +/-10%; BQ25628 ILIM filter capacitor."
 			(at 52.07 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -31788,7 +30604,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E334KA01D"
+		(property "Manufacturer" "Murata"
+			(at 52.07 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM188R71C334KA01D?qs=5VWgUag8BO05gISiXeg2sQ%3D%3D"
+			(at 52.07 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C334KA01D"
 			(at 52.07 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -31938,7 +30776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 53.34 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -31960,7 +30798,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
+			(at 53.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 53.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 53.34 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -32030,7 +30890,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 543.56 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -32052,7 +30912,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
+			(at 543.56 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 543.56 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 543.56 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -32549,6 +31431,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 448.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 448.31 187.96 0)
 			(hide yes)
@@ -32570,136 +31463,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "R27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TS5A23166")
-		(at 402.59 373.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "99c7da33-cf0e-590f-8a08-d3bce29d8471")
-		(property "Reference" "U12"
-			(at 402.59 360.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "TS5A23166DCUR"
-			(at 402.59 363.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "my_footprints:VSSOP-8_2.3x2mm_P0.5mm"
-			(at 402.59 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf"
-			(at 402.59 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 402.59 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS5A23166DCUR"
-			(at 402.59 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Part Number" "TS5A23166DCUR"
-			(at 34.29 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 34.29 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0738bdd-d091-5c24-bb74-4a1fe190dbb1")
-		)
-		(pin "5"
-			(uuid "6d062d3d-aa58-5f2d-96b4-33d63dbb0578")
-		)
-		(pin "7"
-			(uuid "1fbb80ae-b323-55cb-afdc-aa7d92622502")
-		)
-		(pin "3"
-			(uuid "0f969d58-7494-5d94-ba2f-ea0687db09df")
-		)
-		(pin "2"
-			(uuid "3ed728cc-c9b5-52c9-a534-360b3fc94880")
-		)
-		(pin "6"
-			(uuid "989ec89d-e0ce-5d39-b7fb-f0182fb0b38f")
-		)
-		(pin "8"
-			(uuid "17fa821b-ebc0-5aab-8195-ca4ea3da8901")
-		)
-		(pin "4"
-			(uuid "a2ed891c-ec0c-5110-af6c-e3cdd24828b0")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -32771,7 +31534,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW060310K0FKEA"
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
 			(at 186.69 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -32874,7 +31637,7 @@
 				)
 			)
 		)
-		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GRM188R71E104KA01D."
+		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GCM188R71E104KA57D."
 			(at 43.18 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -32885,7 +31648,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E104KA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
 			(at 33.02 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -32907,7 +31670,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 3.81 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -33080,7 +31843,7 @@
 				)
 			)
 		)
-		(property "Part Number" "BQ25628RYKR"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25628RYKR?qs=rQFj71Wb1eVigTF%2FWekVBQ%3D%3D"
 			(at 35.56 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -33177,94 +31940,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:PWR__3V3")
-		(at 356.87 267.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9fd833a0-fad7-525a-b87a-fc7c6d0d7ca7")
-		(property "Reference" "#PWR1069"
-			(at 356.87 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 356.87 271.526 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 356.87 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 356.87 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 356.87 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44cdea91-7d85-4666-ad5d-1e388526cd19")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "#PWR1069")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:ESP32_S3_1U")
 		(at 53.34 210.82 0)
 		(unit 1)
@@ -33318,6 +31993,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 53.34 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1U-N16R8?qs=Li%252BoUPsLEns6V0Pr5KRJtw%3D%3D"
 			(at 53.34 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -33526,7 +32212,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Local TPS638221 VIN bypass. Place at VIN and GND. Place C24 alongside it when using both capacitors to meet the 5 uF effective input requirement."
+			(at 234.95 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D"
 			(at 234.95 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -33973,7 +32670,7 @@
 				)
 			)
 		)
-		(property "Part Number" "USB4110-GF-A"
+		(property "Part Number" "https://www.mouser.fr/fr/ProductDetail/GCT/USB4110-GF-A?qs=KUoIvG%2F9IlYiZvIXQjyJeA%3D%3D"
 			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -34130,6 +32827,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
+			(at 113.03 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060333R0FKEA"
 			(at 113.03 261.62 0)
 			(hide yes)
@@ -34222,6 +32930,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D"
+			(at 403.86 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW06035K23FKEA"
 			(at 403.86 311.15 0)
 			(hide yes)
@@ -34303,7 +33022,7 @@
 				)
 			)
 		)
-		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GRM188R71E104KA01D."
+		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GCM188R71E104KA57D."
 			(at 86.36 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -34314,7 +33033,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E104KA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
 			(at 86.36 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -34336,7 +33055,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 6.35 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -34451,7 +33170,7 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TPS2291L02")
+		(lib_id "my_symbols:TPS22916")
 		(at 416.56 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -34471,7 +33190,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2291L02BYCJR"
+		(property "Value" "TPS22916CYFPT"
 			(at 416.56 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34481,7 +33200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:YCJ0004-C02"
+		(property "Footprint" "my_footprints:TPS22916_YFP0004"
 			(at 416.56 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -34492,7 +33211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
 			(at 416.56 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -34503,7 +33222,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)"
 			(at 416.56 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -34514,7 +33233,18 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2291L02BYCJR"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D"
+			(at 416.56 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS22916CYFPT"
 			(at 416.56 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -34858,6 +33588,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D"
+			(at 434.34 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW06035K23FKEA"
 			(at 434.34 311.15 0)
 			(hide yes)
@@ -34948,6 +33689,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/JST-Commercial/SM04B-SRSS-TBLFSN?qs=cdbOS8ANM9B3FdyA6cNU2A%3D%3D"
+			(at 513.08 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "SM04B-SRSS-TB(LF)(SN)"
 			(at 513.08 316.23 0)
 			(hide yes)
@@ -34978,94 +33730,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:PWR_VBAT")
-		(at 86.36 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6e71051-df03-59db-9215-cd369860c47e")
-		(property "Reference" "#PWR1030"
-			(at 86.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBAT"
-			(at 86.36 126.746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 86.36 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de5f4c37-b036-407b-a384-389091c1c6ca")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "#PWR1030")
 					(unit 1)
 				)
 			)
@@ -35215,6 +33879,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 401.32 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
 			(at 401.32 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -35480,6 +34155,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.ca/en/ProductDetail/JAE-Electronics/MM60-EZH059-B5-R650?qs=ql1K%252BkDau3oEhJLiIdMucg%3D%3D"
+			(at 204.47 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "MM60-EZH059-B5-R650"
 			(at 204.47 312.42 0)
 			(hide yes)
@@ -35498,95 +34184,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 201.93 389.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1017905-26ef-58b1-a213-a94aa50448e7")
-		(property "Reference" "TP8"
-			(at 204.47 388.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TEMP / PM_INT_N"
-			(at 204.47 391.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 201.93 389.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 389.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 201.93 389.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 201.93 389.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f89018bc-7a5b-5d10-851e-7bb1d5abeffa")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -35648,6 +34245,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 525.78 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D"
 			(at 525.78 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -35759,95 +34367,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "#PWR1002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 68.58 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c36cbef7-c9ed-5f6b-9083-f982c1ad25cb")
-		(property "Reference" "TP1"
-			(at 71.12 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT_CELL"
-			(at 71.12 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 68.58 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 68.58 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc4d92e3-040d-5226-a370-19c630fe38a9")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -36185,6 +34704,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 486.41 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 486.41 187.96 0)
 			(hide yes)
@@ -36242,7 +34772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 361.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -36275,7 +34805,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 361.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -36800,7 +35330,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW060310K0FKEA"
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
 			(at 186.69 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -36904,6 +35434,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 367.03 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
 			(at 367.03 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -37192,7 +35733,7 @@
 				)
 			)
 		)
-		(property "Part Number" "EVP-6AWD40"
+		(property "Part Number" "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D"
 			(at 81.28 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -37284,7 +35825,7 @@
 				)
 			)
 		)
-		(property "Description" "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GRM188R71E105KA12D."
+		(property "Description" "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GCM188R71E105KA64D."
 			(at 30.48 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -37295,7 +35836,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E105KA12D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D"
 			(at 30.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -37317,7 +35858,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E105KA12D"
+		(property "MPN" "GCM188R71E105KA64D"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -37409,7 +35950,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW060310M0FKEA"
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/71-CRCW0603-10M-E3"
 			(at 43.18 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -37611,7 +36152,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E105KA12D"
+		(property "Manufacturer" "Murata"
+			(at 508 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D"
+			(at 508 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E105KA64D"
 			(at 508 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -37701,7 +36264,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CRCW060325K5FKEA"
+		(property "Part Number" "https://cz.mouser.com/en/ProductDetail/Vishay/CRCW060325K5FKEA?qs=zWI4UZgPOoTJfnEY%252BUhCnw%3D%3D"
 			(at 29.21 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -37916,136 +36479,6 @@
 		)
 	)
 	(symbol
-		(lib_id "my_symbols:TS5A23166")
-		(at 300.99 373.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dffb0390-ba29-5b66-a04c-f6a2da12648a")
-		(property "Reference" "U11"
-			(at 300.99 360.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "TS5A23166DCUR"
-			(at 300.99 363.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "my_footprints:VSSOP-8_2.3x2mm_P0.5mm"
-			(at 300.99 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf"
-			(at 300.99 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 300.99 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS5A23166DCUR"
-			(at 300.99 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Part Number" "TS5A23166DCUR"
-			(at -67.31 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at -67.31 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d10e62ff-adab-5ee4-b27f-74546bbad070")
-		)
-		(pin "5"
-			(uuid "f853abe3-9498-5c52-9c2d-04d8e2c46c29")
-		)
-		(pin "7"
-			(uuid "7c569fb0-aad8-5568-b0ad-94698eba621a")
-		)
-		(pin "3"
-			(uuid "495cc777-4f7f-5c8c-a70b-55625cb25fe1")
-		)
-		(pin "2"
-			(uuid "ad6903c5-ffb2-514a-8627-df597e96a408")
-		)
-		(pin "6"
-			(uuid "3ca8b8ff-2573-5d1a-a32a-f64f632e8b8c")
-		)
-		(pin "8"
-			(uuid "cfc976ca-7185-55b5-9587-e0005f151d42")
-		)
-		(pin "4"
-			(uuid "28e7efe1-6216-5fa2-ae27-1fddab7c3d39")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "my_symbols:EB_Device_C_Small")
 		(at 25.4 326.39 90)
 		(unit 1)
@@ -38100,7 +36533,7 @@
 				)
 			)
 		)
-		(property "Description" "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D."
+		(property "Description" "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D."
 			(at 35.56 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -38111,7 +36544,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM1885C1H180JA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D"
 			(at 25.4 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -38154,95 +36587,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:TestPoint")
-		(at 201.93 370.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e42fbfa4-3df3-5dfb-b4a8-8ded839c7aa1")
-		(property "Reference" "TP7"
-			(at 204.47 369.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ACCEL_INT"
-			(at 204.47 372.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
-			(at 201.93 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 201.93 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PCB test pad"
-			(at 201.93 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63429c33-844e-5881-bfeb-73427930887f")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -38367,7 +36711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 76.2 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -38389,7 +36733,7 @@
 				)
 			)
 		)
-		(property "Description" "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB)."
+		(property "Description" "Otii profiling jumper, BMA400 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB)."
 			(at 71.12 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -38400,7 +36744,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 6.35 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -38411,7 +36755,7 @@
 				)
 			)
 		)
-		(property "Part Number" "PCB solder bridge"
+		(property "Part Number" "PCB solder jumper"
 			(at 6.35 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -38481,7 +36825,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf"
 			(at 102.87 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -38503,7 +36847,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM21BR61C226ME44L"
+		(property "Part Number" "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D"
 			(at 102.87 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -38514,7 +36858,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 102.87 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -38525,7 +36869,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61C226ME44L"
+		(property "MPN" "C2012X5R1A226K125AB"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -38706,7 +37050,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "Manufacturer" "Murata"
+			(at 561.34 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
+			(at 561.34 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 561.34 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -38763,7 +37129,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 90.17 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -38785,7 +37151,7 @@
 				)
 			)
 		)
-		(property "Description" "Otii profiling jumper, battery. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = +BATT/charger BAT). Measures whole-board battery current."
+		(property "Description" "Otii profiling jumper, battery. Normally open. Solder closed for normal use or insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = VBAT/charger BAT). Measures whole-board battery current."
 			(at 90.17 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -38796,7 +37162,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCB solder bridge"
+		(property "MPN" "PCB solder jumper"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -38807,7 +37173,7 @@
 				)
 			)
 		)
-		(property "Part Number" "PCB solder bridge"
+		(property "Part Number" "PCB solder jumper"
 			(at 3.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -39231,6 +37597,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
+			(at 434.34 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060333R0FKEA"
 			(at 434.34 208.28 0)
 			(hide yes)
@@ -39412,6 +37789,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 461.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 461.01 187.96 0)
 			(hide yes)
@@ -39494,6 +37882,17 @@
 			)
 		)
 		(property "Description" "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA."
+			(at 295.91 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D"
 			(at 295.91 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -39674,7 +38073,7 @@
 				)
 			)
 		)
-		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling (CBAT >= 10 uF nominal); same part as C12/C4 (BOM consolidation, low DC-bias loss). Place close to BAT pin. Murata GRM21BR61H106KE43L."
+		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling. Place close to BAT and GND. Shared MPN with C5/C10/C24."
 			(at 76.2 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -39685,7 +38084,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM21BR61H106KE43L"
+		(property "Part Number" "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D"
 			(at 76.2 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -39888,7 +38287,29 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "Manufacturer" "Murata"
+			(at 205.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
+			(at 205.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -40182,6 +38603,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D"
+			(at 341.63 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW0603100KFKEA"
 			(at 341.63 306.07 0)
 			(hide yes)
@@ -40351,7 +38783,7 @@
 				)
 			)
 		)
-		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L."
+		(property "Description" "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk. Place close to PMID and GND. Shared MPN with C8/C10/C24."
 			(at 24.13 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -40362,7 +38794,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM21BR61H106KE43L"
+		(property "Part Number" "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D"
 			(at 24.13 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -40476,6 +38908,17 @@
 				)
 			)
 		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D"
+			(at 485.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "CRCW060310K0FKEA"
 			(at 485.14 45.72 0)
 			(hide yes)
@@ -40556,6 +38999,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 267.97 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D"
 			(at 267.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -40647,7 +39101,7 @@
 				)
 			)
 		)
-		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GRM188R71E104KA01D."
+		(property "Description" "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GCM188R71E104KA57D."
 			(at 86.36 381 0)
 			(hide yes)
 			(show_name no)
@@ -40658,7 +39112,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GRM188R71E104KA01D"
+		(property "Part Number" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D"
 			(at 86.36 370.84 0)
 			(hide yes)
 			(show_name no)
@@ -40680,7 +39134,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71E104KA01D"
+		(property "MPN" "GCM188R71E104KA57D"
 			(at 6.35 151.13 0)
 			(hide yes)
 			(show_name no)

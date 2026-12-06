@@ -11,7 +11,7 @@ and LED circuits sit beside the controller. Source-circuit adaptations are
 recorded in [hardware notes](docs/HARDWARE.md#schematic-section-reuse).
 
 The schematic is revision A0. The **[PCB](kicad/ellora.kicad_pcb)** contains
-114 footprints on a 70 x 100 mm rounded outline. Socket J3 and matching
+107 footprints on a 70 x 100 mm rounded outline. Socket J3 and matching
 quick-release latch H1 are precisely placed, grouped and locked (RAK axis at
 x = 100); the battery holder BT1 and thermistor TH1 sit on the **front** in
 a second locked group at elbrewtor's exact relative position (flipped to the
@@ -21,7 +21,7 @@ receptacle is centered on the bottom edge, and four M3 mounting holes (H4
 grounded) sit in corners whose fillets are concentric with the holes. The
 back side is completely component-free. The
 remaining support components retain their staging positions east of the
-outline and there is no routing yet.
+outline. Routing has started on the USB data nets.
 
 ## Included hardware
 
@@ -29,18 +29,19 @@ outline and there is no routing yet.
 - RAK5146-215 (EU868 SPI + GPS) in a JAE MM60-52B1-E1-R650 socket. The plug-in
   RAK module is a separate purchase, in addition to socket J3.
 - BQ25628 charger / power path, protected single-cell battery, 103AT thermistor.
-- TPS638221 3.3 V converter; separate TPS2291L02 switches for RAK and microSD.
+- TPS638221 3.3 V converter and separate TPS22916CYFPT switches for RAK and microSD.
 - TUSB320IRWBR sink controller, with CC pins connected directly. **No external
   CC ESD protection, CC protection footprints, or external CC pull-downs.**
 - Elbrewtor's TPD4E05U06DQAR for USB D+/D- protection.
 - Hirose DM3AT-SF-PEJM5 microSD socket, dedicated SPI and switched pull-ups.
-- GPS UART, PPS, reset, standby and I2C. Three TS5A23166 switches isolate GPS I2C
-  and all four RAK SPI lines when RAK is off. GPS UART/control pins retain
-  their GPIO shutdown requirements.
-- Seven bridged measurement jumpers and Otii/test pads. No fuel gauge.
+- GPS UART, PPS, reset, standby and dedicated I2C with pull-ups to the switched
+  RAK supply. RAK and microSD use direct signal wiring and require safe GPIO
+  states before their supplies are switched off.
+- Seven normally open Otii measurement jumpers for hand soldering and one
+  2 mm diameter ground test pad (TP3). No fuel gauge.
 - BMA400 accelerometer and TMP117 temperature sensor on the management I2C bus;
-  accelerometer wake on RTC GPIO1 and shared temperature/PM wake on RTC GPIO2
-  (also accessible on TP7/TP8). USB presence is read through the charger.
+  accelerometer wake on RTC GPIO1 and shared temperature/PM wake on RTC GPIO2.
+  USB presence is read through the charger.
 - QON power button; optional DNP BOOT/RESET buttons; red/green status LED.
 
 All symbols, footprints, and assigned 3D models are inside `kicad/`:
@@ -48,7 +49,7 @@ All symbols, footprints, and assigned 3D models are inside `kicad/`:
 | Directory | Contents |
 | --- | --- |
 | `my_symbols/` | Portable symbol library, including RAK pinout and new power parts |
-| `my_footprints.pretty/` | Copied/reused footprints and three custom land patterns |
+| `my_footprints.pretty/` | Copied and custom land patterns |
 | `my_3d_models/` | Local STEP/STP models and simplified VRML envelopes |
 
 All footprint/model references are project-relative. No sibling elbrewtor path
@@ -58,10 +59,10 @@ models. See [hardware notes](docs/HARDWARE.md) for the remaining verification.
 
 ## Review and validation
 
-- [Rendered schematic overview](validation/schematic-overview.png)
-- [Full-sheet SVG](validation/svg/ellora.svg)
+- [Archived schematic overview](validation/schematic-overview.png) and
+  [full-sheet SVG](validation/svg/ellora.svg), from before the GPS I2C rewire
 - [ERC report](validation/erc.rpt)
-- [GPS I2C / SPI isolation check](validation/rak-signal-isolation-check.json)
+- [Dedicated GPS I2C and peripheral shutdown](docs/HARDWARE.md#dedicated-gps-i2c-and-peripheral-shutdown)
 - [External-antenna module check](validation/external-antenna-check.json)
 - [Sensor wake wiring](validation/sensor-wake-check.json)
 - [Project association check](validation/project-association-check.json)

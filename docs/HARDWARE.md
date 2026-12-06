@@ -12,10 +12,8 @@ to the RAK socket and retention latch; there is no routing or host-board outline
 | U2 | TUSB320IRWBR Type-C sink controller | New |
 | U3 | BQ25628RYKR charger / power path | Elbrewtor |
 | U4 | TPS638221YBGR buck-boost | New |
-| U5, U6 | TPS2291L02BYCJR load switches | Elbrewtor part, two instances |
+| U5, U6 | TPS22916CYFPT load switches | TI YFP0004, 0.40 mm pitch |
 | U7 | ESP32-S3-WROOM-1U-N16R8 | Replaces elbrewtor's C6 |
-| U8 | TS5A23166DCUR dual switch, GPS I2C isolation | Lower-power replacement for SN74LVC2G66 |
-| U11, U12 | TS5A23166DCUR dual switches, all four RAK SPI lines | New; same DCU footprint/model as U8 |
 | U9 | TMP117AIDRVR temperature sensor | Elbrewtor complete section |
 | U10 | BMA400 accelerometer | Elbrewtor complete section |
 | J1 | USB4110-GF-A USB-C | Elbrewtor |
@@ -27,15 +25,16 @@ to the RAK socket and retention latch; there is no routing or host-board outline
 | J5 | JST SH management I2C connector | Elbrewtor |
 | BT1 | Keystone 1042 holder, separately supplied protected cell | Elbrewtor holder |
 | TH1 | 103AT-4-70374 cell thermistor | Elbrewtor |
-| X1 | FC-135 32.7680KA-A5 | Elbrewtor |
+| X1 | Epson FC-135R 32.7680KA-A0, 12.5 pF, 50 kΩ maximum ESR | Fits the existing FC-135 land pattern |
 | L1 | DFE201612E-1R0M=P2, 1 uH | Elbrewtor |
-| L2 | XFL4015-471MEC, 0.47 uH | New; regulator needs higher current capability |
+| L2 | Bourns SRP4020TA-R47M, 0.47 uH | Mouser-stocked replacement for XFL4015-471MEC |
 | D1 | 150066RV54050 red/green LED | Elbrewtor |
 | SW1 | EVP-6AWD40, charger QON | Elbrewtor button part |
 | SW2, SW3 | EVP-6AWD40, RESET / BOOT, DNP | Elbrewtor button part |
 
-Common resistors and capacitors reuse elbrewtor's 0603/0805 families and exact
-MPNs where values match. TPS63900, ESP32-C6 and reed switches
+Common resistors and capacitors use 0603/0805 footprints and share MPNs by
+value. The selected parts and distributor links are in [components.csv](components.csv).
+TPS63900, ESP32-C6 and reed switches
 are not populated in this design.
 
 ## ESP32 GPIO allocation
@@ -48,8 +47,7 @@ are not populated in this design.
 | 4, 5 | Management SDA / SCL |
 | 6 | microSD chip select |
 | 7 | CC controller EN_N |
-| 8 | RAK power enable |
-| 9 | microSD power enable |
+| 8, 9 | Dedicated GPS SDA / SCL |
 | 10, 11, 12, 13 | RAK CS / MOSI / SCK / MISO |
 | 14 | RAK concentrator reset, active high |
 | 15, 16 | 32.768 kHz crystal |
@@ -59,27 +57,57 @@ are not populated in this design.
 | 38, 39 | GPS reset / standby, active low |
 | 40, 41, 42 | microSD SCK / MOSI / MISO |
 | 43, 44 | Programming UART TX / RX |
+| 45, 46 | RAK / microSD power enable, held low at reset |
 | 47, 48 | Red / green LED sinks |
 
-GPIO35-37 are not used because N16R8 uses octal PSRAM. GPIO3/45/46 are left
-free of peripheral loads because they are straps. No firmware is included.
+GPIO35-37 are reserved for octal PSRAM. GPIO3 remains unconnected. GPIO45
+and GPIO46 are strapping pins, with a 100 kΩ external pull-down on each
+enable. No firmware is included.
 
 ## Power and measurement
 
 USB VBUS / battery -> BQ25628 SYS -> TPS638221 -> 3.3 V. JP2 feeds the main
 rail; JP5 isolates ESP32 consumption. U5/U6 switch RAK and microSD, with JP3/JP4
 for branch measurements. JP1 permits battery-series measurement and Otii supply
-injection. Jumpers are bridged by default. For injection, disconnect any cell
-and use the intended battery-side pads; USB can also feed the power path.
+injection. JP1–JP7 are normally open, with a 0.30 mm copper gap. Hand-solder
+the jumpers closed for normal operation. For series measurements, connect the
+Otii across the relevant open jumper. For Otii battery emulation, remove the
+cell and connect the supply to JP1 pad 1 (`VBAT`) and TP3 (`GND`). TP3 is the
+only dedicated test pad and has 2.00 mm diameter exposed copper. J3 pin 28
+(SX1303 GPIO8) is unused after removal of its dedicated test pad.
 
 TPS638221 is configured for fixed 3.3 V by tying FB (D1) directly to AGND;
 the obsolete R9/R10 divider is removed. MODE is grounded for PFM operation and
-is latched at startup. L2, XFL4015-471MEC, is the exact part in TI's table 8-5.
-C11/C12 provide two 22 uF output capacitors; C30 adds the recommended 100 nF
-high-frequency bypass nearest VOUT. Verify >=14 uF effective output capacitance
+is latched at startup. L2 uses Bourns SRP4020TA-R47M, a shielded 0.47 uH
+±20% part with 14 mΩ maximum DCR. Its initial tolerance spans 376–564 nH
+before DC bias, extending beyond TI's 390–560 nH recommended range
+(SLVSIO8 §6.3). TI's reference circuit uses the Coilcraft XFL4015-471MEC,
+also rated ±20%. Treat the Bourns part as a prototype choice pending
+inductance range qualification. Bourns lists 8 A typical at a 40 °C
+temperature rise and 12 A typical at a 20% inductance drop. TI's peak-current
+equation gives about 3.3 A at 2.6 V input and 2 A output, using 90% efficiency,
+1.5 MHz switching frequency and the low end of the initial tolerance.
+Verify temperature and rail droop during bring-up. The replacement is
+4.45 × 4.06 mm nominal and 2.2 mm tall maximum. Its local land pattern
+uses two 1.50 × 2.40 mm pads with a 2.20 mm gap.
+C11/C12 use two TDK C2012X5R1A226K125AB 22 uF, 10 V, ±10%, X5R 0805 capacitors,
+shared with C7/C13/C19/C22. C30 provides the recommended 100 nF high-frequency
+bypass nearest VOUT. Verify >=14 uF effective output capacitance
 and >=5 uF effective input capacitance, including DC bias. TI's two-22-uF
 example applies to VIN >=2.6 V, VOUT =3.3 V and IOUT <=2 A; higher peak loads
 still require capacitance and transient review.
+
+At 3.3 V, TDK's typical DC-bias curve puts C11/C12 at about 21 uF combined.
+Applying the nominal tolerance and X5R temperature allowance as independent
+factors gives about 16 uF for screening. At a 5 V SYS screening point, Murata's typical
+curve puts C10 at about 6 uF. Applying the same screening method with its
+10% tolerance gives about 4.6 uF. Route C10 and existing parallel C24 locally
+at U4 VIN and GND for about 9 uF combined in this screening calculation.
+Keep C7 local to U3 SYS. These estimates use typical bias curves. Confirm
+startup and droop on hardware.
+
+[TDK DC-bias curve](https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf)
+and [Murata DC-bias curve](https://media.ret.hu/datasheet/GRM21BR61H106KE43.pdf#page=3).
 
 U4 uses a dedicated local 15-ball TPS638221 symbol and `TPS638221_YBG0015_C01`
 footprint with actual A1–E3 ball names. The top-view land pattern follows TI
@@ -95,10 +123,11 @@ divider and raise the no-load regulator draw to roughly 13.5–16.5 uA typ
 balls are validated electrically per "U4 YBG assembly and ball-joint
 verification" below.
 
-Both load switches have a 100k enable pull-down. RAK and microSD signal pins
-must be high-impedance with internal pulls disabled before cutting power.
-GPS I2C has explicit analog isolation and switched-rail pull-ups. UART TX,
-SPI and GPS control pin shutdown remains a firmware obligation.
+U5/U6 use the active-high, slow-turn-on TPS22916C with output discharge.
+Both have a 100 kΩ enable pull-down. RAK and microSD signal pins must be
+high-impedance with internal pulls disabled before cutting power.
+GPS I2C uses switched-rail pull-ups and its own GPIOs, separate from the
+always-on management bus.
 
 R43 is the microSD CMD pull-up: 10k from the **card side of R25**
 (`SD_MOSI_CARD`, J4 pin 3) to **switched `+3V3_SD`**. It uses the same
@@ -137,7 +166,7 @@ Open-ball symptoms — each single-point failure has a unique bench signature:
 | EN (A1) | No output: the internal 800k pull-down disables the converter |
 | FB (D1) | Wrong VOUT: the FB-to-AGND fixed-3.3 V selection is lost |
 | MODE (B1) | Startup-latched ultrasonic mode: a 24 kHz signature replaces normal PFM bursts; the MODE net is grounded elsewhere and cannot be probed directly (SLVSIO8 Table 5-1, section 7.3.2) |
-| PG (E1) | TP6 never goes actively low during soft-start; it just follows the rail through R39 |
+| PG (E1) | `BB_PG` at R39 pad 2 follows the rail through R39 during soft-start |
 | AGND (C1) | Wrong or absent VOUT: the analog reference is lost |
 
 Bench procedure (about 10 minutes, covers every single-point failure):
@@ -145,8 +174,9 @@ Bench procedure (about 10 minutes, covers every single-point failure):
 1. No-load power-up: VOUT = 3.3 V within tolerance.
 2. Scope VOUT from a cold start at light load: normal PFM bursts, no
    continuous 24 kHz ultrasonic signature; MODE is latched at startup.
-3. Scope TP6 through a power cycle: PG held low through soft-start and
-   released after regulation; an open E1 ball shows TP6 following the rail.
+3. Scope `BB_PG` at R39 pad 2 through a power cycle. PG is held low through
+   soft-start and released after regulation. An open E1 ball lets `BB_PG`
+   follow the rail through R39.
 4. Load the main rail to about 2 A: regulation holds without unusual droop or
    U4 heating. A fully open power pair fails outright; a partly open pair
    shows up as extra droop or heat at high current.
@@ -187,17 +217,23 @@ budget is total USB input, not guaranteed battery charge current.
 ## Mechanical models / footprint review
 
 All assigned model files are local. Exact copied STEP/STP models are used
-where available, including ESP32, charger package, load switches, crystal,
+where available, including ESP32, charger package, crystal,
 microSD, battery holder, LED, passives and expansion connector.
 
-USB4110, TUSB320 package, L1, the new regulator, L2 and the RAK/socket assembly
-use simplified VRML envelopes where a suitable STEP was unavailable. Bare PCB
-test pads, measurement bridges and TC2030 pads use flat visual envelopes.
+USB4110, TUSB320 package, L1, U4, L2, U5/U6 and the RAK/socket assembly
+use simplified VRML envelopes where a suitable STEP was unavailable. The ground
+test pad, measurement jumpers and TC2030 pads use flat visual envelopes.
 These models support schematic-to-PCB portability but do not establish
 enclosure clearances. Replace with manufacturer models before mechanical signoff.
 
-Custom TPS638221 and XFL4015 footprints were drawn from manufacturer land
-patterns. The JAE socket uses drawing SJ105219 (5.9 mm E-height). Its draft
+The TPS638221, Bourns SRP4020TA and TPS22916 footprints follow manufacturer
+land patterns. The TPS22916 YFP0004 footprint uses 0.23 mm NSMD pads on
+0.40 mm pitch, 0.05 mm radial mask relief and 0.25 mm paste apertures with
+R0.05 corners. The nominal copper gap is 0.17 mm. The existing 0.20 mm
+clearance rule flags the same four pad pairs on each switch after the swap.
+The nominal mask web is 0.07 mm.
+
+The JAE socket uses drawing SJ105219 (5.9 mm E-height). Its draft
 contact-row spacing and tab locations were corrected before initial placement:
 signal lands are 0.6 x 1.6 mm at Y = +/-4.1 mm and hold-down tabs at Y = +3.5 mm,
 relative to the locating-hole row. Independently review before fabrication.
@@ -607,7 +643,7 @@ intact. Parity 0, validator clean.
 Ranked for placement and routing; re-verify against the stackup before
 fabrication.
 
-1. U4 TPS638221 buck-boost loops - LX1/LX2 to L2 (XFL4015) with C11/C12/C30
+1. U4 TPS638221 buck-boost loops - LX1/LX2 to L2 (SRP4020TA-R47M) with C11/C12/C30
    and VIN caps as tight as the YBG layout allows; fastest di/dt nodes on the
    board and the EMI source that can disturb USB, the 32 kHz crystal and GPS.
 2. U3 BQ25628 power path - VBUS from J1, SW/L1 loop, C24 on SYS, BAT+ tabs
@@ -622,12 +658,12 @@ fabrication.
 5. BAT+/SYS high-current paths, TH1 sense line.
 6. X1 32.768 kHz crystal at U7 pins 15/16 - small guarded loop away from the
    switchers.
-7. RAK bundle through J3 - SPI (GPIO 10-13 via U11/U12, R17-R20 near the
+7. RAK bundle through J3 - SPI (GPIO 10-13, R17-R20 near the
    card), GPS UART 17/18, PPS 21, GPS reset/standby 38/39, concentrator
-   reset 14, RAK_EN 8, GPS I2C via U8. Socket lands are fixed anchors.
-8. microSD - GPIO 40-42 and CS 6, R43 at the card side of R25.
+   reset 14, RAK_EN 45, GPS I2C 8/9. Socket lands are fixed anchors.
+8. microSD - GPIO 40-42, CS 6 and SD_EN 46, with R43 at the card side of R25.
 9. Management I2C (GPIO 4/5) with PM_INT_N / ACCEL_INT wake lines.
-10. TC2030 programming (GPIO 0, 43, 44, ESP_EN), LEDs (47/48), test points.
+10. TC2030 programming (GPIO 0, 43, 44, ESP_EN), LEDs (47/48), and TP3 (GND).
 
 Non-trace priorities that outrank any of the above: the RAK card field
 keep-out, U7 U.FL keep-out with about 10 mm cable relief, microSD card
@@ -642,6 +678,36 @@ and U4 YBG assembly/ball-joint verification per the dedicated checklist above.
 No standalone VBUS TVS or overvoltage disconnect is populated in A0; U1 is for
 D+/D- only. This is distinct from the explicitly omitted CC protection.
 
+## 32.768 kHz crystal bring-up
+
+1. Populate X1 with the 12.5 pF FC-135R, fit C15/C16 at 18 pF C0G, and
+   leave R40 DNP. Check the two crystal connections and the capacitor grounds
+   with the board unpowered.
+2. Select the external 32 kHz crystal as the RTC slow-clock source in the test
+   firmware. Check the boot log for startup or fallback messages and verify
+   the active source in firmware. Scope observation alone cannot establish
+   which clock the ESP32 selected.
+3. Use a scope channel on 3.3 V or ESP_EN as the startup trigger. Look for a
+   steady signal near 32.768 kHz (period about 30.52 µs) with a non-contact
+   pickup held close to the crystal trace or an active probe around 1 pF
+   or less. A weak pickup may show no trace even if the crystal is running.
+   If using an active probe, use a short local ground and probe only one
+   crystal node at a time. A typical 10× passive probe can add capacitance
+   comparable to either 18 pF load capacitor and change frequency or stop
+   oscillation. Use it on the trigger channel.
+4. Repeat full power cycles with the probe removed. Record any fallback,
+   startup time and whether the RTC wakes the ESP32 from deep sleep. Repeat
+   at the lowest intended supply voltage and coldest intended temperature.
+5. To measure frequency error for trimming, use a calibrated scope timebase
+   or count raw RTC ticks against a trusted PPS reference. Use the same
+   observation method before and after each change. If the measured clock
+   runs fast at room temperature, try increasing both load capacitors by
+   one step. If it runs slow, try decreasing both. Repeat the startup checks
+   after a capacitor change.
+
+[Epson FC-135R specifications](https://download.epsondevice.com/td/pdf/app/FC-135R_en.pdf)
+and [Espressif RTC clock-source guidance](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html#rtc-clock-source-optional).
+
 ## Primary references
 
 - [RAK5146 pinout / SPI + GPS variant](https://docs.rakwireless.com/product-categories/wislink/rak5146/datasheet/)
@@ -649,13 +715,12 @@ D+/D- only. This is distinct from the explicitly omitted CC protection.
 - [TPS638221 / YBG land pattern](https://www.ti.com/lit/ds/symlink/tps638221.pdf)
 - [TPS63802 (leadframe alternative)](https://www.ti.com/lit/ds/symlink/tps63802.pdf)
 - [TPS631000 (leadframe alternative)](https://www.ti.com/lit/ds/symlink/tps631000.pdf)
-- [TMUX1112 (quad-switch alternative)](https://www.ti.com/lit/ds/symlink/tmux1112.pdf)
-- [TPS2291L02](https://www.ti.com/lit/ds/symlink/tps2291l02.pdf)
+- [TPS22916](https://www.ti.com/lit/ds/symlink/tps22916.pdf)
+- [TI YFP0004 land pattern](https://www.ti.com/lit/ml/mxbg055r/mxbg055r.pdf#page=2)
 - [TUSB320](https://www.ti.com/lit/ds/symlink/tusb320.pdf)
-- [TS5A23166 DCU pinout](https://www.ti.com/lit/ds/symlink/ts5a23166.pdf)
 - [ESP32-S3 module](https://www.espressif.com/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 - [JAE socket drawing SJ105219](https://s3.amazonaws.com/snapeda/datasheet/MM60-52B1-E1-R650_JAE_Electronics.pdf)
-- [Coilcraft XFL4015, document 769-2](https://www.coilcraft.com/getmedia/84927b8b-f089-421b-a7f4-a0fa23afe908/xfl4015.pdf)
+- [Bourns SRP4020TA specifications and land pattern](https://www.bourns.com/docs/product-datasheets/srp4020ta.pdf)
 
 ## Schematic section reuse
 
@@ -675,15 +740,18 @@ Necessary adaptations to those copies:
 - Charger: R5 remains 25.5k; the additional R6/C9 filter is in the adjoining
   charger area. QON keeps the agreed pushbutton in the original reed
   switch position. C7 remains 22uF; C24 copies the source’s additional 10uF SYS
-  capacitor. The battery bridge footprint remains bridged at assembly.
+  capacitor. JP1 is fabricated open for hand soldering or battery profiling.
 - Programming: BOOT maps to S3 GPIO0. TC2030 now follows elbrewtor’s wiring:
   1 = +3V3_ESP, 2 = UART_TX (ESP output), 3 = ESP_EN,
   4 = UART_RX (ESP input), 5 = GND, 6 = ESP_BOOT.
-- LF crystal: copy the actual FC-135 symbol and its parallel 10M resistor R40.
-  X1 pin 1 is XTAL32_N, pin 2 is XTAL32_P; load capacitors remain 18pF.
-- USB ESD: preserve elbrewtor’s channel arrangement, including its VBUS channel.
-  U1 pins 1/10 = VBUS, 4/7 = USB_DM_CONN, 5/6 = USB_DP_CONN,
-  3/8 = GND; 2/9 remain NC. The data series resistors remain beside the MCU.
+- LF crystal: reuse the two-pad FC-135 symbol and land pattern for FC-135R.
+  X1 pin 1 is XTAL32_N and pin 2 is XTAL32_P. Load capacitors are 18 pF
+  and parallel resistor R40 is DNP.
+- USB ESD: U1 pins 1/10 = USB_D-, 2/9 = USB_D+, 5/6 = VBUS,
+  3/8 = GND, and 4/7 are unconnected in the current schematic and PCB.
+  Pins 6/9/10 are optional pass-through pads per the
+  [TI DQA pinout](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf#page=4).
+  The data series resistors remain beside the MCU.
 
 J3 and H1 keep their existing symbol UUIDs. The project’s placeholder root
 registration was replaced by the schematic’s actual UUID. The PCB file is
@@ -698,19 +766,18 @@ placement, local wires, decoupling and interface straps. They share management
 I2C with the charger and USB controller. TMP117 ADD0 is grounded (0x48); BMA400
 SDO is grounded and CSB is high for I2C (0x14). No new I2C pull-ups are needed.
 
-JP6 supplies +3V3_TEMP; JP7 supplies +3V3_ACCEL. Both use the existing local
-bridged profiling footprint. These are measurement links, not firmware power
-switches. Sensor supplies remain on the main 3.3 V rail; firmware should select
-the sensors’ low-power/shutdown modes when not measuring. Opening a profiling
-bridge can allow backfeeding through I2C, as with other isolated measurements.
+JP6 supplies +3V3_TEMP and JP7 supplies +3V3_ACCEL when hand-soldered closed.
+Firmware should select the sensors’ low-power or shutdown modes when idle.
+Leaving a profiling jumper open can allow backfeeding through I2C, as with
+other isolated measurements.
 
 C25 is the TMP117 bypass capacitor; C26/C27 bypass BMA400 VDDIO/VDD. Both
 source footprints and assigned 3D models are inside the project. TMP117’s
 thermal pad remains NC and has no paste, matching elbrewtor’s footprint.
 
-ACCEL_INT connects to RTC GPIO1 and remains available on TP7. TMP117 ALERT
-connects to the shared PM_INT_N net on RTC GPIO2 and TP8. R41 and R42 are
-DNP; the shared net uses the existing R33 pull-up. Both sensors can trigger
+ACCEL_INT connects to RTC GPIO1. TMP117 ALERT connects to the shared PM_INT_N
+net on RTC GPIO2. R41 and R42 are DNP, and the shared net uses the existing
+R33 pull-up. Both sensors can trigger
 deep-sleep wake after firmware configuration. No strap pin was repurposed.
 
 The PCB and project registration were unchanged when adding these sections.
@@ -723,7 +790,7 @@ The PCB and project registration were unchanged when adding these sections.
 - TMP117 ALERT → PM_INT_N → module pin 38 / RTC GPIO2. It shares the
   existing wired-OR interrupt with BQ25628 and TUSB320. Keep TMP117 POL=0
   (active low); its ALERT output is open-drain. R42 becomes DNP so R33 remains
-  the single populated pull-up. TP8 observes this shared net, not TMP117 alone.
+  the single populated pull-up.
 - GPIO1 previously read VBUS_SENSE. Its R15/R16/C18 divider/filter is removed.
   USB power detection now uses BQ25628 Charger_Status_1 (0x1E), VBUS_STAT:
   for **BQ25628**, 000 = not powered from VBUS, 100 = unknown adapter.
@@ -783,46 +850,28 @@ The footprint and STEP model are copied from
 including its model offset (-9, -9.75, 0mm), with project-local model paths.
 The PCB remains unchanged (only J3/H1 are placed there).
 
-## Low-power GPS I2C and SPI isolation
+## Dedicated GPS I2C and peripheral shutdown
 
-U8, U11 and U12 are TS5A23166DCUR dual normally-open analog switches.
-They reuse the local VSSOP-8 DCU footprint and its package STEP model. All
-three use the always-on +3V3 rail and the existing RAK_EN control on both
-enable inputs; there is no new GPIO assignment. C21/C28/C29 bypass them.
+GPS uses its own I2C bus on GPIO8 (SDA) and GPIO9 (SCL). R36/R37 pull it up
+only to switched `+3V3_RAK`. GPIO4/5 and R31/R32 remain the management bus on
+always-on `+3V3`. The schematic removes U8, U11 and U12 and their bypass
+capacitors C21, C28 and C29. RAK SPI uses direct MISO and keeps R17/R18/R19
+in series with SCK/MOSI/CS. R20 retains the switched card-side CS pull-up.
 
-Quad SPST switches (TMUX1112, TS3A4751) could carry the four SPI lines in one
-package, and two quads could replace all three ICs, but three TS5A23166 duals
-keep a single MPN, footprint and 3D model across all three positions and use
-the 0.5 mm leaded DCU package, whose joints are easier to inspect than the
-0.4 mm-pitch leadless UQFN/X2QFN packages of the quad candidates.
+`RAK_EN` moves to GPIO45 and `SD_EN` to GPIO46. R11/R12 keep both enables
+low during reset. These are boot straps, and GPIO46 must stay low for
+normal download mode. The N16R8 module fixes the flash supply voltage by
+eFuse. See [Espressif's module datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+and the [TPS22916 ON thresholds](https://www.ti.com/lit/ds/symlink/tps22916.pdf#page=4).
 
-| Ref | Channel 1 | Channel 2 |
-| --- | --- | --- |
-| U8 | I2C_SDA ↔ GPS_SDA | I2C_SCL ↔ GPS_SCL |
-| U11 | RAK_SCK ↔ RAK_SCK_ISO | RAK_MOSI ↔ RAK_MOSI_ISO |
-| U12 | RAK_CS_N ↔ RAK_CS_ISO | RAK_MISO ↔ RAK_MISO_CARD |
+Before removing power, stop bus traffic and release the affected ESP32
+pins to high impedance with internal pulls disabled, including GPS UART
+TX, reset and standby, and concentrator reset for the RAK branch. Keep
+pins released until the corresponding rail and peripheral have settled
+on startup. Verify cold boot, reset from both branches on, download mode,
+and off-state rail voltage and current before relying on power gating.
 
-R17/R18/R19 remain between the isolated outputs and the card. R20 stays on
-the switched card supply so chip select defaults high on the card side. The
-host MISO and card MISO are now separate nets. With RAK_EN low all six
-channels are open. Power ramping still requires safe GPIO states: make SPI
-outputs high-Z before enabling RAK, wait for the rail/module to settle, then
-configure SPI; quiesce transfers before shutdown.
-
-This change isolates **GPS I2C and SPI**, not every RAK signal. GPS UART,
-PPS, GPS reset/standby and concentrator reset retain their direct connections
-and existing GPIO shutdown requirements. Those paths must still be handled
-when assessing backfeeding or profiling the disconnected card.
-
-[TI electrical specifications](https://www.ti.com/lit/ds/symlink/ts5a23166.pdf),
-3.0–3.6V supply table: each IC has 1nA typical supply current at 25°C, 50nA
-maximum at 25°C and 300nA maximum over −40…85°C. The three ICs therefore
-have a combined supply-current budget of 0.9uA maximum over that temperature
-range, **excluding** separately specified signal/control leakage. Off-state
-signal leakage is ±50nA maximum per terminal under the datasheet test
-conditions, and control leakage is ±20nA maximum per input. These figures
-assume control inputs at valid supply rails. They are not a measured total
-board sleep current. Firmware keeps these ICs supplied when RAK is off.
-
-The DCU package pinout and active-high controls match the former switch. No
-PCB changes were made; only J3 and H1 remain placed there.
+The PCB update is pending. The current schematic and PCB already agree on
+U1's USB pad assignments. The refreshed validation netlist records that
+existing wiring in place of the earlier pass-12 export, which documented a
+different U1 mapping.

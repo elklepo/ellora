@@ -70,14 +70,14 @@
     ],
     "footprint": "my_footprints:USON-10_2.5x1.0mm_P0.5mm",
     "nets": {
-      "1": "VBUS",
+      "1": "USB_D-",
+      "2": "USB_D+",
       "3": "GND",
-      "4": "USB_D-",
-      "5": "USB_D+",
-      "6": "USB_D+",
-      "7": "USB_D-",
+      "5": "VBUS",
+      "6": "VBUS",
       "8": "GND",
-      "10": "VBUS"
+      "9": "USB_D+",
+      "10": "USB_D-"
     }
   },
   "R1": {
@@ -435,40 +435,18 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "VBAT",
       "2": "BAT_CELL"
     }
-  },
-  "TP1": {
-    "sheet": "ellora",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "BAT_CELL"
-    },
-    "section": "power"
-  },
-  "TP2": {
-    "sheet": "ellora",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "VBAT"
-    },
-    "section": "power"
   },
   "TP3": {
     "sheet": "ellora",
     "pins": [
       "1"
     ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
+    "footprint": "my_footprints:TestPoint_Pad_D2.0mm",
     "nets": {
       "1": "GND"
     },
@@ -519,7 +497,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:Coilcraft_XFL4015",
+    "footprint": "my_footprints:L_Bourns_SRP4020TA",
     "nets": {
       "1": "BB_L1",
       "2": "BB_L2"
@@ -571,7 +549,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3_RAW",
       "2": "+3V3"
@@ -586,7 +564,7 @@
       "B1",
       "B2"
     ],
-    "footprint": "my_footprints:YCJ0004-C02",
+    "footprint": "my_footprints:TPS22916_YFP0004",
     "nets": {
       "A2": "+3V3",
       "A1": "+3V3_RAK_SW",
@@ -601,7 +579,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3_RAK_SW",
       "2": "+3V3_RAK"
@@ -629,7 +607,7 @@
       "B1",
       "B2"
     ],
-    "footprint": "my_footprints:YCJ0004-C02",
+    "footprint": "my_footprints:TPS22916_YFP0004",
     "nets": {
       "A2": "+3V3",
       "A1": "+3V3_SD_SW",
@@ -644,7 +622,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3_SD_SW",
       "2": "+3V3_SD"
@@ -722,10 +700,10 @@
       "9": "XTAL32_N",
       "10": "GPS_HOST_TX",
       "11": "GPS_HOST_RX",
-      "12": "RAK_EN",
+      "12": "GPS_SDA",
       "13": "USB_D_MCU-",
       "14": "USB_D_MCU+",
-      "17": "SD_EN",
+      "17": "GPS_SCL",
       "18": "RAK_CS_N",
       "19": "RAK_MOSI",
       "20": "RAK_SCK",
@@ -745,7 +723,9 @@
       "38": "PM_INT_N",
       "39": "ACCEL_INT",
       "40": "GND",
-      "41": "GND"
+      "41": "GND",
+      "26": "RAK_EN",
+      "16": "SD_EN"
     },
     "section": "mcu"
   },
@@ -781,7 +761,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3",
       "2": "+3V3_ESP"
@@ -996,13 +976,12 @@
       "22": "RAK_RESET",
       "23": "GPS_RESET_N",
       "25": "GPS_STANDBY_N",
-      "28": "RAK_GPIO8",
       "30": "GPS_SCL",
       "31": "GPS_HOST_TX",
       "32": "GPS_SDA",
       "33": "GPS_HOST_RX",
       "45": "RAK_SCK_CARD",
-      "47": "RAK_MISO_CARD",
+      "47": "RAK_MISO",
       "49": "RAK_MOSI_CARD",
       "51": "RAK_CS_CARD",
       "MP1": "GND",
@@ -1044,7 +1023,7 @@
     ],
     "footprint": "my_footprints:R_0603_1608Metric",
     "nets": {
-      "1": "RAK_SCK_ISO",
+      "1": "RAK_SCK",
       "2": "RAK_SCK_CARD"
     },
     "section": "rak"
@@ -1057,7 +1036,7 @@
     ],
     "footprint": "my_footprints:R_0603_1608Metric",
     "nets": {
-      "1": "RAK_MOSI_ISO",
+      "1": "RAK_MOSI",
       "2": "RAK_MOSI_CARD"
     },
     "section": "rak"
@@ -1070,7 +1049,7 @@
     ],
     "footprint": "my_footprints:R_0603_1608Metric",
     "nets": {
-      "1": "RAK_CS_ISO",
+      "1": "RAK_CS_N",
       "2": "RAK_CS_CARD"
     },
     "section": "rak"
@@ -1085,31 +1064,6 @@
     "nets": {
       "1": "+3V3_RAK",
       "2": "RAK_CS_CARD"
-    },
-    "section": "rak"
-  },
-  "U8": {
-    "sheet": "ellora",
-    "pins": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "footprint": "my_footprints:VSSOP-8_2.3x2mm_P0.5mm",
-    "nets": {
-      "1": "I2C_SDA",
-      "2": "GPS_SDA",
-      "6": "GPS_SCL",
-      "5": "I2C_SCL",
-      "3": "RAK_EN",
-      "7": "RAK_EN",
-      "8": "+3V3",
-      "4": "GND"
     },
     "section": "rak"
   },
@@ -1152,19 +1106,6 @@
     },
     "section": "rak"
   },
-  "C21": {
-    "sheet": "ellora",
-    "pins": [
-      "1",
-      "2"
-    ],
-    "footprint": "my_footprints:C_0603_1608Metric",
-    "nets": {
-      "1": "+3V3",
-      "2": "GND"
-    },
-    "section": "rak"
-  },
   "R36": {
     "sheet": "ellora",
     "pins": [
@@ -1188,17 +1129,6 @@
     "nets": {
       "1": "+3V3_RAK",
       "2": "GPS_SCL"
-    },
-    "section": "rak"
-  },
-  "TP5": {
-    "sheet": "ellora",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "RAK_GPIO8"
     },
     "section": "rak"
   },
@@ -1451,17 +1381,6 @@
       "2": "LED_RED_A"
     }
   },
-  "TP4": {
-    "sheet": "ellora",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "SD_DETECT"
-    },
-    "section": "storage"
-  },
   "R38": {
     "sheet": "ellora",
     "pins": [
@@ -1474,17 +1393,6 @@
       "2": "SD_DETECT"
     },
     "section": "storage"
-  },
-  "TP6": {
-    "sheet": "ellora",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "BB_PG"
-    },
-    "section": "power"
   },
   "R39": {
     "sheet": "ellora",
@@ -1655,7 +1563,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3",
       "2": "+3V3_TEMP"
@@ -1724,7 +1632,7 @@
       "1",
       "2"
     ],
-    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+    "footprint": "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     "nets": {
       "1": "+3V3",
       "2": "+3V3_ACCEL"
@@ -1743,17 +1651,6 @@
       "2": "ACCEL_INT"
     }
   },
-  "TP7": {
-    "sheet": "ellora",
-    "section": "sensors",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "ACCEL_INT"
-    }
-  },
   "R42": {
     "sheet": "ellora",
     "section": "sensors",
@@ -1765,93 +1662,6 @@
     "nets": {
       "1": "+3V3",
       "2": "PM_INT_N"
-    }
-  },
-  "TP8": {
-    "sheet": "ellora",
-    "section": "sensors",
-    "pins": [
-      "1"
-    ],
-    "footprint": "my_footprints:TestPoint_Pad_D1.5mm",
-    "nets": {
-      "1": "PM_INT_N"
-    }
-  },
-  "U11": {
-    "sheet": "ellora",
-    "section": "rak_isolation",
-    "pins": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "footprint": "my_footprints:VSSOP-8_2.3x2mm_P0.5mm",
-    "nets": {
-      "1": "RAK_SCK",
-      "2": "RAK_SCK_ISO",
-      "5": "RAK_MOSI",
-      "6": "RAK_MOSI_ISO",
-      "3": "RAK_EN",
-      "7": "RAK_EN",
-      "8": "+3V3",
-      "4": "GND"
-    }
-  },
-  "C28": {
-    "sheet": "ellora",
-    "section": "rak_isolation",
-    "pins": [
-      "1",
-      "2"
-    ],
-    "footprint": "my_footprints:C_0603_1608Metric",
-    "nets": {
-      "1": "+3V3",
-      "2": "GND"
-    }
-  },
-  "U12": {
-    "sheet": "ellora",
-    "section": "rak_isolation",
-    "pins": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "footprint": "my_footprints:VSSOP-8_2.3x2mm_P0.5mm",
-    "nets": {
-      "1": "RAK_CS_N",
-      "2": "RAK_CS_ISO",
-      "5": "RAK_MISO",
-      "6": "RAK_MISO_CARD",
-      "3": "RAK_EN",
-      "7": "RAK_EN",
-      "8": "+3V3",
-      "4": "GND"
-    }
-  },
-  "C29": {
-    "sheet": "ellora",
-    "section": "rak_isolation",
-    "pins": [
-      "1",
-      "2"
-    ],
-    "footprint": "my_footprints:C_0603_1608Metric",
-    "nets": {
-      "1": "+3V3",
-      "2": "GND"
     }
   },
   "C30": {

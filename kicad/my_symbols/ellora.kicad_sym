@@ -1128,14 +1128,14 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "SolderJumper_2_Bridged"
+    (property "Value" "SolderJumper_2_Open"
       (at 0 -2.54 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+    (property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -1151,7 +1151,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Description" "Solder Jumper, 2-pole, closed/bridged"
+    (property "Description" "Solder Jumper, 2-pole, open"
       (at 0 -5.08 0)
       (show_name no)
       (do_not_autoplace no)
@@ -1167,7 +1167,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "ki_fp_filters" "SolderJumper*Bridged*"
+    (property "ki_fp_filters" "SolderJumper*Open*"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -1176,14 +1176,6 @@
         (font
           (size 1.27 1.27))))
     (symbol "Measure_Link_0_1"
-      (rectangle
-        (start -0.508 0.508)
-        (end 0.508 -0.508)
-        (stroke
-          (width 0.1524)
-          (type default))
-        (fill
-          (type outline)))
       (polyline
         (pts
           (xy -0.254 1.016)
@@ -1269,7 +1261,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "my_footprints:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "my_footprints:TestPoint_Pad_D2.0mm"
       (at 5.08 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -5625,7 +5617,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" ""
+    (property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)
@@ -10228,6 +10220,105 @@
             (font
               (size 1.27 1.27))))))
     (embedded_fonts no))
+  (symbol "TPS22916"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "U"
+      (at 0 12.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TPS22916CYFPT"
+      (at 0 10.16 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "my_footprints:TPS22916_YFP0004"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "TPS22916_0_1"
+      (rectangle
+        (start -7.62 7.62)
+        (end 7.62 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS22916_1_1"
+      (pin power_out line
+        (at 12.7 5.08 180)
+        (length 5.08)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "A1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at -12.7 5.08 0)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "A2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 0 -12.7 90)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "B1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -12.7 -5.08 0)
+        (length 5.08)
+        (name "ON"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "B2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
   (symbol "TPS63802"
     (pin_names
       (offset 0.8))
@@ -10654,7 +10745,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" ""
+    (property "Footprint" "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
       (at 0 0 0)
       (show_name no)
       (do_not_autoplace no)

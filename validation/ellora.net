@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/jklepack/repos/ellora/kicad/ellora.kicad_sch")
-		(date "2026-12-06T11:42:40")
+		(date "2026-12-06T22:04:34")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -61,7 +61,7 @@
 			(description "Single 18650 Li-ion cell in Keystone 1042 holder (BOM item = holder; cell supplied separately).")
 			(fields
 				(field
-					(name "Part Number") "Keystone 1042")
+					(name "Part Number") "https://lv.mouser.com/en/ProductDetail/Keystone-Electronics/1042?qs=%2F7TOpeL5Mz4qPdWi9tuLKw%3D%3D")
 				(field
 					(name "Manufacturer") "Keystone")
 				(field
@@ -87,7 +87,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "Keystone 1042")
+				(value "https://lv.mouser.com/en/ProductDetail/Keystone-Electronics/1042?qs=%2F7TOpeL5Mz4qPdWi9tuLKw%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -144,21 +144,21 @@
 			(ref "C1")
 			(value "1uF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
+			(description "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GCM188R71E105KA64D.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E105KA12D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E105KA12D")
+					(name "MPN") "GCM188R71E105KA64D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GRM188R71E105KA12D.")
+					(name "Description") "1 uF, 0603, X7R, 25 V, +/-10%; USB VBUS input decoupling (CVBUS >= 1 uF); 25 V rating covers the charger VBUS range; same part as C17. Place close to charger VBUS pin. Murata GCM188R71E105KA64D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -167,7 +167,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E105KA12D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -175,7 +175,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E105KA12D")
+				(value "GCM188R71E105KA64D")
 			)
 			(property
 				(name "Sheetname")
@@ -218,7 +218,11 @@
 			(footprint "my_footprints:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -234,8 +238,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -276,21 +288,21 @@
 			(ref "C3")
 			(value "47nF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GRM188R71E473KA01D.")
+			(description "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GCM188R71E473KA37D.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E473KA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E473KA37D?qs=QWYorlrD8IWsNp5Ip963JA%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E473KA01D")
+					(name "MPN") "GCM188R71E473KA37D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GRM188R71E473KA01D.")
+					(name "Description") "47 nF, 0603, X7R, 25 V, +/-10%; bootstrap capacitor between BTST and SW (not GND); TI requires 47 nF, >= 10 V rating. Murata GCM188R71E473KA37D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -299,7 +311,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E473KA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E473KA37D?qs=QWYorlrD8IWsNp5Ip963JA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -307,7 +319,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E473KA01D")
+				(value "GCM188R71E473KA37D")
 			)
 			(property
 				(name "Sheetname")
@@ -348,21 +360,21 @@
 			(ref "C4")
 			(value "4.7uF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. Murata GRM188R61E475KE11D.")
+			(description "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. TDK C1608X5R1E475K080AC.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R61E475KE11D")
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/TDK/C1608X5R1E475K080AC?qs=dfay7wIA1uHUGZGvnFtOyQ%3D%3D")
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "TDK")
 				(field
-					(name "MPN") "GRM188R61E475KE11D")
+					(name "MPN") "C1608X5R1E475K080AC")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. Murata GRM188R61E475KE11D.")
+					(name "Description") "4.7 uF, 0603, X5R, 25 V, +/-10%; REGN decoupling (TI: 4.7 uF, >= 10 V); place close to REGN pin. TDK C1608X5R1E475K080AC.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -371,15 +383,15 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R61E475KE11D")
+				(value "https://eu.mouser.com/en/ProductDetail/TDK/C1608X5R1E475K080AC?qs=dfay7wIA1uHUGZGvnFtOyQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "TDK")
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R61E475KE11D")
+				(value "C1608X5R1E475K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -420,10 +432,10 @@
 			(ref "C5")
 			(value "10uF")
 			(footprint "my_footprints:C_0805_2012Metric")
-			(description "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L.")
+			(description "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk. Place close to PMID and GND. Shared MPN with C8/C10/C24.")
 			(fields
 				(field
-					(name "Part Number") "GRM21BR61H106KE43L")
+					(name "Part Number") "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
@@ -434,7 +446,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L.")
+					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk. Place close to PMID and GND. Shared MPN with C8/C10/C24.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -443,7 +455,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM21BR61H106KE43L")
+				(value "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -495,11 +507,11 @@
 			(description "100 nF, 0603, X7R, 25 V, +/-10%; PMID high-frequency bypass; place closest to PMID/GND pins.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E104KA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -515,7 +527,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E104KA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -523,7 +535,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -564,19 +576,19 @@
 			(ref "C7")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(description "22uF; Ellora C7; source section adapted to the agreed power design.")
 			(fields
 				(field
-					(name "Part Number") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "TDK")
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description") "22uF; Ellora C7; source section adapted to the agreed power design.")
 			)
@@ -587,15 +599,15 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM21BR61C226ME44L")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "TDK")
 			)
 			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -636,10 +648,10 @@
 			(ref "C8")
 			(value "10uF")
 			(footprint "my_footprints:C_0805_2012Metric")
-			(description "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling (CBAT >= 10 uF nominal); same part as C12/C4 (BOM consolidation, low DC-bias loss). Place close to BAT pin. Murata GRM21BR61H106KE43L.")
+			(description "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling. Place close to BAT and GND. Shared MPN with C5/C10/C24.")
 			(fields
 				(field
-					(name "Part Number") "GRM21BR61H106KE43L")
+					(name "Part Number") "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
@@ -650,7 +662,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling (CBAT >= 10 uF nominal); same part as C12/C4 (BOM consolidation, low DC-bias loss). Place close to BAT pin. Murata GRM21BR61H106KE43L.")
+					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 BAT decoupling. Place close to BAT and GND. Shared MPN with C5/C10/C24.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -659,7 +671,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM21BR61H106KE43L")
+				(value "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -708,17 +720,21 @@
 			(ref "C9")
 			(value "330nF")
 			(footprint "my_footprints:C_0603_1608Metric")
+			(description "330 nF, 0603, X7R, 16 V, +/-10%; BQ25628 ILIM filter capacitor.")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E334KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM188R71C334KA01D?qs=5VWgUag8BO05gISiXeg2sQ%3D%3D")
+				(field
+					(name "MPN") "GRM188R71C334KA01D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "330 nF, 0603, X7R, 16 V, +/-10%; BQ25628 ILIM filter capacitor.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -726,8 +742,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM188R71C334KA01D?qs=5VWgUag8BO05gISiXeg2sQ%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E334KA01D")
+				(value "GRM188R71C334KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -768,7 +792,10 @@
 			(ref "C10")
 			(value "10uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(description "Local TPS638221 VIN bypass. Place at VIN and GND. Place C24 alongside it when using both capacitors to meet the 5 uF effective input requirement.")
 			(fields
+				(field
+					(name "Part Number") "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 				(field
 					(name "MPN") "GRM21BR61H106KE43L")
 				(field
@@ -777,13 +804,16 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Local TPS638221 VIN bypass. Place at VIN and GND. Place C24 alongside it when using both capacitors to meet the 5 uF effective input requirement.")
 			)
 			(libsource
 				(lib "my_symbols")
 				(part "C")
 				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -828,14 +858,18 @@
 			(ref "C11")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(fields
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description")
 				)
@@ -846,8 +880,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -888,14 +930,18 @@
 			(ref "C12")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(fields
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description")
 				)
@@ -906,8 +952,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -948,14 +1002,18 @@
 			(ref "C13")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(fields
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description")
 				)
@@ -966,8 +1024,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -1010,7 +1076,11 @@
 			(footprint "my_footprints:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -1026,8 +1096,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1068,10 +1146,10 @@
 			(ref "C15")
 			(value "18pF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
+			(description "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
 			(fields
 				(field
-					(name "Part Number") "GRM1885C1H180JA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
@@ -1082,7 +1160,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
+					(name "Description") "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_P load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1091,7 +1169,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM1885C1H180JA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1140,10 +1218,10 @@
 			(ref "C16")
 			(value "18pF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
+			(description "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
 			(fields
 				(field
-					(name "Part Number") "GRM1885C1H180JA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
@@ -1154,7 +1232,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
+					(name "Description") "18 pF, 0603, C0G/NP0, 50 V, +/-5%; XTAL_32K_N load capacitor for Epson FC-135R 32.768 kHz, CL = 12.5 pF: C = 2 x (CL - Cstray) = 15-21 pF for 2-5 pF stray, 18 pF nominal; trim after RTC frequency measurement. Murata GRM1885C1H180JA01D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1163,7 +1241,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM1885C1H180JA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1214,7 +1292,11 @@
 			(footprint "my_footprints:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E105KA12D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E105KA64D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -1230,8 +1312,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E105KA64D?qs=bGEzvQhTDnYASJYtzEOpIw%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E105KA12D")
+				(value "GCM188R71E105KA64D")
 			)
 			(property
 				(name "Sheetname")
@@ -1272,14 +1362,18 @@
 			(ref "C19")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(fields
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description")
 				)
@@ -1290,8 +1384,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -1334,7 +1436,11 @@
 			(footprint "my_footprints:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -1350,8 +1456,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1389,77 +1503,21 @@
 			)
 		)
 		(comp
-			(ref "C21")
-			(value "100nF")
-			(footprint "my_footprints:C_0603_1608Metric")
-			(fields
-				(field
-					(name "MPN") "GRM188R71E104KA01D")
-				(field
-					(name "Footprint") "my_footprints:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "C")
-				(description "Unpolarized capacitor, small symbol")
-			)
-			(property
-				(name "MPN")
-				(value "GRM188R71E104KA01D")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "capacitor cap")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "116d8137-3deb-52ce-95ba-53c05d6455d4")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C22")
 			(value "22uF")
 			(footprint "my_footprints:C_0805_2012Metric")
+			(datasheet "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 			(fields
 				(field
-					(name "MPN") "GRM21BR61C226ME44L")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "MPN") "C2012X5R1A226K125AB")
 				(field
 					(name "Footprint") "my_footprints:C_0805_2012Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1a226k125ab.pdf")
 				(field
 					(name "Description")
 				)
@@ -1470,8 +1528,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/TDK/C2012X5R1A226K125AB?qs=dfay7wIA1uGmCnNCp6UPyg%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
 				(name "MPN")
-				(value "GRM21BR61C226ME44L")
+				(value "C2012X5R1A226K125AB")
 			)
 			(property
 				(name "Sheetname")
@@ -1514,7 +1580,11 @@
 			(footprint "my_footprints:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -1530,8 +1600,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1572,10 +1650,10 @@
 			(ref "C24")
 			(value "10uF")
 			(footprint "my_footprints:C_0805_2012Metric")
-			(description "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L.")
+			(description "10 uF, 0805, X5R, 50 V, +/-10%; additional SYS decoupling in parallel with C7/C10. Place alongside C10 at U4 VIN when using both for effective input capacitance. Keep C7 near U3. Shared MPN with C5/C8/C10.")
 			(fields
 				(field
-					(name "Part Number") "GRM21BR61H106KE43L")
+					(name "Part Number") "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
@@ -1586,7 +1664,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; BQ25628 PMID bulk (CPMID >= 10 uF nominal). PMID follows VBUS (charger input range up to 16.8 V), so >= 25 V rating required; same part as C7/C12. Minimize PMID/GND loop. Murata GRM21BR61H106KE43L.")
+					(name "Description") "10 uF, 0805, X5R, 50 V, +/-10%; additional SYS decoupling in parallel with C7/C10. Place alongside C10 at U4 VIN when using both for effective input capacitance. Keep C7 near U3. Shared MPN with C5/C8/C10.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1595,7 +1673,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM21BR61H106KE43L")
+				(value "https://hr.mouser.com/en/ProductDetail/Murata-Electronics/GRM21BR61H106KE43L?qs=lYGu3FyN48cBZlIduWKclg%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1644,21 +1722,21 @@
 			(ref "C25")
 			(value "100nF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GRM188R71E104KA01D.")
+			(description "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GCM188R71E104KA57D.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E104KA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GRM188R71E104KA01D.")
+					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; TMP117 V+ decoupling; place close to V+. Murata GCM188R71E104KA57D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1667,7 +1745,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E104KA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1675,7 +1753,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1716,21 +1794,21 @@
 			(ref "C26")
 			(value "100nF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GRM188R71E104KA01D.")
+			(description "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GCM188R71E104KA57D.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E104KA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GRM188R71E104KA01D.")
+					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDDIO (pin 3) decoupling; place close to the pin. Murata GCM188R71E104KA57D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1739,7 +1817,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E104KA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1747,7 +1825,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1788,21 +1866,21 @@
 			(ref "C27")
 			(value "100nF")
 			(footprint "my_footprints:C_0603_1608Metric")
-			(description "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GRM188R71E104KA01D.")
+			(description "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GCM188R71E104KA57D.")
 			(fields
 				(field
-					(name "Part Number") "GRM188R71E104KA01D")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GRM188R71E104KA01D.")
+					(name "Description") "100 nF, 0603, X7R, 25 V, +/-10%; BMA400 VDD (pin 7) decoupling; place close to the pin. Murata GCM188R71E104KA57D.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -1811,7 +1889,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "GRM188R71E104KA01D")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -1819,7 +1897,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -1857,133 +1935,17 @@
 			)
 		)
 		(comp
-			(ref "C28")
-			(value "100nF")
-			(footprint "my_footprints:C_0603_1608Metric")
-			(fields
-				(field
-					(name "MPN") "GRM188R71E104KA01D")
-				(field
-					(name "Footprint") "my_footprints:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "C")
-				(description "Unpolarized capacitor, small symbol")
-			)
-			(property
-				(name "MPN")
-				(value "GRM188R71E104KA01D")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "capacitor cap")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "08ee56fe-6c3c-5e3e-a523-cadb19183f92")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C29")
-			(value "100nF")
-			(footprint "my_footprints:C_0603_1608Metric")
-			(fields
-				(field
-					(name "MPN") "GRM188R71E104KA01D")
-				(field
-					(name "Footprint") "my_footprints:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "C")
-				(description "Unpolarized capacitor, small symbol")
-			)
-			(property
-				(name "MPN")
-				(value "GRM188R71E104KA01D")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "capacitor cap")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "68b2d9da-c44e-50a5-aea0-5bec973f37f6")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C30")
 			(value "100nF")
 			(footprint "my_footprints:C_0603_1608Metric")
 			(description "100 nF output bypass; place closest to U4 VOUT balls. TI TPS638221 section 8.2.1.2.2.")
 			(fields
 				(field
-					(name "MPN") "GRM188R71E104KA01D")
+					(name "Manufacturer") "Murata")
+				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+				(field
+					(name "MPN") "GCM188R71E104KA57D")
 				(field
 					(name "Footprint") "my_footprints:C_0603_1608Metric")
 				(field
@@ -1998,8 +1960,16 @@
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E104KA57D?qs=bQrJpfqjX%252BJoxmgcl%2F4nig%3D%3D")
+			)
+			(property
 				(name "MPN")
-				(value "GRM188R71E104KA01D")
+				(value "GCM188R71E104KA57D")
 			)
 			(property
 				(name "Sheetname")
@@ -2052,7 +2022,7 @@
 				(field
 					(name "Series") "WL-SBCD")
 				(field
-					(name "Part Number") "150066RV54050")
+					(name "Part Number") "https://www.mouser.dk/en/ProductDetail/Wurth-Elektronik/150066RV54050?qs=GedFDFLaBXEQynLohq7uEw%3D%3D")
 				(field
 					(name "Size") "0606")
 				(field
@@ -2109,7 +2079,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "150066RV54050")
+				(value "https://www.mouser.dk/en/ProductDetail/Wurth-Elektronik/150066RV54050?qs=GedFDFLaBXEQynLohq7uEw%3D%3D")
 			)
 			(property
 				(name "Size")
@@ -2211,6 +2181,8 @@
 			(datasheet "https://xonstorage.z8.web.core.windows.net/pdf/jae_mm60ezh059b5r650_apr22_xonlink.pdf")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.ca/en/ProductDetail/JAE-Electronics/MM60-EZH059-B5-R650?qs=ql1K%252BkDau3oEhJLiIdMucg%3D%3D")
+				(field
 					(name "MPN") "MM60-EZH059-B5-R650")
 				(field
 					(name "Footprint") "my_footprints:JAE_MM60-EZH059-B5")
@@ -2224,6 +2196,10 @@
 				(lib "my_symbols")
 				(part "JAE_MM60-EZH059-B5")
 				(description "")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.ca/en/ProductDetail/JAE-Electronics/MM60-EZH059-B5-R650?qs=ql1K%252BkDau3oEhJLiIdMucg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -2465,7 +2441,7 @@
 			(description "USB 2.0-only 16P Type-C Receptacle connector")
 			(fields
 				(field
-					(name "Part Number") "USB4110-GF-A")
+					(name "Part Number") "https://www.mouser.fr/fr/ProductDetail/GCT/USB4110-GF-A?qs=KUoIvG%2F9IlYiZvIXQjyJeA%3D%3D")
 				(field
 					(name "Manufacturer") "GCT")
 				(field
@@ -2484,7 +2460,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "USB4110-GF-A")
+				(value "https://www.mouser.fr/fr/ProductDetail/GCT/USB4110-GF-A?qs=KUoIvG%2F9IlYiZvIXQjyJeA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -2662,6 +2638,8 @@
 			(datasheet "https://docs.rakwireless.com/product-categories/wislink/rak5146/datasheet/")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/JAE-Electronics/MM60-52B1-E1-R650?qs=ql1K%252BkDau3r92%252B6uml49TA%3D%3D")
+				(field
 					(name "MPN") "MM60-52B1-E1-R650")
 				(field
 					(name "Footprint") "my_footprints:JAE_MM60-52B1-E1")
@@ -2675,6 +2653,10 @@
 				(lib "my_symbols")
 				(part "RAK5146_SPI_GPS")
 				(description "")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/JAE-Electronics/MM60-52B1-E1-R650?qs=ql1K%252BkDau3r92%252B6uml49TA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -2869,6 +2851,8 @@
 			(footprint "my_footprints:microSD_HC_Hirose_DM3AT-SF-PEJM5")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/Hirose-Connector/DM3AT-SF-PEJM5?qs=LZSZKJVF%252B2WTDKp%252BR7IYAQ%3D%3D")
+				(field
 					(name "MPN") "DM3AT-SF-PEJM5")
 				(field
 					(name "Footprint") "my_footprints:microSD_HC_Hirose_DM3AT-SF-PEJM5")
@@ -2883,6 +2867,10 @@
 				(lib "my_symbols")
 				(part "microSD")
 				(description "Micro SD Card Socket with card detection pins")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/Hirose-Connector/DM3AT-SF-PEJM5?qs=LZSZKJVF%252B2WTDKp%252BR7IYAQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -2956,6 +2944,8 @@
 			(footprint "my_footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/JST-Commercial/SM04B-SRSS-TBLFSN?qs=cdbOS8ANM9B3FdyA6cNU2A%3D%3D")
+				(field
 					(name "MPN") "SM04B-SRSS-TB(LF)(SN)")
 				(field
 					(name "Footprint") "my_footprints:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
@@ -2970,6 +2960,10 @@
 				(lib "my_symbols")
 				(part "Expansion4")
 				(description "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/JST-Commercial/SM04B-SRSS-TBLFSN?qs=cdbOS8ANM9B3FdyA6cNU2A%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3022,20 +3016,20 @@
 		(comp
 			(ref "JP1")
 			(value "BATTERY / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
-			(description "Otii profiling jumper, battery. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = +BATT/charger BAT). Measures whole-board battery current.")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "Otii profiling jumper, battery. Normally open. Solder closed for normal use or insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = VBAT/charger BAT). Measures whole-board battery current.")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Part Number") "PCB solder bridge")
+					(name "Part Number") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Otii profiling jumper, battery. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = +BATT/charger BAT). Measures whole-board battery current.")
+					(name "Description") "Otii profiling jumper, battery. Normally open. Solder closed for normal use or insert Otii Arc in series, or to replace the cell with Otii as source (pad 2 = BT1+, pad 1 = VBAT/charger BAT). Measures whole-board battery current.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3044,11 +3038,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Part Number")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3091,12 +3085,12 @@
 		(comp
 			(ref "JP2")
 			(value "3V3 / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3107,11 +3101,11 @@
 			(libsource
 				(lib "my_symbols")
 				(part "Measure_Link")
-				(description "Solder Jumper, 2-pole, closed/bridged")
+				(description "Solder Jumper, 2-pole, open")
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3127,7 +3121,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SolderJumper*Bridged*")
+				(value "SolderJumper*Open*")
 			)
 			(sheetpath
 				(names "/")
@@ -3151,12 +3145,12 @@
 		(comp
 			(ref "JP3")
 			(value "RAK / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3167,11 +3161,11 @@
 			(libsource
 				(lib "my_symbols")
 				(part "Measure_Link")
-				(description "Solder Jumper, 2-pole, closed/bridged")
+				(description "Solder Jumper, 2-pole, open")
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3187,7 +3181,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SolderJumper*Bridged*")
+				(value "SolderJumper*Open*")
 			)
 			(sheetpath
 				(names "/")
@@ -3211,12 +3205,12 @@
 		(comp
 			(ref "JP4")
 			(value "SD / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3227,11 +3221,11 @@
 			(libsource
 				(lib "my_symbols")
 				(part "Measure_Link")
-				(description "Solder Jumper, 2-pole, closed/bridged")
+				(description "Solder Jumper, 2-pole, open")
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3247,7 +3241,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SolderJumper*Bridged*")
+				(value "SolderJumper*Open*")
 			)
 			(sheetpath
 				(names "/")
@@ -3271,12 +3265,12 @@
 		(comp
 			(ref "JP5")
 			(value "ESP / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -3287,11 +3281,11 @@
 			(libsource
 				(lib "my_symbols")
 				(part "Measure_Link")
-				(description "Solder Jumper, 2-pole, closed/bridged")
+				(description "Solder Jumper, 2-pole, open")
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3307,7 +3301,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SolderJumper*Bridged*")
+				(value "SolderJumper*Open*")
 			)
 			(sheetpath
 				(names "/")
@@ -3331,20 +3325,20 @@
 		(comp
 			(ref "JP6")
 			(value "TEMP / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
-			(description "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "Otii profiling jumper, TMP117 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Part Number") "PCB solder bridge")
+					(name "Part Number") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Otii profiling jumper, TMP117 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
+					(name "Description") "Otii profiling jumper, TMP117 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = U9 V+/C25).")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3353,11 +3347,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Part Number")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3400,20 +3394,20 @@
 		(comp
 			(ref "JP7")
 			(value "ACCEL / Otii")
-			(footprint "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
-			(description "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
+			(footprint "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "Otii profiling jumper, BMA400 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
 			(fields
 				(field
-					(name "MPN") "PCB solder bridge")
+					(name "MPN") "PCB solder jumper")
 				(field
-					(name "Part Number") "PCB solder bridge")
+					(name "Part Number") "PCB solder jumper")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Otii profiling jumper, BMA400 supply. BRIDGE AT ASSEMBLY. Open to insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
+					(name "Description") "Otii profiling jumper, BMA400 supply. Normally open. Solder closed for normal use or insert Otii Arc in series (pad 1 = +3.3V, pad 2 = BMA400_VDD: U10 VDD, VDDIO, CSB).")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3422,11 +3416,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Part Number")
-				(value "PCB solder bridge")
+				(value "PCB solder jumper")
 			)
 			(property
 				(name "Sheetname")
@@ -3476,7 +3470,7 @@
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "Part Number") "DFE201612E-1R0M=P2")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Murata-Electronics/DFE201612E-1R0M%3DP2?qs=AQlKX63v8Rt8E%2F11eJ9IIg%3D%3D")
 				(field
 					(name "MPN") "DFE201612E-1R0M=P2")
 				(field
@@ -3497,7 +3491,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "DFE201612E-1R0M=P2")
+				(value "https://www.mouser.com/en/ProductDetail/Murata-Electronics/DFE201612E-1R0M%3DP2?qs=AQlKX63v8Rt8E%2F11eJ9IIg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3541,18 +3535,22 @@
 		(comp
 			(ref "L2")
 			(value "0.47uH")
-			(footprint "my_footprints:Coilcraft_XFL4015")
+			(footprint "my_footprints:L_Bourns_SRP4020TA")
+			(datasheet "https://www.bourns.com/docs/product-datasheets/srp4020ta.pdf")
+			(description "Bourns SRP4020TA shielded 0.47 uH +/-20%, 14 mOhm max DCR, 8 A thermal current, 12 A saturation at 20% inductance drop (typical ratings).")
 			(fields
 				(field
-					(name "MPN") "XFL4015-471MEC")
+					(name "Part Number") "https://www.mouser.co.uk/en/ProductDetail/Bourns/SRP4020TA-R47M?qs=Ph8%2FHnX6CQyRItGNsosHaw%3D%3D")
 				(field
-					(name "Footprint") "my_footprints:Coilcraft_XFL4015")
+					(name "Manufacturer") "Bourns")
 				(field
-					(name "Datasheet")
-				)
+					(name "MPN") "SRP4020TA-R47M")
 				(field
-					(name "Description")
-				)
+					(name "Footprint") "my_footprints:L_Bourns_SRP4020TA")
+				(field
+					(name "Datasheet") "https://www.bourns.com/docs/product-datasheets/srp4020ta.pdf")
+				(field
+					(name "Description") "Bourns SRP4020TA shielded 0.47 uH +/-20%, 14 mOhm max DCR, 8 A thermal current, 12 A saturation at 20% inductance drop (typical ratings).")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -3560,8 +3558,16 @@
 				(description "Inductor")
 			)
 			(property
+				(name "Part Number")
+				(value "https://www.mouser.co.uk/en/ProductDetail/Bourns/SRP4020TA-R47M?qs=Ph8%2FHnX6CQyRItGNsosHaw%3D%3D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Bourns")
+			)
+			(property
 				(name "MPN")
-				(value "XFL4015-471MEC")
+				(value "SRP4020TA-R47M")
 			)
 			(property
 				(name "Sheetname")
@@ -3605,6 +3611,8 @@
 			(description "33 ohm USB D+ series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -3618,6 +3626,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3665,6 +3677,8 @@
 			(description "33 ohm USB D- series resistor, 0603, 1%; Vishay CRCW060333R0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -3678,6 +3692,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3724,6 +3742,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://lv.mouser.com/en/ProductDetail/Vishay/CRCW0603887KFKEA?qs=sGAEpiMZZMtlubZbdhIBII46FsjIsKWKXaCENJEFh%2FA%3D")
+				(field
 					(name "MPN") "CRCW0603887KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -3738,6 +3758,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://lv.mouser.com/en/ProductDetail/Vishay/CRCW0603887KFKEA?qs=sGAEpiMZZMtlubZbdhIBII46FsjIsKWKXaCENJEFh%2FA%3D")
 			)
 			(property
 				(name "MPN")
@@ -3784,6 +3808,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -3798,6 +3824,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3845,7 +3875,7 @@
 			(description "25.5k; Ellora R5; source section adapted to the agreed power design.")
 			(fields
 				(field
-					(name "Part Number") "CRCW060325K5FKEA")
+					(name "Part Number") "https://cz.mouser.com/en/ProductDetail/Vishay/CRCW060325K5FKEA?qs=zWI4UZgPOoTJfnEY%252BUhCnw%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -3865,7 +3895,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW060325K5FKEA")
+				(value "https://cz.mouser.com/en/ProductDetail/Vishay/CRCW060325K5FKEA?qs=zWI4UZgPOoTJfnEY%252BUhCnw%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -3916,6 +3946,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
+				(field
 					(name "MPN") "CRCW06031K20FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -3930,6 +3962,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -3977,7 +4013,7 @@
 			(description "5.23 kOhm, 0603, 1%, 0.1 W, <=100 ppm/K; TS_BIAS-to-TS resistor for 103AT battery NTC network.")
 			(fields
 				(field
-					(name "Part Number") "CRCW06035K23FKEA")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -3997,7 +4033,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW06035K23FKEA")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -4046,19 +4082,19 @@
 			(ref "R8")
 			(value "30.1k")
 			(footprint "my_footprints:R_0603_1608Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0730K1L")
 			(description "30.1 kOhm, 0603, 1%, 0.1 W, <=100 ppm/K; parallel resistor across 103AT battery NTC, TS to GND.")
 			(fields
 				(field
-					(name "Part Number") "CRCW060330K1FKEA")
+					(name "Part Number") "https://www.mouser.de/de/ProductDetail/YAGEO/RC0603FR-0730K1L?qs=diQw95jMAeNqRPOmLH1lOA%3D%3D")
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "CRCW060330K1FKEA")
+					(name "MPN") "RC0603FR-0730K1L")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0730K1L")
 				(field
 					(name "Description") "30.1 kOhm, 0603, 1%, 0.1 W, <=100 ppm/K; parallel resistor across 103AT battery NTC, TS to GND.")
 			)
@@ -4069,15 +4105,15 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW060330K1FKEA")
+				(value "https://www.mouser.de/de/ProductDetail/YAGEO/RC0603FR-0730K1L?qs=diQw95jMAeNqRPOmLH1lOA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "CRCW060330K1FKEA")
+				(value "RC0603FR-0730K1L")
 			)
 			(property
 				(name "Sheetname")
@@ -4120,6 +4156,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4134,6 +4172,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4180,6 +4222,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4194,6 +4238,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4240,6 +4288,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4254,6 +4304,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4300,6 +4354,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4314,6 +4370,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4360,6 +4420,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4374,6 +4436,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4420,6 +4486,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4434,6 +4502,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4480,6 +4552,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4494,6 +4568,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4541,6 +4619,8 @@
 			(description "10k RAK CS pull-up to switched +3V3_RAK; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4554,6 +4634,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4600,6 +4684,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4614,6 +4700,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4660,6 +4750,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4674,6 +4766,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4720,6 +4816,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4734,6 +4832,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4780,6 +4882,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4794,6 +4898,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4840,6 +4948,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4854,6 +4964,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4900,6 +5014,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
+				(field
 					(name "MPN") "CRCW060333R0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4914,6 +5030,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060333R0FKEA?qs=ZDyrRr7H7mlo1WK7MqD7IA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -4961,6 +5081,8 @@
 			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -4974,6 +5096,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5021,6 +5147,8 @@
 			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5034,6 +5162,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5081,6 +5213,8 @@
 			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5094,6 +5228,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5141,6 +5279,8 @@
 			(description "10k microSD DAT pull-up to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5154,6 +5294,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5201,6 +5345,8 @@
 			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
+				(field
 					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5214,6 +5360,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5261,6 +5411,8 @@
 			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
+				(field
 					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5274,6 +5426,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5320,6 +5476,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5334,6 +5492,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5381,7 +5543,7 @@
 			(description "1.2 kOhm, 0603, +/-1%, 0.1 W; green LED series resistor from +3.3 V, ~1.1 mA through the green die (VF 2.0 V typ; GPIO48 / G_LED_SINK). Same part as R35. Vishay CRCW06031K20FKEA.")
 			(fields
 				(field
-					(name "Part Number") "CRCW06031K00FKEA")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -5401,7 +5563,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW06031K00FKEA")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -5453,7 +5615,7 @@
 			(description "1.2 kOhm, 0603, +/-1%, 0.1 W; red LED series resistor from +3.3 V, ~1.1 mA through the red die (VF 2.0 V typ; GPIO47 / R_LED_SINK). Same part as R34. Vishay CRCW06031K20FKEA.")
 			(fields
 				(field
-					(name "Part Number") "CRCW06031K00FKEA")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -5473,7 +5635,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW06031K00FKEA")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06031K20FKEA?qs=pAReC37xhjXGEGle1f9MAA%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -5525,6 +5687,8 @@
 			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
+				(field
 					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5538,6 +5702,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5585,6 +5753,8 @@
 			(description "5.23k I2C pull-up, 0603, 1%; CRCW06035K23FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
+				(field
 					(name "MPN") "CRCW06035K23FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5598,6 +5768,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Vishay/CRCW06035K23FKEA?qs=%252B%2FWKnY9B7hqqkADs25ImYQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5645,6 +5819,8 @@
 			(description "100k card-detect pull-up to switched +3V3_SD; CRCW0603100KFKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5658,6 +5834,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5704,6 +5884,8 @@
 			(footprint "my_footprints:R_0603_1608Metric")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
+				(field
 					(name "MPN") "CRCW0603100KFKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -5718,6 +5900,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW0603100KFKEA?qs=6dqgS%252BKntICWHMMdIzt5%2FQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -5765,7 +5951,7 @@
 			(description "10 MOhm, 0603, +/-1%, 0.1 W; optional bias resistor across the 32.768 kHz crystal (XTAL_32K_P/N), Espressif: 5 MOhm < R <= 10 MOhm, normally not populated. DNP. Vishay CRCW060310M0FKEA.")
 			(fields
 				(field
-					(name "Part Number") "CRCW060310M0FKEA")
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/71-CRCW0603-10M-E3")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -5785,7 +5971,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW060310M0FKEA")
+				(value "https://www.mouser.pl/pl/ProductDetail/71-CRCW0603-10M-E3")
 			)
 			(property
 				(name "Manufacturer")
@@ -5840,7 +6026,7 @@
 			(description "10 kOhm, 0603, +/-1%, 0.1 W, <=100 ppm/K; optional ACCEL_INT pull-up to +3.3 V; DNP - BMA400 INT1 is push-pull, no external pull-up (low-power notes). Vishay CRCW060310K0FKEA.")
 			(fields
 				(field
-					(name "Part Number") "CRCW060310K0FKEA")
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -5860,7 +6046,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW060310K0FKEA")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -5915,7 +6101,7 @@
 			(description "DNP. Optional extra PM_INT_N pull-up; R33 already pulls up shared TMP117/charger/CC interrupt. Not required for temperature wake.")
 			(fields
 				(field
-					(name "Part Number") "CRCW060310K0FKEA")
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
@@ -5935,7 +6121,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "CRCW060310K0FKEA")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -5990,6 +6176,8 @@
 			(description "10k microSD CMD pull-up on card side of R25 to switched +3V3_SD; CRCW060310K0FKEA.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
+				(field
 					(name "MPN") "CRCW060310K0FKEA")
 				(field
 					(name "Footprint") "my_footprints:R_0603_1608Metric")
@@ -6003,6 +6191,10 @@
 				(lib "my_symbols")
 				(part "R")
 				(description "Resistor, small symbol")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/pl/ProductDetail/Vishay/CRCW060310K0FKEA?qs=pAO1Z172M84BVnhDjtnsoQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6052,7 +6244,7 @@
 				(field
 					(name "Manufacturer") "Panasonic")
 				(field
-					(name "Part Number") "EVP-6AWD40")
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
 				(field
 					(name "MPN") "EVP-6AWD40")
 				(field
@@ -6074,7 +6266,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "EVP-6AWD40")
+				(value "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6117,6 +6309,8 @@
 			(footprint "my_footprints:EVP6AWD40")
 			(fields
 				(field
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
+				(field
 					(name "MPN") "EVP-6AWD40")
 				(field
 					(name "Footprint") "my_footprints:EVP6AWD40")
@@ -6131,6 +6325,10 @@
 				(lib "my_symbols")
 				(part "SW_Push")
 				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Part Number")
+				(value "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6176,6 +6374,8 @@
 			(footprint "my_footprints:EVP6AWD40")
 			(fields
 				(field
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
+				(field
 					(name "MPN") "EVP-6AWD40")
 				(field
 					(name "Footprint") "my_footprints:EVP6AWD40")
@@ -6190,6 +6390,10 @@
 				(lib "my_symbols")
 				(part "SW_Push")
 				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Part Number")
+				(value "https://eu.mouser.com/en/ProductDetail/Panasonic-Industry/EVP-6AWD40?qs=vvQtp7zwQdOJnek20%2FijYg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6239,7 +6443,7 @@
 				(field
 					(name "Manufacturer") "SEMITEC")
 				(field
-					(name "Part Number") "103AT-4-70374")
+					(name "Part Number") "https://www.mouser.pl/pl/ProductDetail/Semitec/103AT-4-70374?qs=wgO0AD0o1vuCg8Z%2FaBXryQ%3D%3D")
 				(field
 					(name "MPN") "103AT-4-70374")
 				(field
@@ -6260,7 +6464,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "103AT-4-70374")
+				(value "https://www.mouser.pl/pl/ProductDetail/Semitec/103AT-4-70374?qs=wgO0AD0o1vuCg8Z%2FaBXryQ%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6302,128 +6506,14 @@
 			)
 		)
 		(comp
-			(ref "TP1")
-			(value "BAT_CELL")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "c36cbef7-c9ed-5f6b-9083-f982c1ad25cb")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP2")
-			(value "VBAT")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "4a206334-b174-5fed-aa1d-f652310305dc")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP3")
 			(value "GND")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
+			(footprint "my_footprints:TestPoint_Pad_D2.0mm")
 			(fields
 				(field
 					(name "MPN") "PCB test pad")
 				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
+					(name "Footprint") "my_footprints:TestPoint_Pad_D2.0mm")
 				(field
 					(name "Datasheet")
 				)
@@ -6473,291 +6563,6 @@
 			)
 		)
 		(comp
-			(ref "TP4")
-			(value "SD_DETECT")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "26a02861-aa92-58ab-82ab-c66ae811b07f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP5")
-			(value "RAK_GPIO8")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "84238059-783b-55e0-9ee9-9380e875e484")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP6")
-			(value "BB_PG")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "0e5bec08-5e1e-5365-ae2b-ac7ecee47d64")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP7")
-			(value "ACCEL_INT")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "e42fbfa4-3df3-5dfb-b4a8-8ded839c7aa1")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP8")
-			(value "TEMP / PM_INT_N")
-			(footprint "my_footprints:TestPoint_Pad_D1.5mm")
-			(fields
-				(field
-					(name "MPN") "PCB test pad")
-				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "PCB test pad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "c1017905-26ef-58b1-a213-a94aa50448e7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "U1")
 			(value "TPD4E05U06DQAR")
 			(footprint "my_footprints:USON-10_2.5x1.0mm_P0.5mm")
@@ -6767,7 +6572,7 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "Part Number") "TPD4E05U06DQAR")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPD4E05U06DQAR?qs=%2FCrDlo5IrVPi4woOvWz0qA%3D%3D")
 				(field
 					(name "MPN") "TPD4E05U06DQAR")
 				(field
@@ -6788,7 +6593,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "TPD4E05U06DQAR")
+				(value "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPD4E05U06DQAR?qs=%2FCrDlo5IrVPi4woOvWz0qA%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6860,6 +6665,8 @@
 			(datasheet "https://www.ti.com/lit/ds/symlink/tusb320.pdf")
 			(fields
 				(field
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TUSB320IRWBR?qs=cGEy3R83DS%252By9vD50OJsMg%3D%3D")
+				(field
 					(name "MPN") "TUSB320IRWBR")
 				(field
 					(name "Footprint") "my_footprints:Texas_X2QFN-12_1.6x1.6mm_P0.4mm")
@@ -6873,6 +6680,10 @@
 				(lib "my_symbols")
 				(part "TUSB320I")
 				(description "USB Type-C Configuration Channel Logic and Port Control, X2QFN-12")
+			)
+			(property
+				(name "Part Number")
+				(value "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TUSB320IRWBR?qs=cGEy3R83DS%252By9vD50OJsMg%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -6951,7 +6762,7 @@
 			(description "TI BQ25628RYKR; single-cell Li-ion switching charger with NVDC power path and ADC; WQFN-HR RYK, 18 pins, 2.5 x 3 mm, no separate central pad. I2C 0x6A; disable host watchdog for sleep operation.")
 			(fields
 				(field
-					(name "Part Number") "BQ25628RYKR")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25628RYKR?qs=rQFj71Wb1eVigTF%2FWekVBQ%3D%3D")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
@@ -6970,7 +6781,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "BQ25628RYKR")
+				(value "https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25628RYKR?qs=rQFj71Wb1eVigTF%2FWekVBQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -7071,6 +6882,8 @@
 			(description "TI TPS638221YBGR low-IQ buck-boost converter, fixed 3.3 V when FB is tied to AGND; YBG 15-ball DSBGA, 2.029 x 1.257 mm, 0.4 mm pitch.")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS638221YBGR?qs=qVxIICNKHAFGuNuY6S%2F00w%3D%3D")
+				(field
 					(name "MPN") "TPS638221YBGR")
 				(field
 					(name "Footprint") "my_footprints:TPS638221_YBG0015_C01")
@@ -7083,6 +6896,10 @@
 				(lib "my_symbols")
 				(part "TPS638221")
 				(description "")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS638221YBGR?qs=qVxIICNKHAFGuNuY6S%2F00w%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -7156,28 +6973,34 @@
 		)
 		(comp
 			(ref "U5")
-			(value "TPS2291L02BYCJR")
-			(footprint "my_footprints:YCJ0004-C02")
+			(value "TPS22916CYFPT")
+			(footprint "my_footprints:TPS22916_YFP0004")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
+			(description "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
 			(fields
 				(field
-					(name "MPN") "TPS2291L02BYCJR")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D")
 				(field
-					(name "Footprint") "my_footprints:YCJ0004-C02")
+					(name "MPN") "TPS22916CYFPT")
 				(field
-					(name "Datasheet")
-				)
+					(name "Footprint") "my_footprints:TPS22916_YFP0004")
 				(field
-					(name "Description")
-				)
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
+				(field
+					(name "Description") "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
 			)
 			(libsource
 				(lib "my_symbols")
-				(part "TPS2291L02")
-				(description "2 A active-high load switch, DSBGA-4 (YCJ)")
+				(part "TPS22916")
+				(description "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D")
 			)
 			(property
 				(name "MPN")
-				(value "TPS2291L02BYCJR")
+				(value "TPS22916CYFPT")
 			)
 			(property
 				(name "Sheetname")
@@ -7214,28 +7037,34 @@
 		)
 		(comp
 			(ref "U6")
-			(value "TPS2291L02BYCJR")
-			(footprint "my_footprints:YCJ0004-C02")
+			(value "TPS22916CYFPT")
+			(footprint "my_footprints:TPS22916_YFP0004")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
+			(description "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
 			(fields
 				(field
-					(name "MPN") "TPS2291L02BYCJR")
+					(name "Part Number") "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D")
 				(field
-					(name "Footprint") "my_footprints:YCJ0004-C02")
+					(name "MPN") "TPS22916CYFPT")
 				(field
-					(name "Datasheet")
-				)
+					(name "Footprint") "my_footprints:TPS22916_YFP0004")
 				(field
-					(name "Description")
-				)
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
+				(field
+					(name "Description") "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
 			)
 			(libsource
 				(lib "my_symbols")
-				(part "TPS2291L02")
-				(description "2 A active-high load switch, DSBGA-4 (YCJ)")
+				(part "TPS22916")
+				(description "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPS22916CYFPT?qs=EU6FO9ffTwetwJySUwM3PA%3D%3D")
 			)
 			(property
 				(name "MPN")
-				(value "TPS2291L02BYCJR")
+				(value "TPS22916CYFPT")
 			)
 			(property
 				(name "Sheetname")
@@ -7277,6 +7106,8 @@
 			(datasheet "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 			(fields
 				(field
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1U-N16R8?qs=Li%252BoUPsLEns6V0Pr5KRJtw%3D%3D")
+				(field
 					(name "MPN") "ESP32-S3-WROOM-1U-N16R8")
 				(field
 					(name "Footprint") "my_footprints:ESP32-S3-WROOM-1U")
@@ -7290,6 +7121,10 @@
 				(lib "my_symbols")
 				(part "ESP32_S3_1U")
 				(description "ESP32-S3 module with external antenna connector, 16MB flash and 8MB octal PSRAM")
+			)
+			(property
+				(name "Part Number")
+				(value "https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1U-N16R8?qs=Li%252BoUPsLEns6V0Pr5KRJtw%3D%3D")
 			)
 			(property
 				(name "MPN")
@@ -7448,88 +7283,6 @@
 			)
 		)
 		(comp
-			(ref "U8")
-			(value "TS5A23166DCUR")
-			(footprint "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-			(datasheet "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-			(fields
-				(field
-					(name "MPN") "TS5A23166DCUR")
-				(field
-					(name "Part Number") "TS5A23166DCUR")
-				(field
-					(name "Manufacturer") "Texas Instruments")
-				(field
-					(name "Footprint") "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TS5A23166")
-				(description "Dual active-high SPST switch; DCU pin compatible; 3.3V GPS I2C/SPI isolation")
-			)
-			(property
-				(name "MPN")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Part Number")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Texas Instruments")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7156aeeb-3cec-59cc-8155-7bbd986ad1ea")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "U9")
 			(value "TMP117AIDRVR")
 			(footprint "my_footprints:TMP117_WSON-6-1EP_2x2mm_P0.65mm_EP_NoPaste")
@@ -7537,7 +7290,7 @@
 			(description "TMP117 digital temperature sensor, WSON-6 (DRV). Thermal pad is not connected to device GND: per TI layout note it is left unsoldered on a rigid PCB (footprint has EP copper, no paste, no net).")
 			(fields
 				(field
-					(name "Part Number") "TMP117AIDRVR")
+					(name "Part Number") "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TMP117AIDRVR?qs=sGAEpiMZZMusbZ2pNxAMx5DVQMcE%2FhcbdQ1elq9NvNrGcoZjjdwN5A%3D%3D")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
@@ -7556,7 +7309,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "TMP117AIDRVR")
+				(value "https://eu.mouser.com/en/ProductDetail/Texas-Instruments/TMP117AIDRVR?qs=sGAEpiMZZMusbZ2pNxAMx5DVQMcE%2FhcbdQ1elq9NvNrGcoZjjdwN5A%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -7623,7 +7376,7 @@
 			(datasheet "BMA400")
 			(fields
 				(field
-					(name "Part Number") "BMA400")
+					(name "Part Number") "https://eu.mouser.com/ProductDetail/Bosch-Sensortec/BMA400?qs=f9yNj16SXrKBoguHUc32eQ%3D%3D")
 				(field
 					(name "Manufacturer") "Bosch Sensortec")
 				(field
@@ -7643,7 +7396,7 @@
 			)
 			(property
 				(name "Part Number")
-				(value "BMA400")
+				(value "https://eu.mouser.com/ProductDetail/Bosch-Sensortec/BMA400?qs=f9yNj16SXrKBoguHUc32eQ%3D%3D")
 			)
 			(property
 				(name "Manufacturer")
@@ -7719,188 +7472,24 @@
 			)
 		)
 		(comp
-			(ref "U11")
-			(value "TS5A23166DCUR")
-			(footprint "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-			(datasheet "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-			(fields
-				(field
-					(name "MPN") "TS5A23166DCUR")
-				(field
-					(name "Part Number") "TS5A23166DCUR")
-				(field
-					(name "Manufacturer") "Texas Instruments")
-				(field
-					(name "Footprint") "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TS5A23166")
-				(description "Dual active-high SPST switch; DCU pin compatible; 3.3V GPS I2C/SPI isolation")
-			)
-			(property
-				(name "MPN")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Part Number")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Texas Instruments")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "dffb0390-ba29-5b66-a04c-f6a2da12648a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U12")
-			(value "TS5A23166DCUR")
-			(footprint "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-			(datasheet "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-			(fields
-				(field
-					(name "MPN") "TS5A23166DCUR")
-				(field
-					(name "Part Number") "TS5A23166DCUR")
-				(field
-					(name "Manufacturer") "Texas Instruments")
-				(field
-					(name "Footprint") "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "my_symbols")
-				(part "TS5A23166")
-				(description "Dual active-high SPST switch; DCU pin compatible; 3.3V GPS I2C/SPI isolation")
-			)
-			(property
-				(name "MPN")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Part Number")
-				(value "TS5A23166DCUR")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Texas Instruments")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "ellora.kicad_sch")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "99c7da33-cf0e-590f-8a08-d3bce29d8471")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "X1")
 			(value "32.768kHz")
 			(footprint "my_footprints:XTAL_FC-135_EPS")
-			(datasheet "https://eu.mouser.com/en/ProductDetail/Epson-Timing/FC-135-327680KA-A5?qs=f9yNj16SXrJ7J65t%252BHv0JQ%3D%3D&utm_id=24220444732&utm_source=google&utm_medium=cpc&utm_marketing_tactic=emeacorp&gad_source=1&gad_campaignid=24220444732&gbraid=0AAAAADn_wf2sItBDJUiKAyGM70U8ytmv6&gclid=CjwKCAjwuobXBhBXEiwAYUaIleizmoQbbAHy2aEIBNqzrjl2KbB5bWXrIeKuNVtjh-FGcakO3NVjLBoCHl0QAvD_BwE")
-			(description "Epson FC-135 32.768 kHz tuning-fork crystal, 3.2 x 1.5 mm, CL = 12.5 pF, +/-20 ppm, ESR <= 70 kOhm (Espressif limit 70 kOhm). Order code must be the 12.5 pF / 20 ppm variant (FC-135R with ESR <= 50 kOhm is a drop-in with more margin).")
+			(datasheet "https://download.epsondevice.com/td/pdf/app/FC-135R_en.pdf")
+			(description "Epson FC-135R 32.768 kHz crystal, 3.2 x 1.5 mm, 12.5 pF load, +/-20 ppm initial tolerance and 50 kOhm maximum ESR.")
 			(fields
 				(field
 					(name "Manufacturer") "Epson")
 				(field
-					(name "Part Number") "FC-135 32.7680KA-A5")
+					(name "Part Number") "https://www.mouser.com/en/ProductDetail/Epson-Timing/FC-135R-32.7680KA-A0?qs=f9yNj16SXrJRNSRyvSQAPQ%3D%3D")
 				(field
-					(name "MPN") "FC-135 32.7680KA-A5")
+					(name "MPN") "FC-135R 32.7680KA-A0")
 				(field
 					(name "Footprint") "my_footprints:XTAL_FC-135_EPS")
 				(field
-					(name "Datasheet") "https://eu.mouser.com/en/ProductDetail/Epson-Timing/FC-135-327680KA-A5?qs=f9yNj16SXrJ7J65t%252BHv0JQ%3D%3D&utm_id=24220444732&utm_source=google&utm_medium=cpc&utm_marketing_tactic=emeacorp&gad_source=1&gad_campaignid=24220444732&gbraid=0AAAAADn_wf2sItBDJUiKAyGM70U8ytmv6&gclid=CjwKCAjwuobXBhBXEiwAYUaIleizmoQbbAHy2aEIBNqzrjl2KbB5bWXrIeKuNVtjh-FGcakO3NVjLBoCHl0QAvD_BwE")
+					(name "Datasheet") "https://download.epsondevice.com/td/pdf/app/FC-135R_en.pdf")
 				(field
-					(name "Description") "Epson FC-135 32.768 kHz tuning-fork crystal, 3.2 x 1.5 mm, CL = 12.5 pF, +/-20 ppm, ESR <= 70 kOhm (Espressif limit 70 kOhm). Order code must be the 12.5 pF / 20 ppm variant (FC-135R with ESR <= 50 kOhm is a drop-in with more margin).")
+					(name "Description") "Epson FC-135R 32.768 kHz crystal, 3.2 x 1.5 mm, 12.5 pF load, +/-20 ppm initial tolerance and 50 kOhm maximum ESR.")
 			)
 			(libsource
 				(lib "my_symbols")
@@ -7913,11 +7502,11 @@
 			)
 			(property
 				(name "Part Number")
-				(value "FC-135 32.7680KA-A5")
+				(value "https://www.mouser.com/en/ProductDetail/Epson-Timing/FC-135R-32.7680KA-A0?qs=f9yNj16SXrJRNSRyvSQAPQ%3D%3D")
 			)
 			(property
 				(name "MPN")
-				(value "FC-135 32.7680KA-A5")
+				(value "FC-135R 32.7680KA-A0")
 			)
 			(property
 				(name "Sheetname")
@@ -8004,8 +7593,7 @@
 				(field
 					(name "Value") "SolderJumper_2_Open")
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -8376,8 +7964,7 @@
 				(field
 					(name "Value") "SolderJumper_2_Open")
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -9184,22 +8771,22 @@
 		(libpart
 			(lib "my_symbols")
 			(part "Measure_Link")
-			(description "Solder Jumper, 2-pole, closed/bridged")
+			(description "Solder Jumper, 2-pole, open")
 			(footprints
-				(fp "SolderJumper*Bridged*")
+				(fp "SolderJumper*Open*")
 			)
 			(fields
 				(field
 					(name "Reference") "JP")
 				(field
-					(name "Value") "SolderJumper_2_Bridged")
+					(name "Value") "SolderJumper_2_Open")
 				(field
-					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm")
+					(name "Footprint") "my_footprints:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Solder Jumper, 2-pole, closed/bridged")
+					(name "Description") "Solder Jumper, 2-pole, open")
 			)
 			(pins
 				(pin
@@ -9618,20 +9205,20 @@
 		)
 		(libpart
 			(lib "my_symbols")
-			(part "TPS2291L02")
-			(description "2 A active-high load switch, DSBGA-4 (YCJ)")
-			(docs "https://www.ti.com/lit/ds/symlink/tps2291l02.pdf")
+			(part "TPS22916")
+			(description "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
+			(docs "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
 			(fields
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "TPS2291L02BYCJR")
+					(name "Value") "TPS22916CYFPT")
 				(field
-					(name "Footprint") "my_footprints:YCJ0004-C02")
+					(name "Footprint") "my_footprints:TPS22916_YFP0004")
 				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps2291l02.pdf")
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps22916.pdf")
 				(field
-					(name "Description") "2 A active-high load switch, DSBGA-4 (YCJ)")
+					(name "Description") "2 A active-high slow-turn-on load switch with output discharge, DSBGA-4 (YFP)")
 			)
 			(pins
 				(pin
@@ -9651,7 +9238,7 @@
 				)
 				(pin
 					(num "B2")
-					(name "EN")
+					(name "ON")
 					(type "input")
 				)
 			)
@@ -9753,66 +9340,6 @@
 		)
 		(libpart
 			(lib "my_symbols")
-			(part "TS5A23166")
-			(description "Dual active-high SPST switch; DCU pin compatible; 3.3V GPS I2C/SPI isolation")
-			(docs "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "TS5A23166DCUR")
-				(field
-					(name "Footprint") "my_footprints:VSSOP-8_2.3x2mm_P0.5mm")
-				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/ts5a23166.pdf")
-				(field
-					(name "Description") "Dual active-high SPST switch; DCU pin compatible; 3.3V GPS I2C/SPI isolation")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "NO1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "COM1")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "IN2")
-					(type "input")
-				)
-				(pin
-					(num "4")
-					(name "GND")
-					(type "power_in")
-				)
-				(pin
-					(num "5")
-					(name "NO2")
-					(type "passive")
-				)
-				(pin
-					(num "6")
-					(name "COM2")
-					(type "passive")
-				)
-				(pin
-					(num "7")
-					(name "IN1")
-					(type "input")
-				)
-				(pin
-					(num "8")
-					(name "V+")
-					(type "power_in")
-				)
-			)
-		)
-		(libpart
-			(lib "my_symbols")
 			(part "TUSB320I")
 			(description "USB Type-C Configuration Channel Logic and Port Control, X2QFN-12")
 			(docs "http://www.ti.com/lit/ds/symlink/tusb320.pdf")
@@ -9908,7 +9435,7 @@
 				(field
 					(name "Value") "TestPoint")
 				(field
-					(name "Footprint") "my_footprints:TestPoint_Pad_D1.5mm")
+					(name "Footprint") "my_footprints:TestPoint_Pad_D2.0mm")
 				(field
 					(name "Datasheet")
 				)
@@ -10019,21 +9546,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C21")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C28")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C29")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J5")
 				(pin "2")
 				(pinfunction "Pin_2_2")
@@ -10119,18 +9631,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U11")
-				(pin "8")
-				(pinfunction "V+_8")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U12")
-				(pin "8")
-				(pinfunction "V+_8")
-				(pintype "power_in")
-			)
-			(node
 				(ref "U2")
 				(pin "12")
 				(pinfunction "VDD_12")
@@ -10146,12 +9646,6 @@
 				(ref "U6")
 				(pin "A2")
 				(pinfunction "VIN_A2")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U8")
-				(pin "8")
-				(pinfunction "V+_8")
 				(pintype "power_in")
 			)
 		)
@@ -10463,12 +9957,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP7")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U10")
 				(pin "5")
 				(pinfunction "INT1_5")
@@ -10483,6 +9971,23 @@
 		)
 		(net
 			(code "11")
+			(name "/BAT_CELL")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "1")
+				(pinfunction "+_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
 			(name "/BAT_TS")
 			(class "Default")
 			(node
@@ -10508,7 +10013,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "/BB_L1")
 			(class "Default")
 			(node
@@ -10531,7 +10036,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "/BB_L2")
 			(class "Default")
 			(node
@@ -10554,18 +10059,12 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "/BB_PG")
 			(class "Default")
 			(node
 				(ref "R39")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP6")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -10576,7 +10075,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "/CC1")
 			(class "Default")
 			(node
@@ -10593,7 +10092,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "/CC2")
 			(class "Default")
 			(node
@@ -10610,7 +10109,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "/CC_EN_N")
 			(class "Default")
 			(node
@@ -10632,7 +10131,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "/CC_VBUS_DET")
 			(class "Default")
 			(node
@@ -10648,7 +10147,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "/CHG_BTST")
 			(class "Default")
 			(node
@@ -10664,7 +10163,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/CHG_ILIM")
 			(class "Default")
 			(node
@@ -10685,7 +10184,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/CHG_PMID")
 			(class "Default")
 			(node
@@ -10706,7 +10205,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "/CHG_REGN")
 			(class "Default")
 			(node
@@ -10722,7 +10221,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "/CHG_SW")
 			(class "Default")
 			(node
@@ -10744,7 +10243,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "/ESP_BOOT")
 			(class "Default")
 			(node
@@ -10771,7 +10270,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "/ESP_EN")
 			(class "Default")
 			(node
@@ -10803,7 +10302,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "/GPS_HOST_RX")
 			(class "Default")
 			(node
@@ -10820,7 +10319,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "/GPS_HOST_TX")
 			(class "Default")
 			(node
@@ -10837,7 +10336,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "/GPS_PPS")
 			(class "Default")
 			(node
@@ -10854,7 +10353,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "/GPS_RESET_N")
 			(class "Default")
 			(node
@@ -10876,7 +10375,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "/GPS_SCL")
 			(class "Default")
 			(node
@@ -10891,14 +10390,14 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U8")
-				(pin "6")
-				(pinfunction "COM2_6")
-				(pintype "passive")
+				(ref "U7")
+				(pin "17")
+				(pinfunction "IO9_17")
+				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/GPS_SDA")
 			(class "Default")
 			(node
@@ -10913,14 +10412,14 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U8")
-				(pin "2")
-				(pinfunction "COM1_2")
-				(pintype "passive")
+				(ref "U7")
+				(pin "12")
+				(pinfunction "IO8_12")
+				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/GPS_STANDBY_N")
 			(class "Default")
 			(node
@@ -10942,7 +10441,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "/I2C_SCL")
 			(class "Default")
 			(node
@@ -10981,12 +10480,6 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "U8")
-				(pin "5")
-				(pinfunction "NO2_5")
-				(pintype "passive")
-			)
-			(node
 				(ref "U9")
 				(pin "1")
 				(pinfunction "SCL_1")
@@ -10994,7 +10487,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "/I2C_SDA")
 			(class "Default")
 			(node
@@ -11033,12 +10526,6 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "U8")
-				(pin "1")
-				(pinfunction "NO1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U9")
 				(pin "6")
 				(pinfunction "SDA_6")
@@ -11046,7 +10533,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "/ILIM_RC")
 			(class "Default")
 			(node
@@ -11061,7 +10548,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "/LED_GREEN")
 			(class "Default")
 			(node
@@ -11078,7 +10565,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "/LED_GREEN_A")
 			(class "Default")
 			(node
@@ -11094,7 +10581,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "/LED_RED")
 			(class "Default")
 			(node
@@ -11111,7 +10598,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "/LED_RED_A")
 			(class "Default")
 			(node
@@ -11127,7 +10614,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "/PM_INT_N")
 			(class "Default")
 			(node
@@ -11138,12 +10625,6 @@
 			(node
 				(ref "R42")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP8")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -11172,7 +10653,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "/QON_N")
 			(class "Default")
 			(node
@@ -11189,7 +10670,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "/RAK_CS_CARD")
 			(class "Default")
 			(node
@@ -11210,29 +10691,12 @@
 			)
 		)
 		(net
-			(code "43")
-			(name "/RAK_CS_ISO")
-			(class "Default")
-			(node
-				(ref "R19")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U12")
-				(pin "2")
-				(pinfunction "COM1_2")
-				(pintype "passive")
-			)
-		)
-		(net
 			(code "44")
 			(name "/RAK_CS_N")
 			(class "Default")
 			(node
-				(ref "U12")
+				(ref "R19")
 				(pin "1")
-				(pinfunction "NO1_1")
 				(pintype "passive")
 			)
 			(node
@@ -11252,79 +10716,26 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U11")
-				(pin "3")
-				(pinfunction "IN2_3")
-				(pintype "input")
-			)
-			(node
-				(ref "U11")
-				(pin "7")
-				(pinfunction "IN1_7")
-				(pintype "input")
-			)
-			(node
-				(ref "U12")
-				(pin "3")
-				(pinfunction "IN2_3")
-				(pintype "input")
-			)
-			(node
-				(ref "U12")
-				(pin "7")
-				(pinfunction "IN1_7")
-				(pintype "input")
-			)
-			(node
 				(ref "U5")
 				(pin "B2")
-				(pinfunction "EN_B2")
+				(pinfunction "ON_B2")
 				(pintype "input")
 			)
 			(node
 				(ref "U7")
-				(pin "12")
-				(pinfunction "IO8_12")
+				(pin "26")
+				(pinfunction "IO45_26")
 				(pintype "bidirectional")
-			)
-			(node
-				(ref "U8")
-				(pin "3")
-				(pinfunction "IN2_3")
-				(pintype "input")
-			)
-			(node
-				(ref "U8")
-				(pin "7")
-				(pinfunction "IN1_7")
-				(pintype "input")
 			)
 		)
 		(net
 			(code "46")
-			(name "/RAK_GPIO8")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "28")
-				(pinfunction "SX1303_GPIO8_28")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP5")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "47")
 			(name "/RAK_MISO")
 			(class "Default")
 			(node
-				(ref "U12")
-				(pin "5")
-				(pinfunction "NO2_5")
+				(ref "J3")
+				(pin "47")
+				(pinfunction "SPI_MISO_47")
 				(pintype "passive")
 			)
 			(node
@@ -11335,30 +10746,12 @@
 			)
 		)
 		(net
-			(code "48")
-			(name "/RAK_MISO_CARD")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "47")
-				(pinfunction "SPI_MISO_47")
-				(pintype "passive")
-			)
-			(node
-				(ref "U12")
-				(pin "6")
-				(pinfunction "COM2_6")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "49")
+			(code "47")
 			(name "/RAK_MOSI")
 			(class "Default")
 			(node
-				(ref "U11")
-				(pin "5")
-				(pinfunction "NO2_5")
+				(ref "R18")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -11369,7 +10762,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "48")
 			(name "/RAK_MOSI_CARD")
 			(class "Default")
 			(node
@@ -11385,23 +10778,7 @@
 			)
 		)
 		(net
-			(code "51")
-			(name "/RAK_MOSI_ISO")
-			(class "Default")
-			(node
-				(ref "R18")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U11")
-				(pin "6")
-				(pinfunction "COM2_6")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "52")
+			(code "49")
 			(name "/RAK_RESET")
 			(class "Default")
 			(node
@@ -11423,13 +10800,12 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "50")
 			(name "/RAK_SCK")
 			(class "Default")
 			(node
-				(ref "U11")
+				(ref "R17")
 				(pin "1")
-				(pinfunction "NO1_1")
 				(pintype "passive")
 			)
 			(node
@@ -11440,7 +10816,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "51")
 			(name "/RAK_SCK_CARD")
 			(class "Default")
 			(node
@@ -11456,23 +10832,7 @@
 			)
 		)
 		(net
-			(code "55")
-			(name "/RAK_SCK_ISO")
-			(class "Default")
-			(node
-				(ref "R17")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U11")
-				(pin "2")
-				(pinfunction "COM1_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "56")
+			(code "52")
 			(name "/SD_CS_CARD")
 			(class "Default")
 			(node
@@ -11493,7 +10853,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "53")
 			(name "/SD_CS_N")
 			(class "Default")
 			(node
@@ -11509,7 +10869,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "54")
 			(name "/SD_DAT1")
 			(class "Default")
 			(node
@@ -11525,7 +10885,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "55")
 			(name "/SD_DAT2")
 			(class "Default")
 			(node
@@ -11541,7 +10901,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "56")
 			(name "/SD_DETECT")
 			(class "Default")
 			(node
@@ -11555,15 +10915,9 @@
 				(pin "2")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP4")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
-			(code "61")
+			(code "57")
 			(name "/SD_EN")
 			(class "Default")
 			(node
@@ -11574,18 +10928,18 @@
 			(node
 				(ref "U6")
 				(pin "B2")
-				(pinfunction "EN_B2")
+				(pinfunction "ON_B2")
 				(pintype "input")
 			)
 			(node
 				(ref "U7")
-				(pin "17")
-				(pinfunction "IO9_17")
+				(pin "16")
+				(pinfunction "IO46_16")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "62")
+			(code "58")
 			(name "/SD_MISO")
 			(class "Default")
 			(node
@@ -11607,7 +10961,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "59")
 			(name "/SD_MOSI")
 			(class "Default")
 			(node
@@ -11623,7 +10977,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "60")
 			(name "/SD_MOSI_CARD")
 			(class "Default")
 			(node
@@ -11644,7 +10998,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "61")
 			(name "/SD_SCK")
 			(class "Default")
 			(node
@@ -11660,7 +11014,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "62")
 			(name "/SD_SCK_CARD")
 			(class "Default")
 			(node
@@ -11676,7 +11030,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "63")
 			(name "/TS_BIAS")
 			(class "Default")
 			(node
@@ -11692,7 +11046,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "64")
 			(name "/UART_RX")
 			(class "Default")
 			(node
@@ -11708,7 +11062,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "65")
 			(name "/UART_TX")
 			(class "Default")
 			(node
@@ -11724,7 +11078,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "66")
 			(name "/USB_D+")
 			(class "Default")
 			(node
@@ -11746,19 +11100,19 @@
 			)
 			(node
 				(ref "U1")
-				(pin "5")
-				(pinfunction "D2-_5")
+				(pin "2")
+				(pinfunction "D1-_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "6")
-				(pinfunction "NC_6")
+				(pin "9")
+				(pinfunction "NC_9")
 				(pintype "free")
 			)
 		)
 		(net
-			(code "71")
+			(code "67")
 			(name "/USB_D-")
 			(class "Default")
 			(node
@@ -11780,19 +11134,19 @@
 			)
 			(node
 				(ref "U1")
-				(pin "4")
-				(pinfunction "D2+_4")
+				(pin "1")
+				(pinfunction "D1+_1")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "7")
-				(pinfunction "NC_7")
+				(pin "10")
+				(pinfunction "NC_10")
 				(pintype "free")
 			)
 		)
 		(net
-			(code "72")
+			(code "68")
 			(name "/USB_D_MCU+")
 			(class "Default")
 			(node
@@ -11808,7 +11162,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "69")
 			(name "/USB_D_MCU-")
 			(class "Default")
 			(node
@@ -11824,7 +11178,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "70")
 			(name "/XTAL32_N")
 			(class "Default")
 			(node
@@ -11851,7 +11205,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "71")
 			(name "/XTAL32_P")
 			(class "Default")
 			(node
@@ -11878,30 +11232,7 @@
 			)
 		)
 		(net
-			(code "76")
-			(name "BAT_CELL")
-			(class "Default")
-			(node
-				(ref "BT1")
-				(pin "1")
-				(pinfunction "+_1")
-				(pintype "power_out")
-			)
-			(node
-				(ref "JP1")
-				(pin "2")
-				(pinfunction "B_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP1")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "77")
+			(code "72")
 			(name "GND")
 			(class "Default")
 			(node
@@ -11971,11 +11302,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C21")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C22")
 				(pin "2")
 				(pintype "passive")
@@ -12003,16 +11329,6 @@
 			(node
 				(ref "C27")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C28")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C29")
-				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -12308,18 +11624,6 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "U11")
-				(pin "4")
-				(pinfunction "GND_4")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U12")
-				(pin "4")
-				(pinfunction "GND_4")
-				(pintype "power_in")
-			)
-			(node
 				(ref "U2")
 				(pin "10")
 				(pinfunction "GND_10")
@@ -12410,12 +11714,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U8")
-				(pin "4")
-				(pinfunction "GND_4")
-				(pintype "power_in")
-			)
-			(node
 				(ref "U9")
 				(pin "2")
 				(pinfunction "GND_2")
@@ -12429,7 +11727,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "73")
 			(name "SYS")
 			(class "Default")
 			(node
@@ -12479,7 +11777,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "74")
 			(name "VBAT")
 			(class "Default")
 			(node
@@ -12494,12 +11792,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U3")
 				(pin "8")
 				(pinfunction "BAT_8")
@@ -12507,7 +11799,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "75")
 			(name "VBUS")
 			(class "Default")
 			(node
@@ -12546,14 +11838,14 @@
 			)
 			(node
 				(ref "U1")
-				(pin "1")
-				(pinfunction "D1+_1")
+				(pin "5")
+				(pinfunction "D2-_5")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "10")
-				(pinfunction "NC_10")
+				(pin "6")
+				(pinfunction "NC_6")
 				(pintype "free")
 			)
 			(node
@@ -12564,7 +11856,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "76")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -12575,7 +11867,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "77")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -12586,7 +11878,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "78")
 			(name "unconnected-(J3-RESERVED_1-Pad1)")
 			(class "Default")
 			(node
@@ -12597,7 +11889,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "79")
 			(name "unconnected-(J3-RESERVED_3-Pad3)")
 			(class "Default")
 			(node
@@ -12608,7 +11900,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "80")
 			(name "unconnected-(J3-RESERVED_5-Pad5)")
 			(class "Default")
 			(node
@@ -12619,7 +11911,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "81")
 			(name "unconnected-(J3-RESERVED_6-Pad6)")
 			(class "Default")
 			(node
@@ -12630,7 +11922,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "82")
 			(name "unconnected-(J3-RESERVED_7-Pad7)")
 			(class "Default")
 			(node
@@ -12641,7 +11933,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "83")
 			(name "unconnected-(J3-RESERVED_8-Pad8)")
 			(class "Default")
 			(node
@@ -12652,7 +11944,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "84")
 			(name "unconnected-(J3-RESERVED_10-Pad10)")
 			(class "Default")
 			(node
@@ -12663,7 +11955,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "85")
 			(name "unconnected-(J3-RESERVED_11-Pad11)")
 			(class "Default")
 			(node
@@ -12674,7 +11966,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "86")
 			(name "unconnected-(J3-RESERVED_12-Pad12)")
 			(class "Default")
 			(node
@@ -12685,7 +11977,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "87")
 			(name "unconnected-(J3-RESERVED_13-Pad13)")
 			(class "Default")
 			(node
@@ -12696,7 +11988,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "88")
 			(name "unconnected-(J3-RESERVED_14-Pad14)")
 			(class "Default")
 			(node
@@ -12707,7 +11999,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "89")
 			(name "unconnected-(J3-RESERVED_16-Pad16)")
 			(class "Default")
 			(node
@@ -12718,7 +12010,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "90")
 			(name "unconnected-(J3-RESERVED_17-Pad17)")
 			(class "Default")
 			(node
@@ -12729,7 +12021,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "91")
 			(name "unconnected-(J3-RESERVED_20-Pad20)")
 			(class "Default")
 			(node
@@ -12740,7 +12032,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "92")
 			(name "unconnected-(J3-RESERVED_36-Pad36)")
 			(class "Default")
 			(node
@@ -12751,7 +12043,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "93")
 			(name "unconnected-(J3-RESERVED_38-Pad38)")
 			(class "Default")
 			(node
@@ -12762,7 +12054,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "94")
 			(name "unconnected-(J3-RESERVED_42-Pad42)")
 			(class "Default")
 			(node
@@ -12773,7 +12065,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "95")
 			(name "unconnected-(J3-RESERVED_44-Pad44)")
 			(class "Default")
 			(node
@@ -12784,7 +12076,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "96")
 			(name "unconnected-(J3-RESERVED_46-Pad46)")
 			(class "Default")
 			(node
@@ -12795,7 +12087,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "97")
 			(name "unconnected-(J3-RESERVED_48-Pad48)")
 			(class "Default")
 			(node
@@ -12806,29 +12098,40 @@
 			)
 		)
 		(net
-			(code "103")
-			(name "unconnected-(U1-D1--Pad2)")
+			(code "98")
+			(name "unconnected-(J3-SX1303_GPIO8-Pad28)")
 			(class "Default")
 			(node
-				(ref "U1")
-				(pin "2")
-				(pinfunction "D1-_2")
+				(ref "J3")
+				(pin "28")
+				(pinfunction "SX1303_GPIO8_28")
 				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "104")
-			(name "unconnected-(U1-NC-Pad9)")
+			(code "99")
+			(name "unconnected-(U1-D2+-Pad4)")
 			(class "Default")
 			(node
 				(ref "U1")
-				(pin "9")
-				(pinfunction "NC_9")
+				(pin "4")
+				(pinfunction "D2+_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(U1-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "NC_7")
 				(pintype "free+no_connect")
 			)
 		)
 		(net
-			(code "105")
+			(code "101")
 			(name "unconnected-(U2-ID-Pad9)")
 			(class "Default")
 			(node
@@ -12839,7 +12142,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "102")
 			(name "unconnected-(U3-PMID_GD-Pad3)")
 			(class "Default")
 			(node
@@ -12850,7 +12153,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "103")
 			(name "unconnected-(U3-STAT-Pad10)")
 			(class "Default")
 			(node
@@ -12861,7 +12164,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "104")
 			(name "unconnected-(U7-IO3-Pad15)")
 			(class "Default")
 			(node
@@ -12872,7 +12175,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "105")
 			(name "unconnected-(U7-IO35-Pad28)")
 			(class "Default")
 			(node
@@ -12883,7 +12186,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "106")
 			(name "unconnected-(U7-IO36-Pad29)")
 			(class "Default")
 			(node
@@ -12894,7 +12197,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "107")
 			(name "unconnected-(U7-IO37-Pad30)")
 			(class "Default")
 			(node
@@ -12905,29 +12208,7 @@
 			)
 		)
 		(net
-			(code "112")
-			(name "unconnected-(U7-IO45-Pad26)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "26")
-				(pinfunction "IO45_26")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "113")
-			(name "unconnected-(U7-IO46-Pad16)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "16")
-				(pinfunction "IO46_16")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "114")
+			(code "108")
 			(name "unconnected-(U9-NC-Pad7)")
 			(class "Default")
 			(node
@@ -12938,7 +12219,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "109")
 			(name "unconnected-(U10-INT2-Pad6)")
 			(class "Default")
 			(node
@@ -12949,7 +12230,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "110")
 			(name "unconnected-(U10-NC-Pad4)")
 			(class "Default")
 			(node
@@ -12960,7 +12241,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "111")
 			(name "unconnected-(U10-NC-Pad11)")
 			(class "Default")
 			(node
