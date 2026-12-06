@@ -305,6 +305,336 @@ poses no onboard-antenna shadowing. The back side is now completely
 component-free. DRC stayed at 62 violations with zero new finding
 signatures; unrouted 319 and parity 0 unchanged.
 
+A0 routing rollback and manual re-placement (2026-12-05, manual): all routing
+was rolled back to zero segments, zones and tracks. Big elements were
+re-placed by hand: the locked RAK assembly moved to the top - J3 at
+(102.5, 56.79) and H1 at (102.5, 109.39), both at 180 degrees, card field
+drawn on Dwgs.User spanning x 87.5-117.5, y 56.79-107.74 - U7 to
+(93.985, 128.51) at 180 degrees, J4 to (88.88, 94.96) at -90 under the card,
+J1 unchanged at (110, 141.325) with U1 beside it at (108.73, 135.215) at 90
+degrees. All other footprints remain in the east staging area (x 145-250).
+
+A0 pass-3 placement (2026-12-05, candidate `candidates/placement-a0-r5`,
+promoted): the battery assembly moved to the west side of the board on the
+front, translated rigidly by (-42, 0) - BT1 to (89, 95) at 90 degrees and
+TH1 to (85.16, 127.21) at -90 degrees, both still F.Cu and locked, the
+elbrewtor-relative offset preserved (not mirrored), so the thermistor bond
+geometry is unchanged. The holder spans x 78.5-99.5, y 56.5-133.5: the same
+14 mm center-to-edge and 3.5 mm edge distances it had on the east, and still
+exactly vertically centered. Its three NPTH boss holes are now (81, 67.38),
+(81, 131.13) and (97, 122.62) mm; front-side copper must clear them. The
+holder now overlaps the locked RAK card field, J4, U7 and H1 by design until
+their next re-placement: DRC went 67 to 108 violations, 41 added, zero
+removed, and every added finding touches BT1 or TH1 (courtyard overlaps,
+pad-on-pad shorting, mask bridges, the J4 keepout and silk items). The
+unrouted count moved 319 to 318 only because BT1's GND tab now overlaps
+J3's MP2 GND pad and ratsnests as connected - an artifact of the same
+temporary overlap, not a connectivity change. The four M3 holes moved 1 mm
+toward both adjacent edges - H2 (140.25, 49.75), H3 (140.25, 140.25),
+H4 (79.75, 140.25), H5 (79.75, 49.75) - so each now sits 4.75 mm from both
+edges; the corner fillets were rebuilt concentric with the holes at
+r = 4.75 mm, keeping the tangent-to-edges scheme. Remaining clearances:
+drill-to-edge 3.15 mm, about 1.55 mm from H4's GND copper ring to the edge.
+H2's and H5's reference silk flipped to the interior side (+4.15 mm) because
+the old north-facing text clipped the new edge; H3/H4 keep theirs. H4 keeps
+all nine pads on GND. ERC clean, `validate_project.py` unchanged (114
+components, 29 footprints/models, parity 0), schematic untouched. RAK, J4,
+U7 positions are deliberately left for manual re-placement; USB priority
+guidance is below.
+
+A0 pass-4 placement (2026-12-05, candidate `candidates/placement-a0-r6`,
+promoted; responds to a manual alignment pass): the RAK assembly was moved by
+hand to a vertical right-side arrangement - J3 (120.36, 106.69) at 0 degrees,
+H1 (120.36, 54.09) at 0 degrees, card field on Dwgs.User x 105.36-135.36,
+y 55.74-106.69 - with J1 (141.29, 119.97) at 90 degrees and U1
+(135.1575, 121.2275) at 180 degrees on the east edge, U7 at (119.68, 128.94)
+at 180 degrees, H5 moved to (102.37, 53.41) and H4 to (97.58, 139.9) near the
+battery ends, and BT1/TH1/J4 unchanged. On top of that state, without moving
+any placed component: the four mounting holes were swapped from M3 to M2
+(2.2 mm drill) as new local footprints `MountingHole_2.2mm_M2` and
+`MountingHole_2.2mm_M2_Pad_Via`, added to `my_footprints.pretty` as the
+standard KiCad footprints plus local flat-envelope WRL models (4.9 mm box,
+the M3 recipe); H4 keeps all pads on GND. H2 and H3 stay on the corner
+scheme and followed the trimmed corners to (140.25, 54.75) and
+(140.25, 135.25); H4/H5 keep the hand-placed XY. The board height went
+100 -> 90 mm: top edge y 45 -> 50, bottom edge y 145 -> 140, outline now
+(75, 50)-(145, 140) with the corner fillets unchanged at r = 4.75 mm,
+tangent to the edges, concentric with H2/H3. Drill-to-edge clearance is
+3.65 mm at H2/H3. H1's reference silk moved to offset (0, +7) because the
+north offset clipped the new top edge and the (0, -2) silk text blocked the
+gap. DRC went 69 to 71 violations: 1 removed (H1 x H5 courtyard overlap - the
+M2 courtyard is smaller) and 3 added, all three `copper_edge_clearance` on
+H4's grounded ring versus the new south edge - H4 sits at y 139.9, so its
+4.4 mm pad ring and 2.2 mm drill cross y = 140 by about 2.1/1.0 mm. That is
+the known consequence of not moving hand-placed components; nudge H4 north
+(at least 2.5 mm keeps the ring 0.5 mm clear) or move it when the next
+alignment pass lands. Unrouted stayed 319 (only parallel-pad listing churn
+on J1/H4). ERC and `validate_project.py` unchanged (114 components, parity 0,
+no errors). Schematic untouched.
+
+A0 pass-5 placement (2026-12-05, candidate `candidates/placement-a0-r7`,
+promoted; responds to a further manual alignment pass in which J3/H1 nudged
+to (119.27, 106.19)/(119.27, 53.59) with the 52.60 mm spacing intact and the
+west holes were pre-moved near the battery ends): the west holes went onto
+the corner scheme - H5 to the north-west and H4 to the south-west corner -
+and all four holes moved 1 mm closer to both adjacent edges, ending 3.75 mm
+from both edges: H2 (141.25, 53.75), H3 (141.25, 136.25), H5 (78.75, 53.75),
+H4 (78.75, 136.25). The corner fillets were rebuilt concentric with the
+holes at r = 3.75 mm, still tangent to the edges; the outline stays
+(75, 50)-(145, 140). Drill-to-edge is 2.65 mm at every corner; H4's GND ring
+sits 1.55 mm from the edge, clearing the 0.5 mm copper-edge rule. H4/H5's
+reference silk moved to offset (+3.5, 0) - the interior offsets would have
+crossed the battery silk and the +3.0 mm attempt kissed H4's own via mask by
+0.05 mm. DRC went 55 to 53 violations: 4 removed (H4's ring versus the old
+south-west fillet and two H4/BT1 silk overlaps at the intermediate
+position), 2 added - `courtyards_overlap` between BT1 and each of H4/H5,
+both by only 0.05 mm: the hole courtyard circle (r 2.45) touches the
+battery's courtyard margin (holder ends 56.25/133.75) while the real bodies
+stay about 0.3 mm apart. The kiss disappears with any 0.1 mm battery nudge
+or hole standoff increase, or with a reviewed courtyard-margin trim.
+Unrouted stayed 319 (parallel-pad listing churn only). Parity 0, no
+validation errors, schematic untouched.
+
+A0 pass-6 placement (2026-12-05, candidate `candidates/placement-a0-r8`,
+promoted): all four mounting holes moved another 0.5 mm toward both adjacent
+edges - 3.75 -> 3.25 mm standoff from both edges: H2 (141.75, 53.25),
+H3 (141.75, 136.75), H5 (78.25, 53.25), H4 (78.25, 136.75). Corner fillets
+rebuilt concentric with the holes at r = 3.25 mm, still tangent to the
+edges; outline unchanged at (75, 50)-(145, 140). Drill-to-edge 2.15 mm, H4's
+GND ring 1.05 mm from the edge - both still clear the copper/hole edge
+rules. This also pulls the hole courtyards out of the battery's courtyard:
+the two 0.05 mm BT1 x H4/H5 courtyard overlaps from pass-5 are gone. DRC
+53 -> 51 violations, zero added, two removed; unrouted 319 with only J1
+parallel-pad listing churn; parity 0 and no validation errors.
+
+A0 pass-7 placement (2026-12-05, candidate `candidates/placement-a0-r9`,
+promoted; responds to a further manual alignment save): the RAK assembly
+moved again by hand - J3 (116.21, 84.635) and H1 (116.21, 137.235), both at
+180 degrees, 52.60 mm spacing intact - with J1 (132.99, 64.22) at 90
+degrees, U7 (111.39, 62.59) at 180 degrees, J4 (125.615, 109.875) at -90
+degrees, and H3's reference silk user-dragged to offset (-13.42, -64.16).
+On top of that state: the east edge moved 10 mm inwards - outline now
+(75, 50)-(135, 140), 60 x 90 mm - with H2/H3 following the corner scheme to
+(131.75, 53.25)/(131.75, 136.75) and the NE/SE fillets rebuilt concentric at
+r = 3.25 mm; the west edge, west holes and all placed components kept their
+positions. J4's reference text (library offset, not user-dragged) mirrored
+to the socket's west side after the new east edge clipped it. DRC 49 -> 55
+violations, six added, zero removed - all six are known placement conflicts
+to resolve in the next alignment pass: three are the SE corner hole versus
+the latch's relocated east end (H1 x H3 courtyard overlap of about 1.9 mm,
+an NPTH-in-courtyard finding and H1 silk over H3's hole); two are J1's shell
+pads crossing the new east edge (pads at x 133.8 with copper past x 135);
+one is the user-dragged H3 reference text now sitting on U7's silk at
+(118.33, 72.59). Unrouted 319 unchanged; parity 0 and no validation errors.
+
+A0 pass-8 (2026-12-05, promoted directly): repaired "Update PCB from
+schematic" divergence and the U1 USB-ESD wiring regression.
+
+- Root cause, holes: the board-side M2 hole footprints had been created
+  without `(path ...)` symbol links, and the schematic's H2-H5 symbols still
+  carried M3 footprint fields - so the updater deleted the M2 footprints and
+  re-added M3 ones off-board. Schematic fixed first (source of truth):
+  H2/H3/H5 Footprint fields -> `my_footprints:MountingHole_2.2mm_M2`, H4 ->
+  `my_footprints:MountingHole_2.2mm_M2_Pad_Via`, the two embedded lib
+  definitions and `my_symbols/ellora.kicad_sym` updated to match, and
+  `validation/component_manifest.json` reviewed and updated for the M2
+  swap. ERC clean (0 violations).
+- Root cause, battery: the original locked BT1 and TH1 board footprints had
+  lost their symbol links, so the updater added a fresh linked BT1 copy
+  off-board (TH1's link had latched onto a staging R_0402 at (33.805,
+  45.735)). The duplicate BT1, the four off-board M3 holes and the staging
+  0402 were deleted; the original locked BT1 and TH1 were re-linked to
+  their symbols (BT1 -> /064a0870, TH1 -> /222db2f4).
+- Fresh M2 holes added WITH symbol links at the corner scheme (r = 3.25
+  fillets concentric): H4 (grounded Pad_Via, all pads on GND) at TOP-RIGHT
+  (131.75, 53.25) per user decision, H3 at (131.75, 136.75), H5 at (78.25,
+  53.25), H2 at (78.25, 136.75). From now on "Update PCB from schematic"
+  updates these in place instead of deleting/duplicating them.
+- U1 wiring regression fixed in the schematic: a manual edit had moved
+  EB_power_VCC onto the D2- pair (VBUS on pins 5/6) and dragged the
+  USB_DM_CONN/USB_DP_CONN labels onto the left column (DM on pins 1/10, DP
+  on NC pins 2/9, pins 4/7 floating). Restored the documented arrangement
+  (HARDWARE.md "USB ESD"): EB_power_VCC back at (176.53, 44.45) on the
+  pins-1/10 junction, labels back at (210.82, 44.45/54.61) on wires from
+  the shorted 4/7 and 5/6 pairs, pins 2/9 re-flagged no-connect, stale
+  flags on pins 4/7 removed. Verified by netlist re-export: all ten U1
+  pins match the expected nets.
+- DRC 60 -> 63 violations: only the known SE corner hole vs latch-end
+  conflict remains as a new finding (H1's east end reaches x = 131.2 at
+  y ~ 129-139; H3's courtyard starts at x = 129.3). Parity 0, validator
+  clean, unrouted 319.
+- USB4110-GF-A 3D model: KiCad's official footprint references
+  `Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4110.step`, which neither
+  the local KiCad 10.0.6 install nor the upstream kicad-packages3D repo
+  ships; J1 keeps the local VRML envelope until the manufacturer STEP is
+  added (GCT partcommunity portal, USB4110-GF-A rev B; drop it in
+  `my_3d_models/` and repoint the footprint's model line).
+
+A0 pass-9 (2026-12-06, candidate `candidates/placement-a0-r11`, promoted):
+RAK assembly integrity repair after the update-from-schematic session.
+Diagnosis: during the 22:07 schematic update, KiCad's updater ejected J3 and
+H1 from the `RAK5146_SOCKET_AND_LATCH` group (the footprint instances
+survive with their UUIDs, but the group's member list kept only the 10
+drawing items), and the pass-8 promotion carried that broken group forward
+without a group-integrity check. The J3/H1 geometry itself was never
+misaligned - verified against the JAE MB-0147-5 datums on the repaired
+board: socket locating holes 25.00 mm apart at y = 84.635, latch holes
+24.20 mm apart at y = 134.935, row spacing exactly 50.300 mm, both rows
+centered on x = 116.21 (both footprints at 180 degrees). H1 was therefore
+NOT moved - moving it would break the factory alignment. Fixes: J3
+(3c8f5e71) and H1 (851dbc50) restored as group members (12 total, original
+alphabetical order) with `(locked yes)` re-applied as originally
+documented; and H3 (the plain M2 hole placed at the south-east corner in
+pass-8, which collided with the latch's east end by ~1.9 mm of courtyard)
+moved north along the same 3.25 mm east-edge line to (131.75, 126.0) with
+its reference at (131.75, 122.85) - the south-east corner itself is
+physically occupied by the latch and cannot hold a corner-scheme hole.
+DRC 63 -> 60 violations: the three H1-vs-H3 findings removed, zero added.
+Group-integrity checks (member count, J3/H1 membership, lock state) are now
+part of the pass checklist after any update-from-schematic or scripted
+board edit. Parity 0, validator clean, unrouted 319.
+
+A0 pass-10 (2026-12-06, candidate `candidates/placement-a0-r12`, promoted;
+user-directed): the RAK card's east standoff zone covered H3 at its
+(131.75, 126) retreat, and the latch blocked the south-east corner, so the
+whole cluster was re-arranged instead of moving the hole sideways again.
+H3 returned to the south-east corner (131.75, 136.75) - back on the corner
+scheme, concentric with the r = 3.25 mm fillet like the other three
+corners, reference silk at (131.75, 138.5) - and the RAK assembly
+(`RAK5146_SOCKET_AND_LATCH`, rigid: J3, H1 and all ten drawing items) was
+raised by exactly 5.259 mm, solved from H1's bounding box so the latch's
+raised corner passes the H3 courtyard circle with a 0.2 mm gap ("barely
+misses"). The solver uses the LARGE root of the clearance equation; the
+small root (0.06 mm) leaves the hole centre inside the latch's y-span and
+reproduces the corner collision. The ESP cluster (the unnamed group:
+U7 + R1 + R2) and J4 moved up by the same 5.259 mm - J4 stays under the
+card (the < 1.8 mm stack-up is unchanged) and clears the raised latch by
+~3 mm. The battery holder group moved rigidly 1 mm west: BT1 (88, 95),
+TH1 (84.16, 127.21). Post-move verification: socket/latch locating-hole
+rows still 25.00/24.20 mm apart with exactly 50.300 mm row spacing and
+zero x offset; U7's courtyard top at y = 52.86 (2.9 mm inside the north
+edge); groups intact (RAK 12 members incl. J3 + H1 and locked, battery 2
+locked, ESP cluster 3); native DRC unchanged at 60 violations with zero
+added or removed findings. Parity 0, validator clean, unrouted 319.
+
+A0 pass-11 (2026-12-06, candidate `candidates/placement-a0-r13`, promoted;
+user-directed): the battery holder moved one more mm west - BT1 (87, 95),
+TH1 (83.16, 127.21) - and the RAK assembly (`RAK5146_SOCKET_AND_LATCH`,
+rigid: J3, H1 and all ten drawing items) slid west by 2.080 mm, solved from
+the measured bounding boxes so the RAK's westmost courtyard (J3, x =
+100.135) clears the battery's east courtyard (x = 97.855 after the move) by
+exactly 0.2 mm - as close as DRC allows. J3/H1 now sit at (114.13,
+79.375)/(114.13, 131.975); the locating-hole row spacing re-verified at
+exactly 50.300 mm with zero x offset. Note the battery's bounding box
+(which includes the courtyard rail and boss circles) now extends about
+0.4 mm past the west board edge - legal, since courtyards may cross the
+edge and the holder body stays 1.5 mm inside. Side effects handled: BT1's
+reference silk (riding the holder's west side) clipped the west edge and
+was repositioned to the holder's east side at (98.5, 95) after a first
+attempt below the south end landed on the BAT_CELL tab copper. The latch,
+now fully west of the H3 corner hole (east courtyard edge x = 129.155 vs
+the hole courtyard from x = 129.3), no longer relies on the corner-diagonal
+clearance. DRC 60 -> 59 violations: zero added, one removed (a pre-existing
+BT1-silk/U7-reference overlap). Groups intact (RAK 12 incl. J3 + H1 and
+locked, battery 2 locked, ESP cluster 3). Parity 0, validator clean,
+unrouted 319.
+
+A0 pass-12 (2026-12-06, candidate `candidates/placement-a0-r14`, promoted;
+user-directed, four items):
+
+1. RAK: the user moved J3/H1 to their final position ((114.13, 84.3) and
+   (114.13, 136.9), both 180 degrees) as a rigid pair - re-verified: socket
+   holes 25.00 mm, latch holes 24.20 mm, row spacing exactly 50.300 mm,
+   zero x offset; alignment was NOT disturbed. The ten measurement drawings
+   (stranded 4.9245 mm north) were translated by the identical delta to sit
+   back on the footprints.
+2. J1 (USB-C) edge-mounted exactly: origin (131.325, 62.5) at 90 degrees -
+   center exactly 12.5 mm from the north edge, 3.675 mm from the east edge
+   (the USB4110 PCB-edge datum, 0.5 mm shell overhang). Footprint locked.
+   Its reference silk moved below the connector (131.325, 70.8) after the
+   default position landed on U1's pad-2 copper.
+3. J4 (microSD): origin (126.825, 110.0) at 90 degrees - body center
+   exactly 30 mm from the south edge, connector front face (F.Fab east
+   edge, origin + 8.175 mm) flush with the east board edge so the card
+   enters from outside. The card-mouth silk still overhangs the edge by
+   design (two known silk-edge findings moved with it).
+4. USB nets renamed for KiCad differential-pair routing (native router
+   recognises only +/- and _P/_N suffixes, not P/M): connector side
+   USB_DP_CONN/USB_DM_CONN -> USB_D+/USB_D- (3 labels each), MCU side
+   USB_DP/USB_DM -> USB_D_MCU+/USB_D_MCU- (2 labels each); board nets
+   renamed in place (NETINFO_ITEM.SetNetname; the in-session name map goes
+   stale but the saved file and any fresh load are correct);
+   `component_manifest.json` (14 entries, slash-less names) and the
+   critical-pin assertions in `scripts/validate_project.py` updated for the
+   reviewed rename. ERC 0 violations, netlist re-exported.
+   BONUS FIX exposed by the rename: the board's U1 pad nets were still
+   scrambled from the earlier broken update-from-schematic (VBUS on pins
+   5/6, data on pins 1/2/9, pins 4/7 floating) - the pass-8 repair had
+   fixed the schematic and footprint links but the pads had never been
+   re-synced. All 383 netlist (ref,pin)->net assignments were applied
+   verbatim (8 U1 pads changed, everything else already matched); the whole
+   USB chain re-verified: J1 on /USB_D+/-, R1 bridging /USB_D+ to
+   /USB_D_MCU+, R2 bridging /USB_D- to /USB_D_MCU-, U7 pins 13/14 on the
+   MCU-side pair, U1 pins 1/10 VBUS, 4/7 /USB_D-, 5/6 /USB_D+, 3/8 GND,
+   2/9 unconnected.
+   DRC 59 -> 57 violations, unrouted back to 319. Groups intact (RAK 12
+   incl. J3 + H1 and the realigned drawings, battery 2, ESP cluster 3).
+   Parity 0, validator clean.
+
+A0 pass-13 (2026-12-06, candidate `candidates/placement-a0-r15`, promoted;
+user-directed): the battery holder assembly flipped 180 degrees in place -
+BT1 (87, 95) from 90 to 270 degrees (KiCad stores it as -90), TH1
+(83.16, 127.21) from -90 to 90 degrees, both still F.Cu and locked, origins
+unchanged. The end tabs swapped: BAT_CELL now at the north end (87, 55.31),
+GND at the south end (87, 134.69); TH1's BAT_TS/GND pads swapped
+orientation at the same bonding spot. Reference texts re-pinned at their
+pre-flip absolute positions (BT1 (98.5, 95), TH1 (84.33, 127.21)) so they
+do not rotate into the board edge. The holder courtyard is symmetric, so
+the battery-RAK 0.2 mm gap and the west-edge courtyard overhang are
+unchanged; DRC net-zero (two pre-existing BT1-silk overlaps moved with the
+flipped outline, one against U7's reference and one near H2's reference).
+Baseline note: the user's intervening save dissolved the unnamed ESP
+cluster group (U7 + R1 + R2) and moved J4/U7 - captured as the pass-13
+baseline, not modified. Battery group (2 members) and RAK group (12)
+intact. Parity 0, validator clean.
+
+
+
+
+
+## Routing priority plan (2026-12-05)
+
+Ranked for placement and routing; re-verify against the stackup before
+fabrication.
+
+1. U4 TPS638221 buck-boost loops - LX1/LX2 to L2 (XFL4015) with C11/C12/C30
+   and VIN caps as tight as the YBG layout allows; fastest di/dt nodes on the
+   board and the EMI source that can disturb USB, the 32 kHz crystal and GPS.
+2. U3 BQ25628 power path - VBUS from J1, SW/L1 loop, C24 on SYS, BAT+ tabs
+   through JP1 to BT1, thermal pad, R5/R6/C9 at ILIM.
+3. USB D+/D- diff pair J1 -> U1 -> U7 (GPIO 19/20): matched, via-free, solid
+   ground reference, series resistors at the MCU, ESD ground via at U1, kept
+   away from the LX/SW nodes. ESP32-S3 USB is Full-Speed 12 Mbps, so timing
+   is forgiving; pair discipline and EMI separation are what matter. CC1/CC2
+   J1 -> U2 stay short (U2 near J1).
+4. +3V3 distribution - U4 VOUT to JP2/JP5 and U7 decoupling at the module
+   pins; U5/U6 switched rails with JP3/JP4.
+5. BAT+/SYS high-current paths, TH1 sense line.
+6. X1 32.768 kHz crystal at U7 pins 15/16 - small guarded loop away from the
+   switchers.
+7. RAK bundle through J3 - SPI (GPIO 10-13 via U11/U12, R17-R20 near the
+   card), GPS UART 17/18, PPS 21, GPS reset/standby 38/39, concentrator
+   reset 14, RAK_EN 8, GPS I2C via U8. Socket lands are fixed anchors.
+8. microSD - GPIO 40-42 and CS 6, R43 at the card side of R25.
+9. Management I2C (GPIO 4/5) with PM_INT_N / ACCEL_INT wake lines.
+10. TC2030 programming (GPIO 0, 43, 44, ESP_EN), LEDs (47/48), test points.
+
+Non-trace priorities that outrank any of the above: the RAK card field
+keep-out, U7 U.FL keep-out with about 10 mm cable relief, microSD card
+eject/insertion space, and battery boss-hole copper clearances.
+
+
+
 Bench verification before release: USB startup/default-current behavior,
 empty-battery boot, switch inrush and shared-rail droop, off-state signal leakage,
 crystal startup, effective MLCC capacitance, charger thermals, cell protection,

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/jklepack/repos/ellora/kicad/ellora.kicad_sch")
-		(date "2026-12-04T16:57:37")
+		(date "2026-12-06T11:42:40")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
@@ -2256,10 +2256,10 @@
 		(comp
 			(ref "H2")
 			(value "MountingHole")
-			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(footprint "my_footprints:MountingHole_2.2mm_M2")
 			(fields
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2")
 				(field
 					(name "Datasheet")
 				)
@@ -2306,10 +2306,10 @@
 		(comp
 			(ref "H3")
 			(value "MountingHole")
-			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(footprint "my_footprints:MountingHole_2.2mm_M2")
 			(fields
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2")
 				(field
 					(name "Datasheet")
 				)
@@ -2356,10 +2356,10 @@
 		(comp
 			(ref "H4")
 			(value "MountingHole_Pad")
-			(footprint "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+			(footprint "my_footprints:MountingHole_2.2mm_M2_Pad_Via")
 			(fields
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2_Pad_Via")
 				(field
 					(name "Datasheet")
 				)
@@ -2410,10 +2410,10 @@
 		(comp
 			(ref "H5")
 			(value "MountingHole")
-			(footprint "my_footprints:MountingHole_3.2mm_M3")
+			(footprint "my_footprints:MountingHole_2.2mm_M2")
 			(fields
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2")
 				(field
 					(name "Datasheet")
 				)
@@ -9227,7 +9227,7 @@
 				(field
 					(name "Value") "MountingHole")
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2")
 				(field
 					(name "Datasheet")
 				)
@@ -9248,7 +9248,7 @@
 				(field
 					(name "Value") "MountingHole_Pad")
 				(field
-					(name "Footprint") "my_footprints:MountingHole_3.2mm_M3_Pad_Via")
+					(name "Footprint") "my_footprints:MountingHole_2.2mm_M2_Pad_Via")
 				(field
 					(name "Datasheet")
 				)
@@ -11725,23 +11725,41 @@
 		)
 		(net
 			(code "70")
-			(name "/USB_DM")
+			(name "/USB_D+")
 			(class "Default")
 			(node
-				(ref "R2")
-				(pin "2")
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "D+_A6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "D+_B6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "U7")
-				(pin "13")
-				(pinfunction "USB_D-_13")
-				(pintype "bidirectional")
+				(ref "U1")
+				(pin "5")
+				(pinfunction "D2-_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "NC_6")
+				(pintype "free")
 			)
 		)
 		(net
 			(code "71")
-			(name "/USB_DM_CONN")
+			(name "/USB_D-")
 			(class "Default")
 			(node
 				(ref "J1")
@@ -11775,7 +11793,7 @@
 		)
 		(net
 			(code "72")
-			(name "/USB_DP")
+			(name "/USB_D_MCU+")
 			(class "Default")
 			(node
 				(ref "R1")
@@ -11791,36 +11809,18 @@
 		)
 		(net
 			(code "73")
-			(name "/USB_DP_CONN")
+			(name "/USB_D_MCU-")
 			(class "Default")
 			(node
-				(ref "J1")
-				(pin "A6")
-				(pinfunction "D+_A6")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "J1")
-				(pin "B6")
-				(pinfunction "D+_B6")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "R1")
-				(pin "1")
+				(ref "R2")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "U1")
-				(pin "5")
-				(pinfunction "D2-_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "6")
-				(pinfunction "NC_6")
-				(pintype "free")
+				(ref "U7")
+				(pin "13")
+				(pinfunction "USB_D-_13")
+				(pintype "bidirectional")
 			)
 		)
 		(net

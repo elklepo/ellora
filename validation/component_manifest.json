@@ -39,15 +39,15 @@
       "A1": "GND",
       "A4": "VBUS",
       "A5": "CC1",
-      "A6": "USB_DP_CONN",
-      "A7": "USB_DM_CONN",
+      "A6": "USB_D+",
+      "A7": "USB_D-",
       "A9": "VBUS",
       "A12": "GND",
       "B1": "GND",
       "B4": "VBUS",
       "B5": "CC2",
-      "B6": "USB_DP_CONN",
-      "B7": "USB_DM_CONN",
+      "B6": "USB_D+",
+      "B7": "USB_D-",
       "B9": "VBUS",
       "B12": "GND",
       "SH": "GND"
@@ -72,10 +72,10 @@
     "nets": {
       "1": "VBUS",
       "3": "GND",
-      "4": "USB_DM_CONN",
-      "5": "USB_DP_CONN",
-      "6": "USB_DP_CONN",
-      "7": "USB_DM_CONN",
+      "4": "USB_D-",
+      "5": "USB_D+",
+      "6": "USB_D+",
+      "7": "USB_D-",
       "8": "GND",
       "10": "VBUS"
     }
@@ -88,8 +88,8 @@
     ],
     "footprint": "my_footprints:R_0603_1608Metric",
     "nets": {
-      "1": "USB_DP_CONN",
-      "2": "USB_DP"
+      "1": "USB_D+",
+      "2": "USB_D_MCU+"
     },
     "section": "usb"
   },
@@ -101,8 +101,8 @@
     ],
     "footprint": "my_footprints:R_0603_1608Metric",
     "nets": {
-      "1": "USB_DM_CONN",
-      "2": "USB_DM"
+      "1": "USB_D-",
+      "2": "USB_D_MCU-"
     },
     "section": "usb"
   },
@@ -723,8 +723,8 @@
       "10": "GPS_HOST_TX",
       "11": "GPS_HOST_RX",
       "12": "RAK_EN",
-      "13": "USB_DM",
-      "14": "USB_DP",
+      "13": "USB_D_MCU-",
+      "14": "USB_D_MCU+",
       "17": "SD_EN",
       "18": "RAK_CS_N",
       "19": "RAK_MOSI",
@@ -1871,14 +1871,14 @@
     "sheet": "ellora",
     "section": "mechanical",
     "pins": [],
-    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "footprint": "my_footprints:MountingHole_2.2mm_M2",
     "nets": {}
   },
   "H3": {
     "sheet": "ellora",
     "section": "mechanical",
     "pins": [],
-    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "footprint": "my_footprints:MountingHole_2.2mm_M2",
     "nets": {}
   },
   "H4": {
@@ -1887,7 +1887,7 @@
     "pins": [
       "1"
     ],
-    "footprint": "my_footprints:MountingHole_3.2mm_M3_Pad_Via",
+    "footprint": "my_footprints:MountingHole_2.2mm_M2_Pad_Via",
     "nets": {
       "1": "GND"
     }
@@ -1896,7 +1896,7 @@
     "sheet": "ellora",
     "section": "mechanical",
     "pins": [],
-    "footprint": "my_footprints:MountingHole_3.2mm_M3",
+    "footprint": "my_footprints:MountingHole_2.2mm_M2",
     "nets": {}
   }
 }
