@@ -5,6 +5,18 @@ Ported from `../elbrewtor` for Ellora. `opencode.json` defines primary agents
 subagents. `AGENTS.md` supplies Ellora context. `.opencode/commands/pcb/` and
 `.opencode/skills/pcb-routing/` supply the PCB commands and workflow.
 
+## Design review with kicad-happy
+
+Ellora includes the 11 skills from
+[kicad-happy v3.0.2](https://github.com/aklofas/kicad-happy/tree/6b9767e19979cdef91631573753b1547efdbeab9/skills)
+in `.agents/skills/`, with their MIT license. An ordinary clone includes
+the scripts and reference files. Open the clone as a trusted project in Codex
+or OpenCode 2. For example, ask Codex `$kicad review the Ellora schematic`
+or use `@kicad` in OpenCode. The core analyzers require Python 3.10 or newer.
+
+Use the review findings alongside the native KiCad checks. For placement and
+routing changes, use Ellora's candidate workflow below.
+
 ## Model configuration
 
 The ignored `.opencode/opencode.json` has the source project's model choices:

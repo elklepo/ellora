@@ -36,6 +36,9 @@ the example alongside it documents the same structure. See
 
 ## KiCad workflow
 
+- Use the bundled `kicad-happy` skills in `.agents/skills/` for supplementary
+  schematic, PCB and component reviews. For design changes, follow the
+  project validation and candidate workflows below.
 - Open `kicad/ellora.kicad_pro` and launch editors from Project Manager.
 - Preserve schematic identifiers, local library/model paths, and authored work.
 - J3/H1 and `RAK5146_SOCKET_AND_LATCH` are locked. Preserve their geometry and
