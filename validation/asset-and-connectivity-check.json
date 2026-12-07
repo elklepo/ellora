@@ -1,10 +1,10 @@
 {
   "schematic_sheets": 1,
-  "physical_components": 101,
-  "checked_net_connections": 354,
-  "independent_pin_assertions": 122,
-  "local_footprints": 28,
-  "local_models": 28,
+  "physical_components": 102,
+  "checked_net_connections": 358,
+  "independent_pin_assertions": 126,
+  "local_footprints": 29,
+  "local_models": 29,
   "errors": [],
   "pcb_created": true
 }

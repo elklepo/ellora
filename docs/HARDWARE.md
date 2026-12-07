@@ -8,7 +8,8 @@ to the RAK socket and retention latch; there is no routing or host-board outline
 
 | Ref | Component | Source |
 | --- | --- | --- |
-| U1 | TPD4E05U06DQAR USB data-line ESD | Elbrewtor |
+| U1 | TPD4E05U06DQAR USB data and CC ESD | Elbrewtor |
+| D2 | TSD05DYFR VBUS transient clamp | New |
 | U2 | TUSB320IRWBR Type-C sink controller | New |
 | U3 | BQ25628RYKR charger / power path | Elbrewtor |
 | U4 | TPS638221YBGR buck-boost | New |
@@ -197,7 +198,8 @@ back-fed by bus pull-ups. EN_N has a 100k pull-up: it defaults to shutdown,
 and ESP32 enables it only after the supply has been valid for at least 50 ms.
 Disable it without USB; shutdown current remains part of the battery budget.
 PORT and ADDR are grounded: sink-only, I2C address 0x60. The controller has
-internal dead-battery CC terminations. No external CC TVS or CC pull-downs.
+internal dead-battery CC terminations. U1 clamps CC1 and CC2 separately to
+ground during ESD events. The controller provides the CC pull-downs.
 
 BQ25628 POR input-current setting is 3.2 A, **not 100 mA**. R5 therefore
 provides a conservative external startup clamp: 25.5k gives about 98 mA
@@ -233,20 +235,18 @@ R0.05 corners. The nominal copper gap is 0.17 mm. The existing 0.20 mm
 clearance rule flags the same four pad pairs on each switch after the swap.
 The nominal mask web is 0.07 mm.
 
-The JAE socket uses drawing SJ105219 (5.9 mm E-height). Its draft
-contact-row spacing and tab locations were corrected before initial placement:
-signal lands are 0.6 x 1.6 mm at Y = +/-4.1 mm and hold-down tabs at Y = +3.5 mm,
-relative to the locating-hole row. Independently review before fabrication.
+The JAE socket uses drawing SJ105219 (5.9 mm E-height). The library and PCB
+both have 52 signal lands of 0.60 x 2.00 mm, centered at Y = +/-4.10 mm.
+The hold-down tabs are at Y = +3.50 mm. These dimensions use the footprint's
+local coordinates relative to the locating-hole row.
 
 H1 uses KiCad's separate JAE MM60-EZH059 latch footprint, copied locally.
 Socket locating holes are 25 mm apart, latch locating holes 24.2 mm apart,
 centered on the same X datum. Their rows are 50.30 mm apart, per JAE MB-0147-5
-page 9. For the current footprint origins, H1 is (0, -52.60 mm) relative to J3;
-both are at 0 degrees. Both footprints and their PCB group are locked. The card
-outline and datum notes are on Dwgs.User. H1's MP pads connect to GND.
-Verify actual RAK underside clearance before fabrication. Socket/card and latch
-3D models remain approximate envelopes; the illustrated support plane is 3.55 mm
-above the host PCB, distinct from the connector's overall height.
+page 9. On the placed board, H1 is (0, +52.60 mm) relative to J3 and both
+are rotated 180 degrees. Both footprints and their PCB group are locked.
+The card outline and datum notes are on Dwgs.User. H1's MP pads connect to GND.
+Socket/card and latch 3D models are approximate envelopes.
 
 Reference-placement validation (2026-12-04): the board now contains 110 imported
 footprints. J3 is at (100, 120) mm and H1 at (100, 67.4) mm, both at 0 degrees,
@@ -314,15 +314,18 @@ manually moved state) to 62 violations with zero new individual finding
 signatures - the two H1-reference-over-ESP-pad findings resolved -
 unrouted connections stay 319 and schematic parity stays 0.
 
-microSD-under-card stack-up (verified 2026-12-04): Hirose DM3AT-SF-PEJM5
-profile is 1.68 mm above the board (Hirose CL0609-0031-0-00 detailed
-specification). The JAE MM60-52B1-E1 is the height-2 stand-off type (5.9 mm
-mounted height), for which JAE's MB-0147 catalog states components of under
-1.8 mm height may be placed below the module. 1.68 < 1.8 mm, so the socket
-fits beneath the seated RAK5146 with 0.12 mm margin - tight; measure the
-physical card's underside components before fabrication (standing check).
-The RAK5146's only stated mPCIe deviation is total thickness (5.5 mm at its
-thickest, top side).
+The microSD socket is 1.68 mm high. Ellora uses the height-2 MM60-52B1-E1
+socket and MM60-EZH059-B5 latch shown on page 4 of JAE's catalog. The
+3.15 mm height-axis callout paired with 4.8 mm is on page 3 for the shorter
+MM60-EZH039-B5 latch. The corresponding height-axis callout is 5.15 mm on
+Ellora's latch. The E1 socket drawing shows the inserted card centerline
+about 4.05 mm from the host PCB. A nominal 1.00 mm card puts the bare card
+underside about 3.55 mm above the PCB. Rear components on the RAK reduce
+that clearance. JAE's under-module component guidance is under 1.80 mm,
+so J4 is 0.12 mm below the guidance. Check the actual minimum clearance
+over J4 with the RAK seated and latched.
+[JAE MM60 catalog](https://static.chipdip.ru/lib/916/DOC041916004.pdf#page=4) ·
+[Hirose DM3AT-SF-PEJM5 specification](https://www.hirose.com/en/product/p/CL0609-0031-0-00).
 
 Battery assembly flipped to the front (2026-12-04, candidate
 `candidates/placement-a0-r3`, promoted; user decision: single-side hand
@@ -651,8 +654,9 @@ fabrication.
 3. USB D+/D- diff pair J1 -> U1 -> U7 (GPIO 19/20): matched, via-free, solid
    ground reference, series resistors at the MCU, ESD ground via at U1, kept
    away from the LX/SW nodes. ESP32-S3 USB is Full-Speed 12 Mbps, so timing
-   is forgiving; pair discipline and EMI separation are what matter. CC1/CC2
-   J1 -> U2 stay short (U2 near J1).
+   is forgiving; pair discipline and EMI separation are what matter. Keep
+   CC1/CC2 from J1 through U1 to U2 short. Keep the D2 path from J1 VBUS and
+   back to ground short.
 4. +3V3 distribution - U4 VOUT to JP2/JP5 and U7 decoupling at the module
    pins; U5/U6 switched rails with JP3/JP4.
 5. BAT+/SYS high-current paths, TH1 sense line.
@@ -675,8 +679,8 @@ Bench verification before release: USB startup/default-current behavior,
 empty-battery boot, switch inrush and shared-rail droop, off-state signal leakage,
 crystal startup, effective MLCC capacitance, charger thermals, cell protection,
 and U4 YBG assembly/ball-joint verification per the dedicated checklist above.
-No standalone VBUS TVS or overvoltage disconnect is populated in A0; U1 is for
-D+/D- only. This is distinct from the explicitly omitted CC protection.
+D2 clamps VBUS transients. The VBUS and CC protection is for brief pulses.
+Survival of sustained overvoltage would require a series disconnect.
 
 ## 32.768 kHz crystal bring-up
 
@@ -735,8 +739,8 @@ grouped with the MCU. Long component descriptions remain hidden metadata.
 
 Necessary adaptations to those copies:
 
-- USB-C: remove the two external 5.1k CC resistors and their ground branches.
-  CC1/CC2 connect directly to the TUSB320; there is no added CC protection.
+- USB-C: the TUSB320 provides the CC pull-downs. U1 clamps both CC lines,
+  which continue to the TUSB320.
 - Charger: R5 remains 25.5k; the additional R6/C9 filter is in the adjoining
   charger area. QON keeps the agreed pushbutton in the original reed
   switch position. C7 remains 22uF; C24 copies the source’s additional 10uF SYS
@@ -747,11 +751,13 @@ Necessary adaptations to those copies:
 - LF crystal: reuse the two-pad FC-135 symbol and land pattern for FC-135R.
   X1 pin 1 is XTAL32_N and pin 2 is XTAL32_P. Load capacitors are 18 pF
   and parallel resistor R40 is DNP.
-- USB ESD: U1 pins 1/10 = USB_D-, 2/9 = USB_D+, 5/6 = VBUS,
-  3/8 = GND, and 4/7 are unconnected in the current schematic and PCB.
-  Pins 6/9/10 are optional pass-through pads per the
+- USB ESD: U1 pins 1/10 = USB_D-, 2/9 = USB_D+, 4/7 = CC1,
+  5/6 = CC2 and 3/8 = GND. Pins 6/7/9/10 are pass-through pads per the
   [TI DQA pinout](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf#page=4).
-  The data series resistors remain beside the MCU.
+  The data series resistors remain beside the MCU. D2 connects TI's IO
+  pin 1 to VBUS and ground pin 2 to GND. Its footprint follows the TI
+  DYF0002A example with 0.90 × 0.50 mm pads on 2.60 mm centers.
+  [TSD05 pinout and land pattern](https://www.ti.com/lit/ds/symlink/tsd05.pdf).
 
 J3 and H1 keep their existing symbol UUIDs. The project’s placeholder root
 registration was replaced by the schematic’s actual UUID. The PCB file is
@@ -871,7 +877,16 @@ pins released until the corresponding rail and peripheral have settled
 on startup. Verify cold boot, reset from both branches on, download mode,
 and off-state rail voltage and current before relying on power gating.
 
-The PCB update is pending. The current schematic and PCB already agree on
-U1's USB pad assignments. The refreshed validation netlist records that
-existing wiring in place of the earlier pass-12 export, which documented a
-different U1 mapping.
+The PCB matches the current schematic. J3 pin 47 connects to the direct
+RAK MISO net. U8, U11, U12 and C21, C28, C29 were removed from the PCB,
+and the existing GND test pad was synchronized to reference TP3. Native
+KiCad DRC reports zero schematic-parity findings and 282 connections
+still to route. Verify GPS I²C on the purchased RAK5146-215.
+
+On the prototype, measure battery-only sleep current in series at JP1 with
+a 3.6 V source. Turn off the charger ADC, leave CC_EN_N high, switch RAK and
+microSD off, and confirm the wake inputs are idle. Compare the settled
+current with the calculated targets of approximately 18 µA with BMA400
+25 Hz low-power mode and unaveraged 1 Hz TMP117, or 43 µA with BMA400
+normal OSR 3 and eight-sample 1 Hz TMP117. Use JP5 through JP7 for branch
+measurements if needed.

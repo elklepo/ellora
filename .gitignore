@@ -7,4 +7,5 @@ __pycache__/
 /.opencode/opencode.json
 /kicad/candidates/
 /kicad/*-backups/
+/kicad/~*.lck
 docs/datasheets/*.pdf

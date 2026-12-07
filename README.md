@@ -30,9 +30,9 @@ outline. Routing has started on the USB data nets.
   RAK module is a separate purchase, in addition to socket J3.
 - BQ25628 charger / power path, protected single-cell battery, 103AT thermistor.
 - TPS638221 3.3 V converter and separate TPS22916CYFPT switches for RAK and microSD.
-- TUSB320IRWBR sink controller, with CC pins connected directly. **No external
-  CC ESD protection, CC protection footprints, or external CC pull-downs.**
-- Elbrewtor's TPD4E05U06DQAR for USB D+/D- protection.
+- TUSB320IRWBR sink controller with internal CC pull-downs.
+- TPD4E05U06DQAR for USB D+/D− and CC1/CC2 ESD protection, plus a
+  TSD05DYFR VBUS transient clamp.
 - Hirose DM3AT-SF-PEJM5 microSD socket, dedicated SPI and switched pull-ups.
 - GPS UART, PPS, reset, standby and dedicated I2C with pull-ups to the switched
   RAK supply. RAK and microSD use direct signal wiring and require safe GPIO

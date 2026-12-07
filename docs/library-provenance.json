@@ -20,6 +20,10 @@
     "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Package_SON.pretty/USON-10_2.5x1.0mm_P0.5mm.kicad_mod"
   ],
   [
+    "TSD05_DYF0002A",
+    "TI SLVSH43C DYF0002A example land pattern, adapted from the KiCad D_SOD-323 footprint and using its local STEP model"
+  ],
+  [
     "RYK0018A-MFG",
     "Simplified VRML envelope; not manufacturer geometry"
   ],

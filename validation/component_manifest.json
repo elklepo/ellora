@@ -73,11 +73,26 @@
       "1": "USB_D-",
       "2": "USB_D+",
       "3": "GND",
-      "5": "VBUS",
-      "6": "VBUS",
+      "4": "CC1",
+      "5": "CC2",
+      "6": "CC2",
+      "7": "CC1",
       "8": "GND",
       "9": "USB_D+",
       "10": "USB_D-"
+    }
+  },
+  "D2": {
+    "sheet": "ellora",
+    "section": "usb",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "footprint": "my_footprints:TSD05_DYF0002A",
+    "nets": {
+      "1": "VBUS",
+      "2": "GND"
     }
   },
   "R1": {

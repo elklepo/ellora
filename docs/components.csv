@@ -18,6 +18,7 @@ R5,25.5k,CRCW060325K5FKEA,my_footprints:R_0603_1608Metric,False,ellora,charger,h
 C3,47nF,GCM188R71E473KA37D,my_footprints:C_0603_1608Metric,False,ellora,charger,https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCM188R71E473KA37D?qs=QWYorlrD8IWsNp5Ip963JA%3D%3D,Stock shown
 J1,USB4110-GF-A,USB4110-GF-A,my_footprints:USB_C_Receptacle_GCT_USB4110,False,ellora,usb,https://www.mouser.fr/fr/ProductDetail/GCT/USB4110-GF-A?qs=KUoIvG%2F9IlYiZvIXQjyJeA%3D%3D,Stock shown
 U1,TPD4E05U06DQAR,TPD4E05U06DQAR,my_footprints:USON-10_2.5x1.0mm_P0.5mm,False,ellora,usb,https://www.mouser.pl/en/ProductDetail/Texas-Instruments/TPD4E05U06DQAR?qs=%2FCrDlo5IrVPi4woOvWz0qA%3D%3D,Stock shown (Mouser Poland)
+D2,TSD05DYFR,TSD05DYFR,my_footprints:TSD05_DYF0002A,False,ellora,usb,,
 J2,TC2030-NL,TC2030-IDC-NL footprint,my_footprints:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical,False,ellora,mcu,,PCB feature
 C16,18pF,GRM1885C1H180JA01D,my_footprints:C_0603_1608Metric,False,ellora,mcu,https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM1885C1H180JA01D?qs=2duQNW51t2hCQTxjIkQTfA%3D%3D,Stock shown
 X1,32.768kHz,FC-135R 32.7680KA-A0,my_footprints:XTAL_FC-135_EPS,False,ellora,mcu,https://www.mouser.com/en/ProductDetail/Epson-Timing/FC-135R-32.7680KA-A0?qs=f9yNj16SXrJRNSRyvSQAPQ%3D%3D,Stock shown

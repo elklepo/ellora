@@ -11787,6 +11787,140 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "my_symbols:TSD05DYFR"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TSD05DYFR"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "my_footprints:TSD05_DYF0002A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tsd05.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "5.5 V stand-off unidirectional TVS, TI DYF SOD-323"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TSD05DYFR_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy -1.27 1.27) (xy 1.27 1.27) (xy 1.27 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TSD05DYFR_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "IO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "my_symbols:TUSB320I"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -12963,12 +13097,6 @@
 		(uuid "21268016-cc3c-54e9-82ee-95755863dfa1")
 	)
 	(junction
-		(at 201.93 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28cd8a22-2a95-5de1-a56b-9b647f8e8fe4")
-	)
-	(junction
 		(at 307.34 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12979,6 +13107,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3580fa3a-1e8e-5cb9-a26d-3f1b4d935752")
+	)
+	(junction
+		(at 201.93 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f9fb168-2b9a-452e-94dc-4899741ff10a")
 	)
 	(junction
 		(at 86.36 373.38)
@@ -13155,6 +13289,12 @@
 		(uuid "edbb9280-cc66-5082-a8d8-9bf04aa4361c")
 	)
 	(junction
+		(at 201.93 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efbab2eb-3461-423a-ac81-6bed44f17757")
+	)
+	(junction
 		(at 30.48 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13233,10 +13373,6 @@
 		(uuid "6821f470-ebdb-5d0f-a8f3-4b2f55148287")
 	)
 	(no_connect
-		(at 201.93 46.99)
-		(uuid "71d6677c-faa0-41c1-91f6-a2db1dd25e68")
-	)
-	(no_connect
 		(at 186.69 212.09)
 		(uuid "728f48e5-2282-50f2-bbcb-aca30a6301ed")
 	)
@@ -13281,8 +13417,8 @@
 		(uuid "adbbc62f-b743-55b5-80b5-f8169b497efd")
 	)
 	(no_connect
-		(at 201.93 41.91)
-		(uuid "bf429512-471d-4fc7-aefd-ee3e8a57a0c2")
+		(at 232.41 194.31)
+		(uuid "b418e034-c824-414e-b60d-a465f4efc18d")
 	)
 	(no_connect
 		(at 186.69 250.19)
@@ -13311,26 +13447,6 @@
 	(no_connect
 		(at 186.69 207.01)
 		(uuid "ef36a265-45ae-5f47-ab2d-0728635caee0")
-	)
-	(wire
-		(pts
-			(xy 68.58 226.06) (xy 72.39 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adb04780-c39c-52d9-beab-dd9b32817bc0")
-	)
-	(wire
-		(pts
-			(xy 68.58 228.6) (xy 72.39 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b6a2e65-149d-5293-b948-b0ed7994d330")
 	)
 	(wire
 		(pts
@@ -14664,16 +14780,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 54.61) (xy 204.47 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58af3d06-5b9e-4814-81a6-62cd7a284f23")
-	)
-	(wire
-		(pts
 			(xy 142.24 62.23) (xy 142.24 60.96)
 		)
 		(stroke
@@ -14711,6 +14817,16 @@
 			(type default)
 		)
 		(uuid "5a6ba069-8a3c-5177-aad4-930697bb04f2")
+	)
+	(wire
+		(pts
+			(xy 68.58 228.6) (xy 72.39 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b6a2e65-149d-5293-b948-b0ed7994d330")
 	)
 	(wire
 		(pts
@@ -14784,6 +14900,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 54.61) (xy 209.55 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f7ad8f7-c2d7-4e8f-a083-ff09653835fa")
+	)
+	(wire
+		(pts
 			(xy 367.03 87.63) (xy 367.03 100.33)
 		)
 		(stroke
@@ -14791,6 +14917,16 @@
 			(type default)
 		)
 		(uuid "5fe749fb-e6b0-542d-b40d-6ec520b2a758")
+	)
+	(wire
+		(pts
+			(xy 201.93 46.99) (xy 209.55 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60480ffb-9d01-4494-8878-e78ee5ff7c16")
 	)
 	(wire
 		(pts
@@ -15061,6 +15197,16 @@
 			(type default)
 		)
 		(uuid "76715f14-c070-523b-aa19-fa8dee72e7bb")
+	)
+	(wire
+		(pts
+			(xy 201.93 41.91) (xy 201.93 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77951c76-250e-4b84-a2eb-50abbf718572")
 	)
 	(wire
 		(pts
@@ -15794,6 +15940,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 226.06) (xy 72.39 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb04780-c39c-52d9-beab-dd9b32817bc0")
+	)
+	(wire
+		(pts
 			(xy 341.63 298.45) (xy 341.63 303.53)
 		)
 		(stroke
@@ -15801,6 +15957,16 @@
 			(type default)
 		)
 		(uuid "ae05bf97-8852-58f9-a4eb-d66badde1852")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88) (xy 215.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae17741e-bd4b-49a3-9274-b4a9e2b6c8f2")
 	)
 	(wire
 		(pts
@@ -16742,10 +16908,6 @@
 		)
 		(uuid "f29d3696-fb79-5993-9bd8-d06fab12a2d4")
 	)
-	(no_connect
-		(at 232.41 194.31)
-		(uuid "b418e034-c824-414e-b60d-a465f4efc18d")
-	)
 	(wire
 		(pts
 			(xy 176.53 54.61) (xy 176.53 57.15)
@@ -16938,6 +17100,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 66.04) (xy 215.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcae87c6-afe6-478e-80dc-adca81430aa6")
+	)
+	(wire
+		(pts
 			(xy 401.32 107.95) (xy 401.32 111.76)
 		)
 		(stroke
@@ -17015,26 +17187,6 @@
 			(type default)
 		)
 		(uuid "ffa9ff29-db93-5f1e-a01a-34daf2bb427d")
-	)
-	(label "RAK_EN"
-		(at 72.39 226.06 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd8e3fa8-75a0-5f83-95c5-0e687f38c29b")
-	)
-	(label "SD_EN"
-		(at 72.39 228.6 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "f128cc19-08a0-55c0-b866-4db2b2b446fc")
 	)
 	(label "PM_INT_N"
 		(at 187.96 389.89 0)
@@ -17656,6 +17808,16 @@
 		)
 		(uuid "623c0af4-5c0d-5a27-9637-bf4b5afc43f0")
 	)
+	(label "CC2"
+		(at 209.55 46.99 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "644618a9-59e9-4fa5-91a2-0f3614f04f23")
+	)
 	(label "+3V3"
 		(at 504.19 316.23 180)
 		(effects
@@ -17965,6 +18127,16 @@
 			(justify right bottom)
 		)
 		(uuid "a23e4a60-d8fe-52fa-b03c-fc50791e7af9")
+	)
+	(label "CC1"
+		(at 209.55 54.61 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4635c7c-ece0-45e7-aa74-f500ae7eabe3")
 	)
 	(label "SD_DETECT"
 		(at 406.4 256.54 0)
@@ -18326,6 +18498,16 @@
 		)
 		(uuid "dcd62aff-200b-5a2b-a4be-f271b69fa48d")
 	)
+	(label "RAK_EN"
+		(at 72.39 226.06 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd8e3fa8-75a0-5f83-95c5-0e687f38c29b")
+	)
 	(label "ESP_EN"
 		(at 34.29 187.96 180)
 		(effects
@@ -18515,6 +18697,16 @@
 			(justify left bottom)
 		)
 		(uuid "f04085f8-caa7-54b1-8eb1-6176298a1bbe")
+	)
+	(label "SD_EN"
+		(at 72.39 228.6 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "f128cc19-08a0-55c0-b866-4db2b2b446fc")
 	)
 	(label "GND"
 		(at 182.88 227.33 180)
@@ -20429,6 +20621,94 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "#PWR1082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_symbols:PWR_VBUS")
+		(at 215.9 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12ed270f-cf58-472f-8ed2-0ef977f55351")
+		(property "Reference" "#PWR1101"
+			(at 215.9 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 215.9 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b2c9cbf-d599-4c08-b553-e0ae6b403cf9")
+		)
+		(instances
+			(project "ellora"
+				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
+					(reference "#PWR1101")
 					(unit 1)
 				)
 			)
@@ -24236,6 +24516,86 @@
 		)
 	)
 	(symbol
+		(lib_id "my_symbols:EB_power_GND")
+		(at 215.9 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c5c0f57-a51b-4eb3-8a24-639a67b0bdb8")
+		(property "Reference" "#PWR1102"
+			(at 215.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 69.8499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b5a86ad-9be1-4971-91bb-5afb3aa0a1ff")
+		)
+		(instances
+			(project "ellora"
+				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
+					(reference "#PWR1102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_symbols:EB_Device_C_Small")
 		(at 95.25 50.8 0)
 		(unit 1)
@@ -25650,6 +26010,114 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_symbols:TSD05DYFR")
+		(at 215.9 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58c9f28f-27ed-4fdf-915f-c13ddb003991")
+		(property "Reference" "D2"
+			(at 218.44 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TSD05DYFR"
+			(at 218.44 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "my_footprints:TSD05_DYF0002A"
+			(at 215.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tsd05.pdf"
+			(at 215.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "5.5 V stand-off unidirectional TVS, TI DYF SOD-323"
+			(at 215.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "TSD05DYFR"
+			(at 215.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 215.9 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0ae2be0c-02a9-4356-b91a-fa6e9d99cd13")
+		)
+		(pin "2"
+			(uuid "b387d846-b923-4116-ad61-bd970c0f9bb3")
+		)
+		(instances
+			(project "ellora"
+				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -36307,83 +36775,6 @@
 			(project "ellora"
 				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "my_symbols:EB_power_VCC")
-		(at 204.47 54.61 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "daa1974b-49b8-4831-8aa3-846633cbefbd")
-		(property "Reference" "#PWR01022"
-			(at 194.31 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 208.534 52.832 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 194.31 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 194.31 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d3f6886-79cf-462a-8ca6-426191d9c30b")
-		)
-		(instances
-			(project "ellora"
-				(path "/1ec84a7a-9793-58e4-be2f-5d09f5cd7779"
-					(reference "#PWR01022")
 					(unit 1)
 				)
 			)
